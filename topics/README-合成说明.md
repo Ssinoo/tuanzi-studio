@@ -52,3 +52,11 @@
 - **Remotion**：代码做视频，动效精细时用。
 
 要求：卡片圆角+阴影、数字滚动到位、图表生长动画、转场不硬切（淡入/滑动/缩放过渡），文字入场有节奏不要整屏一起蹦。
+
+## 团子说话分层素材（2026-12-25 新增，必用）
+不要再切分表情合集图做动画。改用 `topics/assets/tuanzi-talk/` 分层透明底 PNG（1024x1024 同画布同坐标，全部叠在 (0,0)，整组等比缩放）：
+- 叠加顺序：body.png（无眼无嘴底图）→ eyes-open.png / eyes-closed.png 二选一 → mouth-closed.png / mouth-half.png / mouth-open.png 三选一。
+- 眨眼：平时 eyes-open，每 2.5-4 秒切 eyes-closed 停留 120-180ms 再切回，只切眼睛层。
+- 口型跟配音音量走：静音=mouth-closed，低音量=mouth-half，高音量/重音=mouth-open，约每 120-180ms 切换；不要随机乱切、不要一直张嘴不动。
+- 身体活气整组一起做（呼吸浮动 ±4px、摆动 ±1 度、说话小幅点头），眼/嘴层与 body 同步变换防五官漂移。
+- 换主题衣服时 Muse 重给整套分层（坐标不变），不要自己切旧合集图。详见 topics/assets/tuanzi-talk/README.md，预览 tuanzi-talk-preview.gif。

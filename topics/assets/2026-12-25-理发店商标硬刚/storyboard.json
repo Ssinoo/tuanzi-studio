@@ -1,0 +1,1932 @@
+{
+  "theme": {
+    "name": "理发店暖棕",
+    "page": [
+      "#171008",
+      "#241708",
+      "#33200C"
+    ],
+    "glowA": "#E8A33D55",
+    "glowB": "#8A5A2B44",
+    "grid": "#E8A33D22",
+    "gridSize": 46,
+    "ink": "#140D05",
+    "text": "#FBF3E4",
+    "sub": "#D8BE96",
+    "gold": "#E8A33D",
+    "mint": "#C97B4A",
+    "coral": "#D64545",
+    "capBg": "#171008DD",
+    "capText": "#FFFFFF",
+    "board": "#241708",
+    "board2": "#33200C",
+    "boardEdge": "#E8A33D55",
+    "boardGlow": "#E8A33D12"
+  },
+  "meta": {
+    "title": "小学学历理发店老板，自学法律赢了英国公司",
+    "douyin": "招牌有东尼被英国公司告，他自学法律硬刚赢了",
+    "short": "理发店硬刚",
+    "cover": "招牌有东尼|被英国公司告了|他硬刚赢了",
+    "voice": "+10%"
+  },
+  "shots": [
+    {
+      "kind": "hero",
+      "kicker": "知乎热榜·乡镇理发店被诉",
+      "image": "hero.png",
+      "title": [
+        "招牌有东尼",
+        "被英国公司告了"
+      ],
+      "tag": "二审赢了",
+      "sub": "法院：构成权利滥用",
+      "note": "真实图片·图源凤凰网",
+      "expression": "surprise",
+      "action": "expression-01-surprise-transparent.png",
+      "lines": [
+        "乡镇理发店挂个东尼，",
+        "就被英国公司告了。",
+        "小学学历的老板没认怂，",
+        "自学法律硬刚一年半。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "先看规模",
+      "value": "100",
+      "unit": "宗+",
+      "label": "知识产权诉讼",
+      "delta": "涉及20个省份",
+      "note": "中青报不完全统计",
+      "expression": "shocked",
+      "action": "expression-12-shocked-transparent.png",
+      "lines": [
+        "这不是一家的事。",
+        "二零二四年以来，",
+        "这家公司在国内起诉，",
+        "至少已经有一百宗。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "被诉的都是谁",
+      "value": "60",
+      "unit": "家+",
+      "label": "理发店被诉",
+      "delta": "有人被索赔50万",
+      "note": "绝大多数赔钱了事",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "卷进去的多是小店，",
+        "个体工商户为主，",
+        "光理发店就至少六十家。",
+        "索赔数万到数十万。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "kicker": "招牌长什么样",
+      "image": "hero.png",
+      "title": "东尼·标榜",
+      "note": "图源：凤凰网",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "这些店的招牌上，",
+        "通常有东尼两个字，",
+        "或者写着标榜。",
+        "在乡镇街上随处可见。"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "主角登场",
+      "title": "张家港夫妻店",
+      "left": {
+        "head": "夫妻两人",
+        "items": [
+          "乡镇小店",
+          "小学学历"
+        ]
+      },
+      "right": {
+        "head": "被索赔",
+        "items": [
+          "经济损失",
+          "加合理支出"
+        ]
+      },
+      "vs": "对",
+      "note": "东尼美发店",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "主角在江苏张家港，",
+        "夫妻俩开一家理发店，",
+        "店里就他们两个人，",
+        "挣的是辛苦钱。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "索赔金额",
+      "value": "5",
+      "unit": "万元",
+      "label": "索赔金额",
+      "delta": "经济损失+合理支出",
+      "note": "张家港市法院一审",
+      "expression": "shocked",
+      "action": "expression-12-shocked-transparent.png",
+      "lines": [
+        "对方一开口，",
+        "就要赔五万元。",
+        "对一家乡镇夫妻店，",
+        "这不是一笔小钱。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "大多数人怎么选",
+      "title": "交钱和解",
+      "nodes": [
+        [
+          "怕官司",
+          "没精力耗"
+        ],
+        [
+          "怕败诉",
+          "赔得更多"
+        ],
+        [
+          "怕停业",
+          "招牌先拆"
+        ]
+      ],
+      "branch": [
+        "交钱了事"
+      ],
+      "hit": [
+        "和解"
+      ],
+      "note": "配图2.png拆招牌·图源凤凰网",
+      "expression": "pleading",
+      "action": "expression-15-pleading-transparent.png",
+      "lines": [
+        "很多老板怕惹官司，",
+        "选择交钱和解。",
+        "有人拆掉招牌，",
+        "息事宁人先过日子。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "kicker": "拆掉的招牌",
+      "image": "2.png",
+      "title": "标榜发艺没了",
+      "note": "图源：凤凰网",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "有店主被起诉后，",
+        "直接拆了理发店招牌。",
+        "原来店名是标榜发艺，",
+        "只剩一块空板子。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "张先生的选择",
+      "title": "不和解",
+      "items": [
+        [
+          "自学法律",
+          "查资料"
+        ],
+        [
+          "收集证据",
+          "跑调查"
+        ]
+      ],
+      "note": "一年半没松口",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "张先生没走这条路。",
+        "他只有小学学历，",
+        "却开始查资料学法律，",
+        "一点点收集证据。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "他先查到了什么",
+      "title": "同病相怜",
+      "items": [
+        [
+          "重庆",
+          "东尼店被诉"
+        ],
+        [
+          "各地",
+          "标榜店被诉"
+        ],
+        [
+          "同一原告",
+          "寐谷资本"
+        ]
+      ],
+      "note": "英国公司寐谷资本有限公司",
+      "expression": "thinking",
+      "action": "expression-03-thinking-transparent.png",
+      "lines": [
+        "他一查才发现，",
+        "重庆等地也有东尼店，",
+        "被同一家公司起诉。",
+        "这事明显不简单。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "微信群里的人",
+      "value": "100",
+      "unit": "人+",
+      "label": "被诉者微信群",
+      "delta": "几乎都是小店主",
+      "note": "信息开始互通",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "他加入了一个微信群，",
+        "里面一百多名成员，",
+        "几乎全是被这家公司，",
+        "起诉的个体经营者。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "原告的说法",
+      "title": "近20年大品牌",
+      "rows": [
+        [
+          "创立",
+          "近20年"
+        ],
+        [
+          "布局",
+          "各省份发展"
+        ],
+        [
+          "口碑",
+          "知名又美誉"
+        ]
+      ],
+      "unit": "",
+      "note": "原告主张",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "原告在诉状里说，",
+        "东尼沙龙创立近二十年，",
+        "在各省发展迅速，",
+        "知名度美誉度都很好。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "原告的证据",
+      "title": "只拿出5家店",
+      "rows": [
+        [
+          "号称",
+          "各省迅速发展"
+        ],
+        [
+          "证据",
+          "只有5家店"
+        ],
+        [
+          "落差",
+          "对不上号"
+        ]
+      ],
+      "unit": "",
+      "note": "张先生调查发现",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "可真到举证的时候，",
+        "它只能提交五家店，",
+        "乡村理发店挂着，",
+        "东尼沙龙的招牌。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "kicker": "模板化诉状",
+      "image": "1.png",
+      "title": "27份起诉状",
+      "note": "图源：冰点周刊/凤凰网",
+      "expression": "annoyed",
+      "action": "expression-14-annoyed-transparent.png",
+      "lines": [
+        "冰点周刊晒出的照片里，",
+        "民事起诉状排成一片，",
+        "一数有二十七份。",
+        "批量诉讼长这样。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "一个法院的量",
+      "value": "13",
+      "unit": "件",
+      "label": "同一法院半年内",
+      "delta": "2025年3月至7月",
+      "note": "法院公布判决书显示",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "重庆渝中区法院，",
+        "二零二五年三到七月，",
+        "就收到这家公司，",
+        "十三件商标侵权案。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "关键证据来了",
+      "title": "每年500元挂招牌",
+      "nodes": [
+        [
+          "上门",
+          "主动找店主"
+        ],
+        [
+          "给钱",
+          "每年500元"
+        ],
+        [
+          "挂牌",
+          "换上东尼沙龙"
+        ]
+      ],
+      "branch": [
+        "店主答应了"
+      ],
+      "hit": [
+        "反向许可"
+      ],
+      "note": "店主自述·法院采信",
+      "expression": "shocked",
+      "action": "expression-12-shocked-transparent.png",
+      "lines": [
+        "张先生联系了那几家店。",
+        "一位店主说实话了：",
+        "有人上门提出，",
+        "每年给他五百元。"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "什么叫反向许可",
+      "title": "付钱请人挂牌",
+      "left": {
+        "head": "正常加盟",
+        "items": [
+          "店主交加盟费",
+          "买商誉客流"
+        ]
+      },
+      "right": {
+        "head": "反向许可",
+        "items": [
+          "品牌方倒贴钱",
+          "只为挂个牌"
+        ]
+      },
+      "vs": "反",
+      "note": "法院原话：反向许可模式",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "正常加盟是店主交钱，",
+        "买品牌的名气。",
+        "这里反过来了，",
+        "品牌方付钱请人挂牌。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "店主的后话",
+      "title": "没想到",
+      "items": [
+        [
+          "挂牌时",
+          "以为是好事"
+        ],
+        [
+          "后来",
+          "成了起诉证据"
+        ]
+      ],
+      "note": "法院认定虚假使用",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "那位店主也没想到，",
+        "自己挂上的这个商标，",
+        "后来被用来起诉同行。",
+        "五百块，成了证据。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "商标到底保护什么",
+      "title": "商标的本质",
+      "items": [
+        [
+          "不是字",
+          "是商誉"
+        ],
+        [
+          "不是纸",
+          "是信任"
+        ],
+        [
+          "没经营",
+          "就没商誉"
+        ]
+      ],
+      "note": "没真实使用谈何混淆",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "先把道理讲清楚。",
+        "商标保护的不是两个字，",
+        "是字背后积累的商誉，",
+        "是顾客认牌子的信任。"
+      ]
+    },
+    {
+      "kind": "timeline",
+      "kicker": "法律早就防着这招",
+      "title": "连续三年不用可撤销",
+      "items": [
+        [
+          "商标法",
+          "第49条"
+        ],
+        [
+          "三年不用",
+          "可申请撤销"
+        ],
+        [
+          "行话",
+          "这叫撤三"
+        ]
+      ],
+      "note": "中国商标网官方说明",
+      "expression": "notes",
+      "action": "expression-17-notes-transparent.png",
+      "lines": [
+        "商标法第四十九条规定，",
+        "注册商标没有正当理由，",
+        "连续三年不使用的，",
+        "任何人可申请撤销。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "为什么要有撤三",
+      "title": "防占着茅坑",
+      "nodes": [
+        [
+          "注册",
+          "拿到专用权"
+        ],
+        [
+          "不用",
+          "不经营不积累"
+        ],
+        [
+          "等",
+          "别人用了再告"
+        ]
+      ],
+      "branch": [
+        "这叫囤积牟利"
+      ],
+      "hit": [
+        "撤三防它"
+      ],
+      "note": "不以使用为目的应驳回",
+      "expression": "thinking",
+      "action": "expression-03-thinking-transparent.png",
+      "lines": [
+        "道理很简单。",
+        "商标是用来做生意的，",
+        "不是囤起来等别人用，",
+        "再上门收过路费的。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "这门生意的算盘",
+      "title": "批量诉讼经济学",
+      "rows": [
+        [
+          "成本",
+          "模板诉状批量发"
+        ],
+        [
+          "索赔",
+          "数万到数十万"
+        ],
+        [
+          "和解",
+          "几千也能谈"
+        ]
+      ],
+      "unit": "",
+      "note": "边际成本极低",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "我们算一笔账。",
+        "诉状是模板化的，",
+        "证据是批量取的，",
+        "一家一家发出去。"
+      ]
+    },
+    {
+      "kind": "donut",
+      "kicker": "小店为什么认赔",
+      "title": "耗不起",
+      "value": "耗不起",
+      "label": "小店的真实处境",
+      "items": [
+        [
+          "律师费",
+          "先掏一笔"
+        ],
+        [
+          "停业",
+          "一天没收入"
+        ],
+        [
+          "败诉风险",
+          "可能赔更多"
+        ]
+      ],
+      "note": "和解成了理性选择",
+      "expression": "pleading",
+      "action": "expression-15-pleading-transparent.png",
+      "lines": [
+        "小店算的是另一笔账。",
+        "请律师要钱，",
+        "跑法院要停业，",
+        "输了还要赔更多。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "模式的核心",
+      "title": "赌你认赔",
+      "items": [
+        [
+          "不敢打",
+          "怕惹官司"
+        ],
+        [
+          "耗不起",
+          "时间就是钱"
+        ]
+      ],
+      "note": "法院：商业化牟利工具",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "所以这门生意赌的，",
+        "不是商标值多少钱，",
+        "是赌小店主不敢打、",
+        "耗不起、怕麻烦。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "还有个身份疑云",
+      "title": "合理怀疑",
+      "items": [
+        [
+          "国籍",
+          "相同"
+        ],
+        [
+          "姓名拼音",
+          "相同"
+        ],
+        [
+          "出生年月",
+          "相同"
+        ]
+      ],
+      "note": "法院查明三项一致",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "案子还有个插曲。",
+        "原告前董事的拼音，",
+        "和代理律所发起人，",
+        "姓名拼音完全一致。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "法院问了什么",
+      "title": "就是不提供身份",
+      "rows": [
+        [
+          "法院要求",
+          "提供身份信息"
+        ],
+        [
+          "原告回应",
+          "拒不提供"
+        ],
+        [
+          "法院判断",
+          "印证目的不纯"
+        ]
+      ],
+      "unit": "",
+      "note": "不断言同一人·只记未消除怀疑",
+      "expression": "annoyed",
+      "action": "expression-14-annoyed-transparent.png",
+      "lines": [
+        "法院让原告提供身份，",
+        "消除这个合理怀疑。",
+        "原告始终拒绝提供，",
+        "只交了律师执业证。"
+      ]
+    },
+    {
+      "kind": "timeline",
+      "kicker": "一审的转折",
+      "title": "想撤诉，法院不准",
+      "items": [
+        [
+          "辩论终结",
+          "原告想撤"
+        ],
+        [
+          "法院",
+          "不予准许"
+        ],
+        [
+          "判决",
+          "驳回全部请求"
+        ]
+      ],
+      "note": "张家港市人民法院一审",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "一审法庭辩论终结后，",
+        "原告申请撤回起诉。",
+        "法院综合考虑案情，",
+        "不予准许，继续判。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "一审怎么定性",
+      "title": "权利滥用",
+      "items": [
+        [
+          "违背",
+          "商标法目的"
+        ],
+        [
+          "超出",
+          "正当边界"
+        ]
+      ],
+      "note": "驳回全部诉讼请求",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "一审认定得很直白：",
+        "违背商标法立法目的，",
+        "超出正当行权边界，",
+        "意图获取不正当利益。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "二审维持原判",
+      "title": "二审结果",
+      "items": [
+        [
+          "维持原判",
+          "张先生胜诉"
+        ],
+        [
+          "上诉驳回",
+          "请求不成立"
+        ],
+        [
+          "定性",
+          "浪费司法资源"
+        ]
+      ],
+      "note": "2026年12月18日公布",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "案子打到苏州中院。",
+        "二审维持一审原判，",
+        "张先生胜诉，",
+        "原告上诉全部驳回。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "法院的原话",
+      "title": "商标成了牟利工具",
+      "rows": [
+        [
+          "真实目的",
+          "不是积累商誉"
+        ],
+        [
+          "实际用途",
+          "批量诉讼牟利"
+        ],
+        [
+          "定性",
+          "构成权利滥用"
+        ]
+      ],
+      "unit": "",
+      "note": "苏州中院二审判决",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "法院说得很重：",
+        "商标被当成工具，",
+        "提起批量侵权诉讼，",
+        "获取和解赔偿收益。"
+      ]
+    },
+    {
+      "kind": "timeline",
+      "kicker": "法律依据",
+      "title": "民法典第132条",
+      "items": [
+        [
+          "民法典",
+          "第132条"
+        ],
+        [
+          "不得滥用",
+          "民事权利"
+        ],
+        [
+          "损害他人",
+          "合法权益"
+        ]
+      ],
+      "note": "最高人民法院公报原文",
+      "expression": "notes",
+      "action": "expression-17-notes-transparent.png",
+      "lines": [
+        "民法典第一百三十二条，",
+        "写得明明白白：",
+        "民事主体不得滥用权利，",
+        "损害他人合法权益。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "和解价有多低",
+      "title": "几千块就能了",
+      "rows": [
+        [
+          "起诉索赔",
+          "5万元"
+        ],
+        [
+          "和解开价",
+          "只要几千"
+        ],
+        [
+          "落差",
+          "十倍以上"
+        ]
+      ],
+      "unit": "",
+      "note": "张先生自述",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "诉讼过程中对方提过和解，",
+        "赔偿金只要几千元。",
+        "从五万降到几千，",
+        "这价格说明什么？"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "硬刚的代价",
+      "value": "1.5",
+      "unit": "年",
+      "label": "维权时长",
+      "delta": "成本远超和解金",
+      "note": "2025年收到传票至今",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "张先生付出的代价，",
+        "打印交通加误工损失，",
+        "远远超过和解金。",
+        "他从收到传票到终审，"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "他的原话",
+      "title": "争口气",
+      "items": [
+        [
+          "不是为钱",
+          "为争口气"
+        ],
+        [
+          "正义",
+          "不会缺席"
+        ]
+      ],
+      "note": "胜诉后发朋友圈",
+      "expression": "thumbs",
+      "action": "expression-06-thumbs-up-transparent.png",
+      "lines": [
+        "整整努力了一年半。",
+        "他说我不是为了钱，",
+        "就是为了争口气。",
+        "这口气，争赢了。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "这判决改变什么",
+      "title": "风向变了",
+      "items": [
+        [
+          "闲置商标",
+          "批量起诉"
+        ],
+        [
+          "法院态度",
+          "认定滥用"
+        ],
+        [
+          "小店",
+          "有了判例"
+        ]
+      ],
+      "note": "同类案件可援引",
+      "expression": "happy",
+      "action": "expression-04-happy-transparent.png",
+      "lines": [
+        "这个判决的意义，",
+        "不只是张先生赢了。",
+        "以后再有人拿闲置商标，",
+        "批量起诉小店牟利，"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "但别误读判决",
+      "title": "真侵权照样赔",
+      "left": {
+        "head": "本案",
+        "items": [
+          "商标没真实使用",
+          "批量诉讼牟利"
+        ]
+      },
+      "right": {
+        "head": "真侵权",
+        "items": [
+          "傍名牌蹭商誉",
+          "照样要赔偿"
+        ]
+      },
+      "vs": "别混",
+      "note": "区别在真实使用",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "法院可不是说，",
+        "商标随便用没事。",
+        "真有商誉的品牌被仿冒，",
+        "该赔还是得赔。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "已赔钱的怎么办",
+      "title": "不会自动退",
+      "rows": [
+        [
+          "已和解",
+          "不自动退款"
+        ],
+        [
+          "想追回",
+          "看协议条款"
+        ],
+        [
+          "途径",
+          "另行咨询律师"
+        ]
+      ],
+      "unit": "",
+      "note": "别听信包退承诺",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "已经交钱和解的店，",
+        "判决不会自动退款。",
+        "想追回要看和解协议，",
+        "得单独走法律途径。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "小店自保第一招",
+      "title": "自保清单一",
+      "items": [
+        [
+          "查商标",
+          "商标网免费"
+        ],
+        [
+          "避近似",
+          "提前改名"
+        ],
+        [
+          "留记录",
+          "查询截图"
+        ]
+      ],
+      "note": "sbj.cnipa.gov.cn",
+      "expression": "phone",
+      "action": "expression-16-phone-transparent.png",
+      "lines": [
+        "给开店的朋友提个醒。",
+        "起店名前先查商标，",
+        "中国商标网能免费查，",
+        "重名近似提前避开。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "小店自保第二招",
+      "title": "自保清单二",
+      "items": [
+        [
+          "营业执照",
+          "证明年限"
+        ],
+        [
+          "门头照片",
+          "带日期"
+        ],
+        [
+          "经营单据",
+          "证明在用"
+        ]
+      ],
+      "note": "在先使用是重要抗辩",
+      "expression": "notes",
+      "action": "expression-17-notes-transparent.png",
+      "lines": [
+        "自己的招牌用了多久，",
+        "营业执照、门头照片、",
+        "进货单、老顾客记录，",
+        "都留好带日期的证据。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "收到诉状别慌",
+      "title": "三步走",
+      "nodes": [
+        [
+          "核对",
+          "商标注册信息"
+        ],
+        [
+          "调查",
+          "对方真实使用"
+        ],
+        [
+          "抱团",
+          "找同类被诉者"
+        ]
+      ],
+      "branch": [
+        "必要时申请撤三"
+      ],
+      "hit": [
+        "别私下转账"
+      ],
+      "note": "先核实再谈和解",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "真收到起诉状，",
+        "别急着私下转账。",
+        "先核对原告商标，",
+        "查它到底用没用。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "最关键的一句",
+      "title": "抱团",
+      "items": [
+        [
+          "一百多人",
+          "信息互通"
+        ],
+        [
+          "证据互证",
+          "拼出全貌"
+        ]
+      ],
+      "note": "群聊成了取证网络",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "张先生赢在哪？",
+        "赢在找到了一百多人，",
+        "证据互相印证，",
+        "一个人查不清的事，"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "一群人就查清了",
+      "title": "查清了",
+      "items": [
+        [
+          "500元挂牌",
+          "真相大白"
+        ],
+        [
+          "抱团取证",
+          "批量诉失效"
+        ]
+      ],
+      "note": "证据链闭环",
+      "expression": "happy",
+      "action": "expression-04-happy-transparent.png",
+      "lines": [
+        "一群人就查清了。",
+        "五百元挂牌的真相，",
+        "就是这么挖出来的。",
+        "小店抱团，不怕批量诉。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "回头看这盘棋",
+      "title": "商标不是提款机",
+      "rows": [
+        [
+          "商标本意",
+          "保护商誉"
+        ],
+        [
+          "被滥用",
+          "批量收钱"
+        ],
+        [
+          "法院出手",
+          "认定权利滥用"
+        ]
+      ],
+      "unit": "",
+      "note": "规则回到正轨",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "回头看整件事。",
+        "商标本是保护经营的，",
+        "被做成提款机之后，",
+        "法院把机器拆了。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "对普通人的启示",
+      "title": "启示",
+      "items": [
+        [
+          "权利",
+          "有边界"
+        ],
+        [
+          "规则",
+          "能自保"
+        ],
+        [
+          "证据",
+          "最值钱"
+        ]
+      ],
+      "note": "不懂法最容易被吓住",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "这事离我们不远。",
+        "你开的店、用的名，",
+        "都可能被人盯上。",
+        "懂一点规则，少交冤枉钱。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "商标在谁手里",
+      "title": "授权链",
+      "items": [
+        [
+          "注册人",
+          "收云上海"
+        ],
+        [
+          "被许可",
+          "寐谷资本"
+        ],
+        [
+          "权利",
+          "独立调查起诉"
+        ]
+      ],
+      "note": "注册号第4965677号",
+      "expression": "notes",
+      "action": "expression-17-notes-transparent.png",
+      "lines": [
+        "再看商标的来历。",
+        "东尼沙龙注册商标，",
+        "在收云上海贸易公司名下，",
+        "寐谷公司拿到授权许可。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "授权维权本身合法",
+      "title": "问题在怎么用",
+      "nodes": [
+        [
+          "拿到授权",
+          "可以起诉"
+        ],
+        [
+          "没经营",
+          "不积累商誉"
+        ],
+        [
+          "只起诉",
+          "批量收钱"
+        ]
+      ],
+      "branch": [
+        "性质就变了"
+      ],
+      "hit": [
+        "权利滥用"
+      ],
+      "note": "合法权利·滥用行使",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "授权别人维权，",
+        "本身并不违法。",
+        "问题出在拿到权利后，",
+        "到底是经营还是收钱。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "为什么盯上乡镇",
+      "title": "信息差最大",
+      "rows": [
+        [
+          "连锁品牌",
+          "有法务团队"
+        ],
+        [
+          "乡镇小店",
+          "夫妻两人"
+        ],
+        [
+          "信息差",
+          "就是利润"
+        ]
+      ],
+      "unit": "",
+      "note": "挑软柿子是模式的一部分",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "为什么专挑乡镇小店？",
+        "大城市连锁有法务，",
+        "乡镇夫妻店没律师，",
+        "收到诉状先慌了。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "慌的代价",
+      "title": "信息差",
+      "items": [
+        [
+          "不懂法",
+          "先被吓住"
+        ],
+        [
+          "不知撤三",
+          "无从反击"
+        ],
+        [
+          "怕停业",
+          "赶紧交钱"
+        ]
+      ],
+      "note": "知识差换成真金白银",
+      "expression": "pleading",
+      "action": "expression-15-pleading-transparent.png",
+      "lines": [
+        "人一慌就容易认。",
+        "不懂商标法，",
+        "不知道能查使用证据，",
+        "更不知道能申请撤三。"
+      ]
+    },
+    {
+      "kind": "timeline",
+      "kicker": "法院的三段判断",
+      "title": "一步步拆",
+      "items": [
+        [
+          "第一步",
+          "商标真用了吗"
+        ],
+        [
+          "证据",
+          "付费挂牌"
+        ],
+        [
+          "结论",
+          "虚假表象"
+        ]
+      ],
+      "note": "二审判决逻辑",
+      "expression": "notes",
+      "action": "expression-17-notes-transparent.png",
+      "lines": [
+        "法院的判断分三步。",
+        "第一步看商标用没用，",
+        "五百元挂牌不算真使用，",
+        "商誉根本不存在。"
+      ]
+    },
+    {
+      "kind": "timeline",
+      "kicker": "法院第二步",
+      "title": "看诉讼模式",
+      "items": [
+        [
+          "多地起诉",
+          "曲阜苏州上海宁波"
+        ],
+        [
+          "材料相同",
+          "模板化"
+        ],
+        [
+          "对象相同",
+          "小微商户"
+        ]
+      ],
+      "note": "批量诉讼特征齐全",
+      "expression": "notes",
+      "action": "expression-17-notes-transparent.png",
+      "lines": [
+        "第二步看诉讼模式。",
+        "多地同时起诉小商户，",
+        "诉状证据基本相同，",
+        "时间集中地域分散。"
+      ]
+    },
+    {
+      "kind": "timeline",
+      "kicker": "法院第三步",
+      "title": "看真实目的",
+      "items": [
+        [
+          "不经营",
+          "无商誉"
+        ],
+        [
+          "只收钱",
+          "和解赔偿"
+        ],
+        [
+          "定性",
+          "权利滥用"
+        ]
+      ],
+      "note": "浪费司法资源",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "第三步看真实目的。",
+        "不经营不积累商誉，",
+        "只靠和解赔偿赚钱，",
+        "这就越过了边界。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "司法资源也是成本",
+      "title": "浪费资源",
+      "items": [
+        [
+          "一百宗",
+          "占用法庭"
+        ],
+        [
+          "真纠纷",
+          "被迫排队"
+        ]
+      ],
+      "note": "公共成本被私人牟利占用",
+      "expression": "annoyed",
+      "action": "expression-14-annoyed-transparent.png",
+      "lines": [
+        "法院还点了一句，",
+        "浪费了司法资源。",
+        "一百宗案子占着法庭，",
+        "真正纠纷要排队等。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "类似模式不止商标",
+      "title": "图片字体也常见",
+      "rows": [
+        [
+          "商标",
+          "招牌字样"
+        ],
+        [
+          "图片",
+          "一张图索赔"
+        ],
+        [
+          "字体",
+          "用了某字体"
+        ]
+      ],
+      "unit": "",
+      "note": "共同点：赌你认赔",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "这种模式不只商标有。",
+        "图片版权、字体授权，",
+        "都出现过批量索赔。",
+        "套路其实一模一样。"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "正当维权长什么样",
+      "title": "先通知后起诉",
+      "left": {
+        "head": "正当维权",
+        "items": [
+          "先发通知",
+          "给整改期"
+        ]
+      },
+      "right": {
+        "head": "批量牟利",
+        "items": [
+          "直接起诉",
+          "索赔先行"
+        ]
+      },
+      "vs": "序",
+      "note": "顺序暴露目的",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "正当维权通常先通知，",
+        "给对方整改机会，",
+        "谈不拢再上法院。",
+        "批量牟利反过来，"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "索赔先行的算盘",
+      "title": "吓住再谈价",
+      "nodes": [
+        [
+          "开价",
+          "数万到数十万"
+        ],
+        [
+          "施压",
+          "诉状送到店里"
+        ],
+        [
+          "降价",
+          "几千和解"
+        ]
+      ],
+      "branch": [
+        "对方松口气交钱"
+      ],
+      "hit": [
+        "锚定效应"
+      ],
+      "note": "先吓后降是谈判术",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "先报一个大数字，",
+        "五万、五十万，",
+        "再降到几千和解。",
+        "对方还觉得占了便宜。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "张先生的证据清单",
+      "title": "证据账",
+      "items": [
+        [
+          "聊天记录",
+          "挂牌店主"
+        ],
+        [
+          "各地信息",
+          "群里互通"
+        ],
+        [
+          "判决书",
+          "模式印证"
+        ]
+      ],
+      "note": "单点成链才有力",
+      "expression": "notes",
+      "action": "expression-17-notes-transparent.png",
+      "lines": [
+        "张先生能赢，",
+        "靠的是一本证据账。",
+        "聊天记录、店主证言、",
+        "各地判决、群聊信息。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "聊天记录为什么关键",
+      "title": "反噬",
+      "items": [
+        [
+          "原告证据",
+          "五家挂牌店"
+        ],
+        [
+          "店主实话",
+          "收钱挂的"
+        ]
+      ],
+      "note": "二审明确采信",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "最关键的是聊天记录。",
+        "挂牌店主亲口承认，",
+        "每年收五百元挂牌。",
+        "原告的证据反噬了。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "撤三实操",
+      "title": "撤三实操",
+      "items": [
+        [
+          "申请人",
+          "任何单位个人"
+        ],
+        [
+          "对象",
+          "三年不用商标"
+        ],
+        [
+          "机构",
+          "国家商标局"
+        ]
+      ],
+      "note": "中国商标网有指南",
+      "expression": "phone",
+      "action": "expression-16-phone-transparent.png",
+      "lines": [
+        "再说撤三怎么用。",
+        "商标连续三年不使用，",
+        "任何单位个人都能申请，",
+        "向商标局提出撤销。"
+      ]
+    },
+    {
+      "kind": "timeline",
+      "kicker": "撤三之后",
+      "title": "对方要自证使用",
+      "items": [
+        [
+          "收到通知",
+          "两个月答辩"
+        ],
+        [
+          "提交证据",
+          "真实使用"
+        ],
+        [
+          "拿不出",
+          "商标被撤销"
+        ]
+      ],
+      "note": "举证责任回到注册人",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "申请提交之后，",
+        "商标注册人要在期限内，",
+        "拿出真实使用证据，",
+        "拿不出就可能被撤销。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "挂牌算不算使用",
+      "title": "法院说不算",
+      "rows": [
+        [
+          "真使用",
+          "顾客认牌消费"
+        ],
+        [
+          "付费挂牌",
+          "人为制造表象"
+        ],
+        [
+          "法院",
+          "不认定真实使用"
+        ]
+      ],
+      "unit": "",
+      "note": "二审判决原意",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "付钱请人挂牌，",
+        "算不算商标使用？",
+        "法院说不算。",
+        "违背市场规律，"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "一句话总结规则",
+      "title": "规则",
+      "items": [
+        [
+          "不用",
+          "可被撤销"
+        ],
+        [
+          "占着收钱",
+          "权利滥用"
+        ]
+      ],
+      "note": "商标法立法目的",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "是金钱补贴利诱的假象。",
+        "规则其实就一句：",
+        "商标不用就别占着，",
+        "占着收钱更不行。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "对营商环境的影响",
+      "title": "营商环境",
+      "items": [
+        [
+          "薄利小店",
+          "经不起折腾"
+        ],
+        [
+          "招牌风险",
+          "防不胜防"
+        ],
+        [
+          "判决",
+          "稳住预期"
+        ]
+      ],
+      "note": "法治化营商环境",
+      "expression": "thinking",
+      "action": "expression-03-thinking-transparent.png",
+      "lines": [
+        "往大了说，",
+        "乡镇小店本就薄利，",
+        "招牌都可能惹官司，",
+        "谁还敢安心开店？"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "品牌方也别误读",
+      "title": "真品牌更受保护",
+      "rows": [
+        [
+          "真经营",
+          "商誉真实"
+        ],
+        [
+          "被仿冒",
+          "依法索赔"
+        ],
+        [
+          "假维权",
+          "批量牟利被驳"
+        ]
+      ],
+      "unit": "",
+      "note": "保护真品牌·打击假维权",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "真品牌也不用担心。",
+        "认真经营积累商誉的，",
+        "法院保护得更理直气壮。",
+        "打击的是假维权。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "以后批量起诉",
+      "title": "成本变高了",
+      "nodes": [
+        [
+          "起诉前",
+          "自查使用证据"
+        ],
+        [
+          "开庭时",
+          "接受模式审查"
+        ],
+        [
+          "输了",
+          "判例再添一笔"
+        ]
+      ],
+      "branch": [
+        "牟利模式受挫"
+      ],
+      "hit": [
+        "成本上升"
+      ],
+      "note": "判例的震慑作用",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "这个判决之后，",
+        "再想批量起诉小店，",
+        "得先证明真实使用，",
+        "证明不了就可能全输。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "还没结束的事",
+      "title": "未完",
+      "items": [
+        [
+          "已赔的",
+          "追回不易"
+        ],
+        [
+          "在打的",
+          "可援引判例"
+        ],
+        [
+          "观望的",
+          "先别急交钱"
+        ]
+      ],
+      "note": "个案结果不自动适用全部",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "但事情还没全结束。",
+        "其他被诉小店的案子，",
+        "有的已经赔了钱，",
+        "有的还在打官司。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "给在打官司的人",
+      "title": "带上判决",
+      "items": [
+        [
+          "二审判决",
+          "苏州中院"
+        ],
+        [
+          "同类事实",
+          "援引抗辩"
+        ]
+      ],
+      "note": "咨询律师后使用",
+      "expression": "thumbs",
+      "action": "expression-06-thumbs-up-transparent.png",
+      "lines": [
+        "正在被诉的小店主，",
+        "把这份二审判决，",
+        "带到自己的案子里。",
+        "同类事实同类道理。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "学历和维权",
+      "title": "小学学历打赢了",
+      "rows": [
+        [
+          "学历",
+          "小学"
+        ],
+        [
+          "方法",
+          "自学加抱团"
+        ],
+        [
+          "结果",
+          "二审胜诉"
+        ]
+      ],
+      "unit": "",
+      "note": "知识差可以补",
+      "expression": "happy",
+      "action": "expression-04-happy-transparent.png",
+      "lines": [
+        "最后说说张先生。",
+        "小学学历不是短板，",
+        "他缺的是法律知识，",
+        "补上之后照样能赢。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "普通人学到了什么",
+      "title": "先查再怕",
+      "items": [
+        [
+          "查商标",
+          "用没用"
+        ],
+        [
+          "查原告",
+          "告过多少家"
+        ],
+        [
+          "查判例",
+          "有没有先例"
+        ]
+      ],
+      "note": "信息就是底气",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "普通人能学到的是，",
+        "收到诉状先别怕，",
+        "先查对方底细，",
+        "再决定打还是谈。"
+      ]
+    },
+    {
+      "kind": "timeline",
+      "kicker": "这件事的时间线",
+      "title": "一年半走完",
+      "items": [
+        [
+          "2024",
+          "批量起诉"
+        ],
+        [
+          "2025",
+          "收到传票应诉"
+        ],
+        [
+          "2026年底",
+          "二审胜诉"
+        ]
+      ],
+      "note": "一年半的拉锯",
+      "expression": "notes",
+      "action": "expression-17-notes-transparent.png",
+      "lines": [
+        "回顾时间线。",
+        "二零二四年批量起诉，",
+        "二零二五年张先生应诉，",
+        "二零二六年底二审胜诉。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "争口气的价值",
+      "title": "一口气",
+      "items": [
+        [
+          "自家招牌",
+          "保住了"
+        ],
+        [
+          "一百多家",
+          "有了判例"
+        ]
+      ],
+      "note": "个案推动规则落地",
+      "expression": "celebrate",
+      "action": "expression-18-celebrate-transparent.png",
+      "lines": [
+        "他说争一口气。",
+        "这口气争下来，",
+        "护住的不只是自家招牌，",
+        "还有一百多家小店。"
+      ]
+    },
+    {
+      "kind": "credits",
+      "kicker": "资料来源",
+      "title": "来源",
+      "items": [
+        {
+          "tag": "红星新闻/新浪",
+          "title": "小学文化店主自学法律赢了英国公司",
+          "url": "https://sina.cn/news/detail/5377943566291062.html"
+        },
+        {
+          "tag": "凤凰网/上海新闻广播",
+          "title": "乡镇理发店被英国公司起诉法院判了",
+          "url": "https://feng.ifeng.com/c/8z3lru0NjFG"
+        },
+        {
+          "tag": "中国商标网",
+          "title": "连续三年不使用撤销注册商标说明",
+          "url": "https://sbj.cnipa.gov.cn/shqzn/2026/0830/53545.html"
+        },
+        {
+          "tag": "最高法公报",
+          "title": "民法典第一百三十二条",
+          "url": "http://gongbao.court.gov.cn/Details/51eb6750b8361f79be8f90d09bc202.html"
+        }
+      ],
+      "foot": "关注团子科技说，每天带你看懂热点背后的钱和生活",
+      "expression": "wink",
+      "action": "expression-09-wink-transparent.png",
+      "lines": [
+        "你家楼下理发店，",
+        "招牌用了多少年？",
+        "资料来源在最后一屏。",
+        "关注团子科技说，",
+        "看懂热点背后的钱和生活。"
+      ]
+    }
+  ]
+}

@@ -64,3 +64,17 @@ Muse 每期在 topic 正文/storyboard 每镜标注 `expression`，合成端按�
 ## 禁止
 - 不要在画面加「AI示意图」等水印/标注文字（AI 声明走平台自主声明）。
 - 不要拉伸变形；不要露腿；不要改 IP 形象和发夹。
+
+## 新增动作单张 10–18（2026-12-25，共 18 张）
+同样定死 IP、上半身不露腿、深蓝底，已切好直接用，不要再切合集图：
+- `expression-10-explain.png` 摊手讲解：展开讲、列举说明、介绍背景
+- `expression-11-counting.png` 掰手指算账：算账、数字拆解、成本对比
+- `expression-12-shocked.png` 捂嘴震惊：大反转、突发、离谱数字
+- `expression-13-worried.png` 担忧：亏损、风险、压力、坏消息
+- `expression-14-annoyed.png` 抱臂吐槽：吐槽、质疑商家/平台、辟谣
+- `expression-15-pleading.png` 合十拜托感谢：拜托关注、感谢、求三连
+- `expression-16-phone.png` 看手机：刷热点、看新闻、网友评论
+- `expression-17-notes.png` 记笔记：划重点、教程步骤、总结要点
+- `expression-18-celebrate.png` 举手庆祝：成功、突破、好消息高潮
+总览：`expressions-9grid-actions2.webp`（新9格）、`expressions-18-preview.png`（18张总览）。
+Muse 每期在 topic/storyboard 每镜标注用哪张（expression 字段），与口播文案情绪对齐，合成端按标注选，不要自己乱配、不要整条只用一张。

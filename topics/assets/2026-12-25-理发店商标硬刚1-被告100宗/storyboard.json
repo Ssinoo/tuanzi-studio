@@ -1,0 +1,246 @@
+{
+  "theme": {
+    "name": "暖棕法庭",
+    "page": [
+      "#1A120B",
+      "#24180F",
+      "#332012"
+    ],
+    "glowA": "#E8A33D55",
+    "glowB": "#C97B4A44",
+    "grid": "#C97B4A22",
+    "gridSize": 46,
+    "ink": "#1A120B",
+    "text": "#FFF8F0",
+    "sub": "#D8C8B8",
+    "gold": "#E8A33D",
+    "mint": "#C97B4A",
+    "coral": "#D64545",
+    "capBg": "#1A120BDD",
+    "capText": "#FFFFFF",
+    "board": "#24180F",
+    "board2": "#332012",
+    "boardEdge": "#C97B4A55",
+    "boardGlow": "#C97B4A12"
+  },
+  "meta": {
+    "title": "招牌有东尼被英国公司告，至少100宗",
+    "douyin": "挂个东尼，英国公司告上门",
+    "short": "被告100宗",
+    "cover": "招牌有东尼|英国公司告上门|至少100宗",
+    "voice": "+10%"
+  },
+  "shots": [
+    {
+      "kind": "hero",
+      "image": "hero.png",
+      "kicker": "理发店商标案·第1期",
+      "title": [
+        "招牌有东尼",
+        "英国公司告上门"
+      ],
+      "tag": "至少100宗",
+      "sub": "乡镇小店被卷入",
+      "note": "真实图片·图源凤凰网",
+      "expression": "surprise",
+      "action": "expression-01-surprise-transparent.png",
+      "lines": [
+        "乡镇理发店挂个东尼，",
+        "就被英国公司告了。",
+        "小学学历老板没认怂，",
+        "自学法律硬刚一年半。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "规模多大",
+      "value": "100",
+      "unit": "宗+",
+      "label": "国内起诉至少",
+      "delta": "不完全统计",
+      "note": "理发店至少60家",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "这不是一家的事。",
+        "二零二四年以来，",
+        "这家公司在国内起诉，",
+        "至少已经有一百宗。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "告的都是谁",
+      "title": "多是乡镇小店",
+      "items": [
+        [
+          "个体户",
+          "夫妻店为主"
+        ],
+        [
+          "理发店",
+          "至少60家"
+        ],
+        [
+          "招牌",
+          "东尼或标榜"
+        ]
+      ],
+      "note": "索赔数万到数十万",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "卷进去的多是小店，",
+        "个体工商户为主。",
+        "光理发店至少六十家，",
+        "索赔数万到数十万。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "image": "2.png",
+      "kicker": "有人先拆招牌",
+      "title": "只剩一块空板",
+      "note": "图源：凤凰网",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "很多老板怕惹官司，",
+        "选择交钱和解。",
+        "有人拆掉招牌，",
+        "息事宁人先过日子。"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "主角在张家港",
+      "title": "夫妻店被索赔5万",
+      "left": {
+        "head": "夫妻店",
+        "items": [
+          "就两个人",
+          "挣辛苦钱"
+        ]
+      },
+      "right": {
+        "head": "对方开口",
+        "items": [
+          "索赔5万元",
+          "不是小钱"
+        ]
+      },
+      "vs": "对",
+      "note": "江苏张家港",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "主角在江苏张家港，",
+        "夫妻俩开理发店。",
+        "对方一开口要五万，",
+        "这不是一笔小钱。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "原告怎么说",
+      "title": "近20年很知名？",
+      "rows": [
+        [
+          "诉状说法",
+          "创立近20年"
+        ],
+        [
+          "各省发展",
+          "知名度很好"
+        ],
+        [
+          "实际举证",
+          "只提交5家店"
+        ]
+      ],
+      "unit": "",
+      "note": "说法和证据对不上",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "原告在诉状里说，",
+        "东尼沙龙近二十年，",
+        "各省发展知名度好。",
+        "举证却只提交五家店。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "image": "1.png",
+      "kicker": "批量诉讼",
+      "title": "27份起诉状排一片",
+      "note": "图源：冰点周刊",
+      "expression": "shocked",
+      "action": "expression-12-shocked-transparent.png",
+      "lines": [
+        "冰点周刊晒出照片，",
+        "起诉状排成一片。",
+        "一数有二十七份，",
+        "批量诉讼就长这样。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "他没交钱",
+      "title": "查下去发现不对劲",
+      "items": [
+        [
+          "查资料",
+          "自学法律"
+        ],
+        [
+          "进群",
+          "一百多名被诉者"
+        ],
+        [
+          "下期",
+          "500元挂牌真相"
+        ]
+      ],
+      "note": "第2期接着讲",
+      "expression": "thinking",
+      "action": "expression-03-thinking-transparent.png",
+      "lines": [
+        "张先生没走和解路，",
+        "他查资料学法律。",
+        "群里一百多名被诉者，",
+        "真相在五百元挂牌。"
+      ]
+    },
+    {
+      "kind": "credits",
+      "kicker": "资料来源",
+      "title": "来源",
+      "items": [
+        {
+          "tag": "红星新闻/新浪",
+          "title": "小学文化店主自学法律赢了英国公司",
+          "url": "https://sina.cn/news/detail/5377943566291062.html"
+        },
+        {
+          "tag": "凤凰网",
+          "title": "乡镇理发店因东尼被英国公司起诉",
+          "url": "https://feng.ifeng.com/c/8z3lru0NjFG"
+        },
+        {
+          "tag": "中国商标网",
+          "title": "连续三年不使用撤销注册商标",
+          "url": "https://sbj.cnipa.gov.cn/shqzn/2026/0830/53545.html"
+        }
+      ],
+      "foot": "关注团子科技说，每天带你看懂热点背后的钱和生活",
+      "expression": "wink",
+      "action": "expression-09-wink-transparent.png",
+      "lines": [
+        "资料来源在最后一屏。",
+        "关注团子科技说，",
+        "看懂热点背后的钱和生活。"
+      ]
+    }
+  ]
+}

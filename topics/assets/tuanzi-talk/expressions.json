@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-25-upper-body",
+  "version": "2026-12-25-final-ip-locked",
   "framing": "肚子以上上半身，不露腿；整组等比缩放，底部裁切在肚子/腰部，不要补画下半身",
   "how_to_match": "Muse每期在topic正文/storyboard每镜标注expression；合成端按标注选预设。没标注时按口播情绪自动选：提问/反转=surprise或doubt，数据/分析=thinking或serious，利好/结论=happy，普通叙述=neutral。同一镜只用一个表情，镜间切换不要逐帧乱跳；眨眼和口型在所有预设上叠加。",
   "presets": {
@@ -45,5 +45,15 @@
       "motion": "几乎静止，只呼吸浮动±2px",
       "use": "风险、亏损、处罚、严肃时政财经"
     }
+  },
+  "ip": "定死唯一IP: 9格表情v3形象, 扁椭圆团子发夹简单小脸, 上半身不露腿; 分层body/eyes/mouth叠加动眼睛嘴巴, 见README.md",
+  "layers": {
+    "stack": [
+      "body.png",
+      "eyes-open.png|eyes-closed.png",
+      "mouth-closed.png|mouth-half.png|mouth-open.png"
+    ],
+    "blink": "每2.5-4秒切eyes-closed 120-180ms",
+    "mouth": "按配音音量三档 closed/half/open"
   }
 }

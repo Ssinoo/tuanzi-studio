@@ -1,0 +1,265 @@
+{
+  "theme": {
+    "name": "墨绿证据",
+    "page": [
+      "#0B1712",
+      "#10231A",
+      "#183326"
+    ],
+    "glowA": "#F2C14E55",
+    "glowB": "#3FA66A44",
+    "grid": "#3FA66A22",
+    "gridSize": 46,
+    "ink": "#0B1712",
+    "text": "#FFF8F0",
+    "sub": "#D8C8B8",
+    "gold": "#F2C14E",
+    "mint": "#3FA66A",
+    "coral": "#E4572E",
+    "capBg": "#0B1712DD",
+    "capText": "#FFFFFF",
+    "board": "#10231A",
+    "board2": "#183326",
+    "boardEdge": "#3FA66A55",
+    "boardGlow": "#3FA66A12"
+  },
+  "meta": {
+    "title": "每年500元请人挂牌，商标被拿去告同行",
+    "douyin": "500块请人挂牌，再告同行",
+    "short": "500元挂牌",
+    "cover": "每年500元|请人挂牌|再告同行",
+    "voice": "+10%"
+  },
+  "shots": [
+    {
+      "kind": "hero",
+      "image": "hero.png",
+      "kicker": "理发店商标案·第2期",
+      "title": [
+        "每年500元",
+        "请人挂牌"
+      ],
+      "tag": "再拿去告同行",
+      "sub": "反向加盟真相",
+      "note": "真实图片·图源凤凰网",
+      "expression": "surprise",
+      "action": "expression-01-surprise-transparent.png",
+      "lines": [
+        "正常加盟店主交钱，",
+        "这里却反过来了。",
+        "品牌方每年给五百元，",
+        "请理发店挂上招牌。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "image": "1.png",
+      "kicker": "证据怎么来的",
+      "title": "27份起诉状",
+      "note": "图源：冰点周刊",
+      "expression": "notes",
+      "action": "expression-17-notes-transparent.png",
+      "lines": [
+        "张先生联系被诉小店，",
+        "一位店主说了实话。",
+        "有人上门提出条件，",
+        "每年给他五百元。"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "反向加盟",
+      "title": "钱的方向反了",
+      "left": {
+        "head": "正常加盟",
+        "items": [
+          "店主交钱",
+          "买品牌名气"
+        ]
+      },
+      "right": {
+        "head": "这件事",
+        "items": [
+          "品牌付钱",
+          "请人挂牌"
+        ]
+      },
+      "vs": "反",
+      "note": "五百元成了证据",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "正常加盟是店主交钱，",
+        "买品牌的名气。",
+        "这里品牌方付钱，",
+        "请人挂牌凑使用。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "一地就多少案",
+      "value": "13",
+      "unit": "件",
+      "label": "重庆渝中区法院",
+      "delta": "2025年3到7月",
+      "note": "同一家公司",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "重庆渝中区法院，",
+        "二零二五年三到七月，",
+        "收到这家公司案件，",
+        "商标侵权就有十三件。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "商标保护什么",
+      "title": "不是两个字",
+      "items": [
+        [
+          "商誉",
+          "字背后的积累"
+        ],
+        [
+          "信任",
+          "顾客认牌子"
+        ],
+        [
+          "经营",
+          "真做生意"
+        ]
+      ],
+      "note": "不是囤字收过路费",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "商标保护的不是两字，",
+        "是字背后积累的商誉。",
+        "是顾客认牌子的信任，",
+        "不是囤起来收过路费。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "撤三规则",
+      "title": "三年不用可撤销",
+      "nodes": [
+        [
+          "商标法",
+          "第四十九条"
+        ],
+        [
+          "连续三年",
+          "没有正当理由"
+        ],
+        [
+          "任何人",
+          "可申请撤销"
+        ]
+      ],
+      "branch": [
+        "注册人要举证使用"
+      ],
+      "hit": [
+        "拿不出可能撤销"
+      ],
+      "note": "中国商标网",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "商标法第四十九条说，",
+        "连续三年不使用，",
+        "没有正当理由的话，",
+        "任何人可申请撤销。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "小店为什么怕",
+      "title": "赌你耗不起",
+      "rows": [
+        [
+          "请律师",
+          "要花钱"
+        ],
+        [
+          "跑法院",
+          "要停业"
+        ],
+        [
+          "输了",
+          "赔得更多"
+        ]
+      ],
+      "unit": "",
+      "note": "模板诉状批量发",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "诉状是模板化的，",
+        "证据是批量取的。",
+        "小店请律师跑法院，",
+        "赌的就是你耗不起。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "关键证据",
+      "title": "挂牌店主亲口承认",
+      "items": [
+        [
+          "每年",
+          "收500元挂牌"
+        ],
+        [
+          "商标",
+          "被用来告同行"
+        ],
+        [
+          "下期",
+          "法院怎么判"
+        ]
+      ],
+      "note": "第3期接着讲",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "挂牌店主亲口承认，",
+        "每年收五百元。",
+        "自己挂上的商标，",
+        "后来被用来告同行。"
+      ]
+    },
+    {
+      "kind": "credits",
+      "kicker": "资料来源",
+      "title": "来源",
+      "items": [
+        {
+          "tag": "红星新闻/新浪",
+          "title": "小学文化店主自学法律赢了英国公司",
+          "url": "https://sina.cn/news/detail/5377943566291062.html"
+        },
+        {
+          "tag": "凤凰网",
+          "title": "乡镇理发店因东尼被英国公司起诉",
+          "url": "https://feng.ifeng.com/c/8z3lru0NjFG"
+        },
+        {
+          "tag": "中国商标网",
+          "title": "连续三年不使用撤销注册商标",
+          "url": "https://sbj.cnipa.gov.cn/shqzn/2026/0830/53545.html"
+        }
+      ],
+      "foot": "关注团子科技说，每天带你看懂热点背后的钱和生活",
+      "expression": "wink",
+      "action": "expression-09-wink-transparent.png",
+      "lines": [
+        "资料来源在最后一屏。",
+        "关注团子科技说，",
+        "看懂热点背后的钱和生活。"
+      ]
+    }
+  ]
+}

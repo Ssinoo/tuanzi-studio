@@ -1,49 +1,75 @@
 {
-  "version": "2026-12-25-final-ip-locked",
+  "version": "2026-12-25-final-ip-locked-expressions-singles",
   "framing": "肚子以上上半身，不露腿；整组等比缩放，底部裁切在肚子/腰部，不要补画下半身",
-  "how_to_match": "Muse每期在topic正文/storyboard每镜标注expression；合成端按标注选预设。没标注时按口播情绪自动选：提问/反转=surprise或doubt，数据/分析=thinking或serious，利好/结论=happy，普通叙述=neutral。同一镜只用一个表情，镜间切换不要逐帧乱跳；眨眼和口型在所有预设上叠加。",
+  "how_to_match": "Muse每期在topic/storyboard每镜标注expression；合成端按标注选对应单张表情动作图(expression-*.png)+分层预设。没标注按口播情绪选。不要只用六种分层组合、不要整条一个表情；同一镜一个表情，镜间切换；说话镜头眨眼口型全程叠加。",
   "presets": {
     "neutral": {
       "label": "平静叙述",
       "eyes": "eyes-open+眨眼",
       "mouth": "按音量closed/half/open",
       "motion": "呼吸浮动±4px，轻微摆动±1°",
-      "use": "开场介绍、普通事实叙述、credits"
+      "use": "开场介绍、普通事实叙述、credits",
+      "file": "full-open-closed.png（或分层body+eyes+mouth）"
     },
     "surprise": {
       "label": "惊讶",
       "eyes": "eyes-open（可短暂放大整组1.02倍）",
       "mouth": "重音open，停顿closed",
       "motion": "整组快速上抬6px后回落，头部微仰",
-      "use": "钩子、反转、意外数字、突发消息"
+      "use": "钩子、反转、意外数字、突发消息",
+      "file": "expression-01-surprise.png"
     },
     "doubt": {
       "label": "疑惑",
       "eyes": "eyes-open，眨眼间隔缩短",
       "mouth": "half为主",
       "motion": "整组倾斜-2°，小幅左右晃",
-      "use": "提问、质疑、为什么、争议点"
+      "use": "提问、质疑、为什么、争议点",
+      "file": "expression-02-doubt.png"
     },
     "thinking": {
       "label": "思考",
       "eyes": "eyes-open，偶尔eyes-closed停留300ms",
       "mouth": "closed/half低幅",
       "motion": "倾斜+2°，浮动放慢",
-      "use": "原因分析、拆解逻辑、算账"
+      "use": "原因分析、拆解逻辑、算账",
+      "file": "expression-03-thinking.png"
     },
     "happy": {
       "label": "开心",
       "eyes": "eyes-open，结论帧可eyes-closed笑眼一闪",
       "mouth": "half/open交替",
       "motion": "上浮8px，轻快摆动±1.5°",
-      "use": "利好、省钱、好消息、关注引导"
+      "use": "利好、省钱、好消息、关注引导",
+      "file": "expression-04-happy.png"
     },
     "serious": {
       "label": "严肃",
       "eyes": "eyes-open，不放大",
       "mouth": "half/open克制，停顿closed",
       "motion": "几乎静止，只呼吸浮动±2px",
-      "use": "风险、亏损、处罚、严肃时政财经"
+      "use": "风险、亏损、处罚、严肃时政财经",
+      "file": "expression-05-serious.png"
+    },
+    "thumbs-up": {
+      "label": "点头大拇指",
+      "file": "expression-06-thumbs-up.png",
+      "use": "肯定、推荐、做对了、结论点赞"
+    },
+    "wave": {
+      "label": "挥手",
+      "file": "expression-07-wave.png",
+      "use": "开场打招呼、结尾再见"
+    },
+    "point": {
+      "label": "指向讲解",
+      "file": "expression-08-point.png",
+      "use": "指向数据、重点强调、看这里、关键句"
+    },
+    "wink": {
+      "label": "眨眼比耶",
+      "file": "expression-09-wink.png",
+      "use": "结尾关注、轻松收尾、彩蛋"
     }
   },
   "ip": "定死唯一IP: 9格表情v3形象, 扁椭圆团子发夹简单小脸, 上半身不露腿; 分层body/eyes/mouth叠加动眼睛嘴巴, 见README.md",
@@ -55,5 +81,17 @@
     ],
     "blink": "每2.5-4秒切eyes-closed 120-180ms",
     "mouth": "按配音音量三档 closed/half/open"
-  }
+  },
+  "expression_singles": [
+    "expression-01-surprise.png",
+    "expression-02-doubt.png",
+    "expression-03-thinking.png",
+    "expression-04-happy.png",
+    "expression-05-serious.png",
+    "expression-06-thumbs-up.png",
+    "expression-07-wave.png",
+    "expression-08-point.png",
+    "expression-09-wink.png"
+  ],
+  "grid": "expressions-9grid.webp（总览参考，单张已切好，不要自己切）"
 }

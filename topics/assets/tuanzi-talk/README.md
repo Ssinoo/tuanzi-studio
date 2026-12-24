@@ -143,3 +143,10 @@ Muse 每期在 topic/storyboard 每镜标注用哪张（expression 字段），�
   不要逐张再缩放、裁切或按 bbox 对齐（bbox 宽因动作不同本就不一样，挥手/举手更宽是正常的）。
 - `expression-XX-*-transparent.png` 与不带后缀版仍是同一张透明底图；测量明细见 `normalization.json`，
   验收总览 `expressions-18-transparent-preview.png`。
+
+## 每个表情都能说话 v4（2026-12-25，必用）
+- 18 个表情每个都有自己的分层版，在 `talk-layers/expression-XX-名称/`：`base.png`（无眼无嘴底图）+ `eyes-open.png`/`eyes-closed.png` + `mouth-closed.png`/`mouth-half.png`/`mouth-open.png`，全部 1024×1024 透明底、同画布同坐标，叠放顺序 base→eyes 二选一→mouth 三选一，整组同尺寸同位置等比缩放，不要逐层偏移/缩放。
+- 说话：口型按配音音量三档切 mouth-closed/half/open，停顿 closed、重音 open；眨眼每 2.5–4 秒切 eyes-closed 120–180ms。每个表情全程这样说话，不要再用静态单张贴完整镜，也不要把旧分层 eyes/mouth 叠到表情单张上（会双眼双嘴）。
+- storyboard 每镜 `expression` 选哪个表情，就用那个表情的 talk-layers 文件夹；镜间换表情=整组换文件夹，位置大小不变。
+- 例外：12-shocked 双手捂嘴，mouth 层为空（捂嘴本身），只作 0.6–1.5 秒反应镜，随后切其他表情说话；09-wink 右眼眨眼、18-celebrate 闭眼笑是表情本体，eyes-open 保留本体、eyes-closed 是眨眼帧，mouth 照常三档说话。
+- 验收：`talk-layers/preview-talk-18.png`（18 张眨眼+张嘴帧）、`preview-talk-demo.gif`（逐表情眨眼口型演示）；出片前抽帧查无双眼双嘴、无灰色补丁、毛衣完整、IP 宽占画面 18–22% 抬到字幕上方。

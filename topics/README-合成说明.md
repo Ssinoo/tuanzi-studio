@@ -60,3 +60,9 @@
 - 口型跟配音音量走：静音=mouth-closed，低音量=mouth-half，高音量/重音=mouth-open，约每 120-180ms 切换；不要随机乱切、不要一直张嘴不动。
 - 身体活气整组一起做（呼吸浮动 ±4px、摆动 ±1 度、说话小幅点头），眼/嘴层与 body 同步变换防五官漂移。
 - 换主题衣服时 Muse 重给整套分层（坐标不变），不要自己切旧合集图。详见 topics/assets/tuanzi-talk/README.md，预览 tuanzi-talk-preview.gif。
+
+## 团子构图与表情匹配（2026-12-25 更新，必用）
+- **上半身构图**：团子只露肚子以上上半身（头、肩、完整手臂、躯干到肚子/腰部裁切），不露腿、不露裙裤、不要补画下半身、不要拉长身体凑全身。`topics/assets/tuanzi-talk/` 已更新为上半身版分层，拉新版即可，坐标仍同画布 (0,0) 叠加。
+- **表情按文案匹配**：读 `topics/assets/tuanzi-talk/expressions.json` 六个预设。Muse 每期在 topic 正文/storyboard 每镜标注 `expression`，按标注选；没标注按口播情绪自动选：钩子/反转/意外数字=surprise，提问/质疑=doubt，原因分析/算账=thinking，利好/省钱/关注引导=happy，风险/处罚/严肃财经=serious，普通叙述/credits=neutral。
+- 同一镜只用一个表情，镜间切换不要逐帧乱跳；眨眼和口型在所有表情上叠加，换表情不停眨眼/口型。
+- 换衣服时 Muse 重给整套上半身分层（表情预设不变、坐标不变），不要自己切旧合集图、不要把新衣服贴旧 body 硬凑。

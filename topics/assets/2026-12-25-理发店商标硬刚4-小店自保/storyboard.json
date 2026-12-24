@@ -1,0 +1,276 @@
+{
+  "theme": {
+    "name": "暖橙清单",
+    "page": [
+      "#1C1008",
+      "#2A1810",
+      "#3A2114"
+    ],
+    "glowA": "#FF8A3D55",
+    "glowB": "#2EC4B644",
+    "grid": "#2EC4B622",
+    "gridSize": 46,
+    "ink": "#1C1008",
+    "text": "#FFF8F0",
+    "sub": "#D8C8B8",
+    "gold": "#FF8A3D",
+    "mint": "#2EC4B6",
+    "coral": "#E63946",
+    "capBg": "#1C1008DD",
+    "capText": "#FFFFFF",
+    "board": "#2A1810",
+    "board2": "#3A2114",
+    "boardEdge": "#2EC4B655",
+    "boardGlow": "#2EC4B612"
+  },
+  "meta": {
+    "title": "收到商标起诉状，小店先做这四件事",
+    "douyin": "收到起诉状，先别急着转账",
+    "short": "小店自保",
+    "cover": "收到起诉状|先别转账|小店自保清单",
+    "voice": "+10%"
+  },
+  "shots": [
+    {
+      "kind": "hero",
+      "image": "2.png",
+      "kicker": "理发店商标案·第4期",
+      "title": [
+        "收到起诉状",
+        "先别转账"
+      ],
+      "tag": "小店自保清单",
+      "sub": "四件事先做",
+      "note": "真实图片·图源凤凰网",
+      "expression": "surprise",
+      "action": "expression-01-surprise-transparent.png",
+      "lines": [
+        "开店收到商标起诉状，",
+        "先别急着私下转账。",
+        "张先生赢的经验，",
+        "小店都能直接用。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "第一件事",
+      "title": "起名前先查商标",
+      "nodes": [
+        [
+          "中国商标网",
+          "免费查"
+        ],
+        [
+          "重名",
+          "提前避开"
+        ],
+        [
+          "近似",
+          "提前避开"
+        ]
+      ],
+      "branch": [
+        "别等被告才查"
+      ],
+      "hit": [
+        "先查再开店"
+      ],
+      "note": "免费查询",
+      "expression": "phone",
+      "action": "expression-16-phone-transparent.png",
+      "lines": [
+        "起店名前先查商标，",
+        "中国商标网能免费查。",
+        "重名近似提前避开，",
+        "别等被告了才查。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "第二件事",
+      "title": "留带日期的证据",
+      "items": [
+        [
+          "营业执照",
+          "证明经营"
+        ],
+        [
+          "门头照片",
+          "证明使用"
+        ],
+        [
+          "进货单",
+          "老顾客记录"
+        ]
+      ],
+      "note": "用了多久要能证明",
+      "expression": "notes",
+      "action": "expression-17-notes-transparent.png",
+      "lines": [
+        "自己的招牌用了多久，",
+        "证据要留好。",
+        "营业执照门头照片，",
+        "进货单都带日期。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "第三件事",
+      "title": "核对原告商标",
+      "rows": [
+        [
+          "查商标",
+          "到底用没用"
+        ],
+        [
+          "查经营",
+          "有没有真商誉"
+        ],
+        [
+          "查模式",
+          "是不是批量起诉"
+        ]
+      ],
+      "unit": "",
+      "note": "先查底细再决定",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "真收到起诉状以后，",
+        "先核对原告商标。",
+        "查它到底用没用，",
+        "再决定打还是谈。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "image": "1.png",
+      "kicker": "第四件事",
+      "title": "找同类被诉者",
+      "note": "图源：冰点周刊",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "他赢在找到一百多人，",
+        "证据互相印证。",
+        "一个人查不清的事，",
+        "一群人就查清了。"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "已经和解的",
+      "title": "不会自动退款",
+      "left": {
+        "head": "判决后",
+        "items": [
+          "不自动退款",
+          "别干等"
+        ]
+      },
+      "right": {
+        "head": "想追回",
+        "items": [
+          "看和解协议",
+          "单独走途径"
+        ]
+      },
+      "vs": "分",
+      "note": "不承诺包退",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "已经交钱和解的店，",
+        "判决不会自动退款。",
+        "想追回看和解协议，",
+        "得单独走法律途径。"
+      ]
+    },
+    {
+      "kind": "timeline",
+      "kicker": "正在被诉的",
+      "title": "带上这份判决",
+      "items": [
+        [
+          "二审判决",
+          "权利滥用"
+        ],
+        [
+          "同类事实",
+          "同类道理"
+        ],
+        [
+          "证据",
+          "互相印证"
+        ]
+      ],
+      "note": "带到自己的案子",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "正在被诉的小店主，",
+        "把二审判决带上。",
+        "同类事实同类道理，",
+        "证据互相印证。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "普通人能学的",
+      "title": "先别怕先查底细",
+      "items": [
+        [
+          "收到诉状",
+          "先别怕"
+        ],
+        [
+          "查对方",
+          "商标和经营"
+        ],
+        [
+          "再决定",
+          "打还是谈"
+        ]
+      ],
+      "note": "小学学历照样能赢",
+      "expression": "thumbs-up",
+      "action": "expression-06-thumbs-up-transparent.png",
+      "lines": [
+        "小学学历不是短板，",
+        "缺知识补上就能赢。",
+        "收到诉状先别怕，",
+        "先查对方底细。"
+      ]
+    },
+    {
+      "kind": "credits",
+      "kicker": "资料来源",
+      "title": "来源",
+      "items": [
+        {
+          "tag": "红星新闻/新浪",
+          "title": "小学文化店主自学法律赢了英国公司",
+          "url": "https://sina.cn/news/detail/5377943566291062.html"
+        },
+        {
+          "tag": "凤凰网",
+          "title": "乡镇理发店因东尼被英国公司起诉",
+          "url": "https://feng.ifeng.com/c/8z3lru0NjFG"
+        },
+        {
+          "tag": "中国商标网",
+          "title": "连续三年不使用撤销注册商标",
+          "url": "https://sbj.cnipa.gov.cn/shqzn/2026/0830/53545.html"
+        }
+      ],
+      "foot": "关注团子科技说，每天带你看懂热点背后的钱和生活",
+      "expression": "wink",
+      "action": "expression-09-wink-transparent.png",
+      "lines": [
+        "资料来源在最后一屏。",
+        "关注团子科技说，",
+        "看懂热点背后的钱和生活。"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-25-final-ip-locked-expressions-singles",
+  "version": "2026-12-25-final-ip-locked-expressions-18",
   "framing": "肚子以上上半身，不露腿；整组等比缩放，底部裁切在肚子/腰部，不要补画下半身",
-  "how_to_match": "Muse每期在topic/storyboard每镜标注expression；合成端按标注选对应单张表情动作图(expression-*.png)+分层预设。没标注按口播情绪选。不要只用六种分层组合、不要整条一个表情；同一镜一个表情，镜间切换；说话镜头眨眼口型全程叠加。",
+  "how_to_match": "Muse每期在topic/storyboard每镜标注expression（18个动作里选，与口播情绪对齐）；合成端按标注选对应单张expression-*.png+分层预设。没标注按口播情绪选。不要只用六种分层组合、不要整条一个表情；同一镜一个表情，镜间切换；说话镜头眨眼口型全程叠加。",
   "presets": {
     "neutral": {
       "label": "平静叙述",
@@ -70,6 +70,51 @@
       "label": "眨眼比耶",
       "file": "expression-09-wink.png",
       "use": "结尾关注、轻松收尾、彩蛋"
+    },
+    "explain": {
+      "label": "摊手讲解",
+      "file": "expression-10-explain.png",
+      "use": "展开讲、列举说明、介绍背景"
+    },
+    "counting": {
+      "label": "掰手指算账",
+      "file": "expression-11-counting.png",
+      "use": "算账、数字拆解、成本对比、数一二三"
+    },
+    "shocked": {
+      "label": "捂嘴震惊",
+      "file": "expression-12-shocked.png",
+      "use": "大反转、突发、离谱数字、没想到"
+    },
+    "worried": {
+      "label": "担忧",
+      "file": "expression-13-worried.png",
+      "use": "亏损、风险、压力、坏消息、民生困境"
+    },
+    "annoyed": {
+      "label": "抱臂吐槽",
+      "file": "expression-14-annoyed.png",
+      "use": "吐槽、质疑商家/平台、不满、辟谣"
+    },
+    "pleading": {
+      "label": "合十拜托感谢",
+      "file": "expression-15-pleading.png",
+      "use": "拜托关注、感谢、求三连、温情收尾"
+    },
+    "phone": {
+      "label": "看手机",
+      "file": "expression-16-phone.png",
+      "use": "刷热点、看新闻、手机相关、网友评论"
+    },
+    "notes": {
+      "label": "记笔记",
+      "file": "expression-17-notes.png",
+      "use": "划重点、教程步骤、总结要点、资料来源"
+    },
+    "celebrate": {
+      "label": "举手庆祝",
+      "file": "expression-18-celebrate.png",
+      "use": "成功、突破、好消息、涨粉/赚钱案例高潮"
     }
   },
   "ip": "定死唯一IP: 9格表情v3形象, 扁椭圆团子发夹简单小脸, 上半身不露腿; 分层body/eyes/mouth叠加动眼睛嘴巴, 见README.md",
@@ -91,7 +136,16 @@
     "expression-06-thumbs-up.png",
     "expression-07-wave.png",
     "expression-08-point.png",
-    "expression-09-wink.png"
+    "expression-09-wink.png",
+    "expression-10-explain.png",
+    "expression-11-counting.png",
+    "expression-12-shocked.png",
+    "expression-13-worried.png",
+    "expression-14-annoyed.png",
+    "expression-15-pleading.png",
+    "expression-16-phone.png",
+    "expression-17-notes.png",
+    "expression-18-celebrate.png"
   ],
-  "grid": "expressions-9grid.webp（总览参考，单张已切好，不要自己切）"
+  "grid": "expressions-9grid.webp + expressions-9grid-actions2.webp（总览参考，单张已切好共18张，不要自己切）"
 }

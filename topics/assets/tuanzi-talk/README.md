@@ -7,7 +7,7 @@
 构图：肚子以上上半身，不露腿、不露裙裤，不要补画下半身，不要拉长身体凑全身。
 
 ## 怎么让眼睛和嘴巴动（核心）
-不要用整图，不要切 9 格图。用分层叠加，所有图层都是 1024×1024 透明底 PNG，
+说话镜头不要只用一张整图定格，也不要自己去切 9 格图（单张已切好放在本文件夹，见下）。说话镜头用分层叠加，所有图层都是 1024×1024 透明底 PNG，
 同一画布、同一坐标，全部叠在 (0,0)，不要单独裁剪/缩放某一层；缩放就整组等比缩放。
 
 叠加顺序（从下到上）：
@@ -26,18 +26,36 @@
 - `body.png` / `eyes-open.png` / `eyes-closed.png`
 - `mouth-closed.png` / `mouth-half.png` / `mouth-open.png`
 - `full-open-closed.png` 睁眼闭嘴整图（静态版，透明底）
-- `expressions-9grid.webp` 9 格表情定稿图（惊讶/疑惑/思考/开心/严肃讲解/点头大拇指/挥手/指向讲解/眨眼），
-  用作每镜表情参考；需要该表情定格时可整格使用，但说话镜头优先用上面的分层版保证眨眼+口型。
+- `expressions-9grid.webp` 9 格表情动作定稿图（总览/参考，不要自己切，单张已切好见下）
+- 单张表情动作图（已切好、直接用，不要再切 9 格图）：
+  `expression-01-surprise.png` 惊讶托脸 / `expression-02-doubt.png` 疑惑问号 /
+  `expression-03-thinking.png` 思考托腮 / `expression-04-happy.png` 开心托脸 /
+  `expression-05-serious.png` 严肃讲解指点 / `expression-06-thumbs-up.png` 点头大拇指 /
+  `expression-07-wave.png` 挥手打招呼 / `expression-08-point.png` 指向讲解 /
+  `expression-09-wink.png` 眨眼比耶。均为深蓝底、上半身不露腿。
+  用法：按每镜文案情绪选对应单张做表情/动作定格、转场或强调帧（可轻微缩放/浮动入场）；
+  持续说话的镜头仍优先用分层版（body+眼睛+嘴巴）保证眨眼+口型，不要整段只贴一张单张不动。
+  不要只按六种分层组合做视频——表情动作要跟着文案换，9 张都要会用。
 - `expressions.json` 表情按文案匹配的机器可读预设
 - `anchors.json` 眼睛/嘴巴/发夹坐标框
 - `preview.png` / `preview-final-ip.png` 六种组合预览；`tuanzi-talk-preview.gif` 眨眼+口型动效预览
 
-## 表情按文案匹配
-Muse 每期在 topic 正文/storyboard 每镜标注 `expression`，合成端按标注选；没标注按口播情绪自动选：
-钩子/反转/意外数字=surprise；提问/质疑=doubt；原因分析/算账=thinking；
-利好/省钱/关注引导=happy；风险/处罚/严肃财经=serious；普通叙述/credits=neutral。
-同一镜只用一个表情，镜间切换；眨眼和口型在所有表情上叠加，不要因为换表情停掉眨眼/口型。
-预设细节（眼睛/嘴巴/动作/适用文案）见 `expressions.json`。
+## 表情动作按文案匹配（必做，不要只用六种分层组合）
+Muse 每期在 topic 正文/storyboard 每镜标注 `expression`，合成端按标注选单张表情动作图+分层预设；
+没标注时按口播文案情绪自动选，同一镜只用一个表情，镜间切换，不要整条视频一个表情到底：
+- 钩子/反转/意外数字/突发 = `expression-01-surprise.png`（surprise）
+- 提问/质疑/为什么/争议 = `expression-02-doubt.png`（doubt）
+- 原因分析/拆解/算账/对比 = `expression-03-thinking.png`（thinking）
+- 利好/省钱/好消息/开心结论 = `expression-04-happy.png`（happy）
+- 风险/处罚/亏损/严肃时政财经/提醒注意 = `expression-05-serious.png`（serious）
+- 肯定/推荐/做对了/结论点赞 = `expression-06-thumbs-up.png`（thumbs-up）
+- 开场打招呼/结尾再见/关注引导开场 = `expression-07-wave.png`（wave）
+- 指向数据/重点强调/看这里/讲解关键句 = `expression-08-point.png`（point）
+- 结尾关注/轻松收尾/彩蛋 = `expression-09-wink.png`（wink）
+- 普通叙述/credits = 分层 neutral（body+眼睛+嘴巴）
+眨眼和口型在说话镜头上全程叠加，不要因为换表情动作停掉眨眼/口型；
+单张图用于该镜表情/动作呈现时，配合轻微浮动/缩放，不要长时间静止贴图。
+预设细节（眼睛/嘴巴/动作/适用文案/对应单张文件）见 `expressions.json`。
 
 ## 换衣服
 这套是暖白毛衣版。换主题衣服时 Muse 会按定死 IP 重新给整套分层（坐标不变、发夹不变），

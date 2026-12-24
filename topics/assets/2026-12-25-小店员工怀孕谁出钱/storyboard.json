@@ -1,0 +1,664 @@
+{
+  "theme": {
+    "name": "小店暖灯",
+    "page": [
+      "#241A14",
+      "#33231B",
+      "#453025"
+    ],
+    "glowA": "#E9B44C55",
+    "glowB": "#7FB06944",
+    "grid": "#E9B44C22",
+    "gridSize": 46,
+    "ink": "#1D130E",
+    "text": "#FFF7EA",
+    "sub": "#E8D5BE",
+    "gold": "#E9B44C",
+    "mint": "#7FB069",
+    "coral": "#C75146",
+    "capBg": "#241A14DD",
+    "capText": "#FFFFFF",
+    "board": "#33231B",
+    "board2": "#453025",
+    "boardEdge": "#E9B44C55",
+    "boardGlow": "#E9B44C12"
+  },
+  "meta": {
+    "title": "员工刚转正就怀孕，小店这笔钱谁出",
+    "douyin": "员工刚转正就怀孕，小店每月多花多少钱",
+    "short": "小店谁出钱",
+    "cover": "员工刚转正|就说怀孕了|这笔钱谁出",
+    "voice": "+10%"
+  },
+  "shots": [
+    {
+      "kind": "hero",
+      "image": "hero.png",
+      "kicker": "微博热搜·小店用工",
+      "title": [
+        "员工刚转正",
+        "就说怀孕了"
+      ],
+      "tag": "店主自述·未核实",
+      "sub": "这笔钱到底谁出",
+      "note": "真实截图·图源搜狐转引原帖",
+      "expression": "surprise",
+      "action": "expression-01-surprise-transparent.png",
+      "lines": [
+        "员工试用期刚过，",
+        "社保刚缴上，",
+        "就说自己怀孕了。",
+        "小店老板直接懵了。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "image": "1.png",
+      "kicker": "先说清楚",
+      "title": "这是店主自述",
+      "sub": "真假还没核实",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "先说清楚，",
+        "这是56岁店主的自述，",
+        "事情真假还没核实，",
+        "不能先给员工定性。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "店主算的账",
+      "value": "4700",
+      "unit": "元",
+      "label": "每月实际用工成本",
+      "delta": "到手工资3000元",
+      "note": "店主自述口径",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "店主算了一笔账，",
+        "员工到手3000元，",
+        "加上社保，",
+        "每月成本接近4700元。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "他想协商",
+      "title": "给2万好聚好散",
+      "rows": [
+        [
+          "店主开价",
+          "2万元"
+        ],
+        [
+          "员工态度",
+          "不接受"
+        ],
+        [
+          "员工要求",
+          "社保工资不能停"
+        ]
+      ],
+      "unit": "",
+      "note": "据搜狐转述",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "他想给2万元，",
+        "双方好聚好散，",
+        "员工没有接受，",
+        "坚持休完产假。"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "评论吵翻了",
+      "title": "两边都有道理",
+      "left": {
+        "head": "替店主说话",
+        "items": [
+          "小店利润薄",
+          "顶岗养两个人"
+        ]
+      },
+      "right": {
+        "head": "替员工说话",
+        "items": [
+          "怀孕是权利",
+          "不能随意辞退"
+        ]
+      },
+      "vs": "对",
+      "note": "别把矛头对准个人",
+      "expression": "thinking",
+      "action": "expression-03-thinking-transparent.png",
+      "lines": [
+        "评论区吵翻了，",
+        "一边心疼小店，",
+        "一边说怀孕是权利，",
+        "其实两边都有道理。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "法律底线",
+      "title": "三期不能乱辞",
+      "rows": [
+        [
+          "ok",
+          "不得因怀孕降薪"
+        ],
+        [
+          "ok",
+          "不得随意辞退"
+        ],
+        [
+          "no",
+          "协商也要自愿"
+        ]
+      ],
+      "conclusion": "权利不能让",
+      "note": "女职工劳动保护特别规定",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "法律底线很明确，",
+        "不能因怀孕降薪，",
+        "也不能随意辞退，",
+        "协商更要双方自愿。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "产假多长",
+      "value": "98",
+      "unit": "天",
+      "label": "国家规定基础产假",
+      "delta": "各地还有延长假",
+      "note": "难产多胞胎另加",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "国家基础产假98天，",
+        "各地还有延长假，",
+        "难产和多胞胎，",
+        "还会再往上加。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "钱从哪来",
+      "title": "津贴不是老板全出",
+      "nodes": [
+        [
+          "已缴生育保险",
+          "基金付津贴"
+        ],
+        [
+          "没缴生育保险",
+          "单位按工资付"
+        ],
+        [
+          "社保单位部分",
+          "产假期间续缴"
+        ]
+      ],
+      "branch": [
+        "先看参保"
+      ],
+      "hit": [
+        "别算错账"
+      ],
+      "note": "社会保险法口径",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "这里有个误会，",
+        "缴了生育保险，",
+        "津贴由基金支付，",
+        "不是老板再发全工资。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "津贴怎么算",
+      "title": "按单位平均工资",
+      "rows": [
+        [
+          "计算口径",
+          "上年度月平均工资"
+        ],
+        [
+          "小店工资低",
+          "津贴可能偏低"
+        ],
+        [
+          "差额怎么办",
+          "各地口径有别"
+        ]
+      ],
+      "unit": "",
+      "note": "女职工劳动保护特别规定",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "津贴也不是乱算的，",
+        "按单位上年度，",
+        "职工月平均工资算，",
+        "小店工资低就容易偏低。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "但小店还要出",
+      "title": "三笔躲不掉",
+      "rows": [
+        [
+          "社保单位部分",
+          "产假期间续缴"
+        ],
+        [
+          "津贴差额",
+          "低了可能要补"
+        ],
+        [
+          "顶岗的人",
+          "又一份工资社保"
+        ]
+      ],
+      "unit": "",
+      "note": "差额口径各地有别",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "但小店还要出钱，",
+        "社保单位部分要续缴，",
+        "津贴低了可能补差，",
+        "顶岗又是一份开支。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "image": "2.png",
+      "kicker": "店主的家底",
+      "title": "退休金一千多",
+      "sub": "孩子刚上大学",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "店主自述退休金，",
+        "每月只有一千多，",
+        "孩子刚上大学，",
+        "小店撑着全家开销。"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "换个角度",
+      "title": "员工也怕没收入",
+      "left": {
+        "head": "员工这边",
+        "items": [
+          "产假没收入",
+          "孩子花销刚开始"
+        ]
+      },
+      "right": {
+        "head": "店主这边",
+        "items": [
+          "房租照样交",
+          "货款照样压"
+        ]
+      },
+      "vs": "怕",
+      "note": "两边都是普通人",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "换到员工角度，",
+        "产假没了收入，",
+        "孩子的花销刚开始，",
+        "她也不敢轻易松口。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "关店能躲吗",
+      "title": "注销也不是出路",
+      "nodes": [
+        [
+          "个体户注销",
+          "责任还在"
+        ],
+        [
+          "经济补偿",
+          "可能要赔"
+        ],
+        [
+          "津贴损失",
+          "也可能要担"
+        ]
+      ],
+      "branch": [
+        "躲不掉"
+      ],
+      "hit": [
+        "别走极端"
+      ],
+      "note": "据搜狐文章梳理",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "关店也躲不掉，",
+        "个体户注销之后，",
+        "补偿和津贴损失，",
+        "该担的还是要担。"
+      ]
+    },
+    {
+      "kind": "donut",
+      "kicker": "大公司和小店",
+      "title": "扛风险不一样",
+      "value": "一个萝卜一个坑",
+      "label": "小店的真实处境",
+      "items": [
+        [
+          "大公司",
+          "几百人分摊"
+        ],
+        [
+          "夫妻店",
+          "少一人就停摆"
+        ],
+        [
+          "一人店",
+          "老板自己顶上"
+        ]
+      ],
+      "note": "同一规则不同体量",
+      "expression": "thinking",
+      "action": "expression-03-thinking-transparent.png",
+      "lines": [
+        "大公司几百个人，",
+        "成本能摊开，",
+        "夫妻店少一个人，",
+        "生意可能就停摆。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "真正的矛盾",
+      "title": "生育成本谁分担",
+      "rows": [
+        [
+          "no",
+          "全压孕妇不行"
+        ],
+        [
+          "no",
+          "全压小店也不行"
+        ],
+        [
+          "ok",
+          "社会一起分担"
+        ]
+      ],
+      "conclusion": "共担才公平",
+      "note": "本期核心观点",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "真正的矛盾，",
+        "不是谁占谁便宜，",
+        "是生育成本，",
+        "到底该由谁分担。"
+      ]
+    },
+    {
+      "kind": "timeline",
+      "kicker": "已有地方在补",
+      "title": "社保补贴50%",
+      "nodes": [
+        [
+          "浙江",
+          "2022年试行"
+        ],
+        [
+          "上海",
+          "2025年起实施"
+        ],
+        [
+          "补贴",
+          "单位部分50%"
+        ]
+      ],
+      "note": "含以单位参保个体户",
+      "expression": "happy",
+      "action": "expression-04-happy-transparent.png",
+      "lines": [
+        "已经有地方在补，",
+        "浙江试行社保补贴，",
+        "上海也跟上了，",
+        "单位部分补一半。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "补贴多久",
+      "value": "6",
+      "unit": "个月",
+      "label": "从生育当月起补",
+      "delta": "先缴后补要申请",
+      "note": "上海浙江口径",
+      "expression": "notes",
+      "action": "expression-17-notes-transparent.png",
+      "lines": [
+        "补贴从生育当月算，",
+        "一共补6个月，",
+        "但要先缴后补，",
+        "还得自己去申请。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "江苏补得更多",
+      "value": "80",
+      "unit": "%",
+      "label": "三孩产假社保补贴",
+      "delta": "二孩补贴50%",
+      "note": "江苏财政厅口径",
+      "expression": "surprise",
+      "action": "expression-01-surprise-transparent.png",
+      "lines": [
+        "江苏补得更多一点，",
+        "二孩补一半社保，",
+        "三孩补到八成，",
+        "一共也是6个月。"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "还没补到位",
+      "title": "三个缺口",
+      "left": {
+        "head": "覆盖有限",
+        "items": [
+          "不是全国都有",
+          "一孩口径不一"
+        ]
+      },
+      "right": {
+        "head": "顶岗没人补",
+        "items": [
+          "招人成本还在",
+          "手续也不简单"
+        ]
+      },
+      "vs": "缺",
+      "note": "据公开政策梳理",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "可缺口也很明显，",
+        "不是全国都有，",
+        "顶岗成本没人补，",
+        "手续对小店也不简单。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "更好的办法",
+      "title": "让补贴自动到账",
+      "nodes": [
+        [
+          "生育信息共享",
+          "不用重复交材料"
+        ],
+        [
+          "小微店主优先",
+          "个体户单独照顾"
+        ],
+        [
+          "顶岗也有支持",
+          "别让小店停摆"
+        ]
+      ],
+      "branch": [
+        "社会共担"
+      ],
+      "hit": [
+        "两边都松口气"
+      ],
+      "note": "团子的建议",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "更好的办法，",
+        "是补贴自动到账，",
+        "小微店主优先照顾，",
+        "顶岗也给一点支持。"
+      ]
+    },
+    {
+      "kind": "donut",
+      "kicker": "算总账",
+      "title": "双份开支最致命",
+      "value": "双份",
+      "label": "小店最怕的账",
+      "items": [
+        [
+          "原员工",
+          "社保续缴"
+        ],
+        [
+          "顶岗的人",
+          "工资加社保"
+        ],
+        [
+          "房租货款",
+          "一分不少"
+        ]
+      ],
+      "note": "粗算口径见topic",
+      "expression": "shocked",
+      "action": "expression-12-shocked-transparent.png",
+      "lines": [
+        "真正致命的是双份，",
+        "这边社保续着，",
+        "那边顶岗发着，",
+        "房租货款一分不少。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "最怕的后果",
+      "title": "越不敢招育龄女性",
+      "rows": [
+        [
+          "no",
+          "小店怕一次拖垮"
+        ],
+        [
+          "no",
+          "面试先问婚育"
+        ],
+        [
+          "ok",
+          "共担才能破局"
+        ]
+      ],
+      "conclusion": "别让保护变歧视",
+      "note": "长远影响",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "最怕的是以后，",
+        "小店更不敢招，",
+        "育龄女性了，",
+        "保护反而变成歧视。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "说到底",
+      "title": "别让弱者为难弱者",
+      "rows": [
+        [
+          "ok",
+          "孕妇权利要保"
+        ],
+        [
+          "ok",
+          "小店生存要顾"
+        ],
+        [
+          "ok",
+          "成本社会共担"
+        ]
+      ],
+      "conclusion": "这才是出路",
+      "note": "你站哪一边",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "说到底，",
+        "孕妇的权利要保，",
+        "小店的生存也要顾，",
+        "别让弱者为难弱者。"
+      ]
+    },
+    {
+      "kind": "credits",
+      "kicker": "资料来源",
+      "title": "来源",
+      "items": [
+        {
+          "tag": "搜狐",
+          "title": "小店员工刚交社保就说怀孕",
+          "url": "https://www.sohu.com/a/1118727833_665455"
+        },
+        {
+          "tag": "上海人社局",
+          "title": "女职工产假期间社保补贴通知",
+          "url": "https://rsj.sh.gov.cn/tjypx_17728/20250808/t0035_1434756.html"
+        },
+        {
+          "tag": "江苏财政厅",
+          "title": "女职工产假期间社保补贴政策",
+          "url": "http://czt.jiangsu.gov.cn/art/2022/5/27/art_7847_10464109.html"
+        }
+      ],
+      "foot": "原帖为店主自述，真假未核实",
+      "expression": "wink",
+      "action": "expression-09-wink-transparent.png",
+      "lines": [
+        "你觉得该谁分担？",
+        "资料来源在最后一屏。",
+        "关注团子科技说，",
+        "看懂热点背后的钱和生活。"
+      ]
+    }
+  ]
+}

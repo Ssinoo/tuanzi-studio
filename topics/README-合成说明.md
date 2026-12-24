@@ -66,3 +66,8 @@
 - **表情按文案匹配**：读 `topics/assets/tuanzi-talk/expressions.json` 六个预设。Muse 每期在 topic 正文/storyboard 每镜标注 `expression`，按标注选；没标注按口播情绪自动选：钩子/反转/意外数字=surprise，提问/质疑=doubt，原因分析/算账=thinking，利好/省钱/关注引导=happy，风险/处罚/严肃财经=serious，普通叙述/credits=neutral。
 - 同一镜只用一个表情，镜间切换不要逐帧乱跳；眨眼和口型在所有表情上叠加，换表情不停眨眼/口型。
 - 换衣服时 Muse 重给整套上半身分层（表情预设不变、坐标不变），不要自己切旧合集图、不要把新衣服贴旧 body 硬凑。
+
+## 团子定死IP分层素材（2026-12-25 必用）
+- 唯一IP形象已定死：`topics/assets/tuanzi-talk/expressions-9grid.webp` 9格表情形象，不要改形象/发夹（扁椭圆白团子+简单小脸），上半身不露腿。
+- 眼睛嘴巴可动用分层：body.png + eyes-open/eyes-closed + mouth-closed/mouth-half/mouth-open，1024x1024透明底同坐标叠(0,0)；眨眼每2.5-4秒切闭眼120-180ms，口型按配音音量三档切。不要切9格图做动画，不要整图淡入淡出。
+- 表情按文案匹配见 tuanzi-talk/expressions.json 与 README.md；换衣服 Muse 重给整套分层，坐标不变。

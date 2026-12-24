@@ -1,0 +1,253 @@
+{
+  "theme": {
+    "name": "冬日暖炉",
+    "page": [
+      "#1A0F14",
+      "#2B1620",
+      "#3D1E28"
+    ],
+    "glowA": "#FF8A3D55",
+    "glowB": "#E6394644",
+    "grid": "#FF8A3D22",
+    "gridSize": 46,
+    "ink": "#140A0E",
+    "text": "#FFF6EC",
+    "sub": "#E8C9B8",
+    "gold": "#FF8A3D",
+    "mint": "#2EC4B6",
+    "coral": "#E63946",
+    "capBg": "#1A0F14DD",
+    "capText": "#FFFFFF",
+    "board": "#2B1620",
+    "board2": "#3D1E28",
+    "boardEdge": "#FF8A3D55",
+    "boardGlow": "#FF8A3D12"
+  },
+  "meta": {
+    "title": "山姆199元加热马甲卖断货，值不值？",
+    "douyin": "199块9的加热马甲，为什么卖断货？",
+    "short": "加热马甲",
+    "cover": "199块9马甲|卖到断货|充绒只有40克",
+    "voice": "+10%"
+  },
+  "shots": [
+    {
+      "kind": "hero",
+      "image": "hero.png",
+      "kicker": "百度热搜第5",
+      "title": [
+        "199块9马甲",
+        "卖到断货"
+      ],
+      "tag": "能自己发热",
+      "sub": "山姆温控羽绒马甲",
+      "note": "真实图片·图源凤凰网",
+      "expression": "surprise",
+      "action": "expression-01-surprise.png",
+      "lines": [
+        "一件马甲199块9，",
+        "为什么卖到断货？",
+        "它能自己发热。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "image": "1.png",
+      "kicker": "真实标签",
+      "title": "三档调温",
+      "note": "图源：凤凰网/潮萧山",
+      "expression": "explain",
+      "action": "expression-10-explain.png",
+      "lines": [
+        "女款199块9，",
+        "男款229块9。",
+        "口袋里藏着USB线，",
+        "接充电宝就能加热。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "先看充绒量",
+      "value": "34-40",
+      "unit": "克",
+      "label": "M-L码充绒量",
+      "delta": "绒子含量90%",
+      "note": "绒不算多",
+      "expression": "counting",
+      "action": "expression-11-counting.png",
+      "lines": [
+        "但先看充绒量，",
+        "M到L码只有34到40克。",
+        "绒子含量90%，",
+        "绒却真的不算多。"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "买的是什么",
+      "title": "一半羽绒一半电热",
+      "left": {
+        "head": "羽绒马甲",
+        "items": [
+          "90%绒子",
+          "轻薄保暖"
+        ]
+      },
+      "right": {
+        "head": "电热毯",
+        "items": [
+          "三档调温",
+          "背部发热"
+        ]
+      },
+      "vs": "加",
+      "note": "随身热源",
+      "expression": "doubt",
+      "action": "expression-02-doubt.png",
+      "lines": [
+        "所以你买的，",
+        "一半是羽绒，",
+        "一半是电热毯。",
+        "三档调温热背部。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "image": "2.png",
+      "kicker": "售罄截图",
+      "title": "只剩绿色XXL",
+      "note": "图源：凤凰网",
+      "expression": "shocked",
+      "action": "expression-12-shocked.png",
+      "lines": [
+        "月初一度断货，",
+        "只能线下买。",
+        "12月24日武汉多地，",
+        "女款只剩绿色XXL。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "好评与吐槽",
+      "title": "香还是鸡肋",
+      "rows": [
+        [
+          "好评",
+          "热乎能机洗"
+        ],
+        [
+          "吐槽",
+          "充电宝麻烦"
+        ],
+        [
+          "小宝",
+          "容易没电"
+        ],
+        [
+          "大宝",
+          "又厚又重"
+        ]
+      ],
+      "unit": "",
+      "note": "评价两极",
+      "expression": "worried",
+      "action": "expression-13-worried.png",
+      "lines": [
+        "好评说热乎还能机洗，",
+        "吐槽也很实在。",
+        "小充电宝容易没电，",
+        "大的又厚又重。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "万物皆可加热",
+      "title": "连椅子都加热",
+      "nodes": [
+        [
+          "加热马甲",
+          "199块9"
+        ],
+        [
+          "加热露营椅",
+          "169块9"
+        ],
+        [
+          "共同点",
+          "靠充电宝"
+        ]
+      ],
+      "branch": [
+        "取暖创新"
+      ],
+      "hit": [
+        "卖到断货"
+      ],
+      "note": "山姆取暖线",
+      "expression": "thinking",
+      "action": "expression-03-thinking.png",
+      "lines": [
+        "山姆连露营椅，",
+        "都做成了加热款。",
+        "售价169块9，",
+        "同样靠充电宝。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "值不值",
+      "title": "看场景",
+      "rows": [
+        [
+          "久坐通勤",
+          "确实香"
+        ],
+        [
+          "替代厚羽绒",
+          "先想40克绒"
+        ]
+      ],
+      "conclusion": "怕冷久坐可买",
+      "note": "别当厚羽绒",
+      "expression": "serious",
+      "action": "expression-05-serious.png",
+      "lines": [
+        "值不值看场景，",
+        "久坐怕冷确实香。",
+        "想替代厚羽绒，",
+        "先想想40克绒。"
+      ]
+    },
+    {
+      "kind": "credits",
+      "kicker": "资料来源",
+      "title": "来源",
+      "items": [
+        {
+          "tag": "凤凰网",
+          "title": "山姆199元羽绒服卖爆",
+          "url": "https://feng.ifeng.com/c/8z7SGqnlZ7K"
+        },
+        {
+          "tag": "新浪财经",
+          "title": "山姆控温羽绒服卖断货",
+          "url": "https://finance.sina.cn/2026-12-02/detail-inkatexm2630780.d.html"
+        },
+        {
+          "tag": "网易",
+          "title": "山姆把钓鱼服卖爆了",
+          "url": "https://www.163.com/dy/article/LE24P7260556BRZY.html"
+        }
+      ],
+      "foot": "关注团子科技说，每天带你看懂热点背后的钱和生活",
+      "expression": "wink",
+      "action": "expression-09-wink.png",
+      "lines": [
+        "你会花199块9买吗？",
+        "资料来源在最后一屏。",
+        "关注团子科技说，",
+        "看懂热点背后的钱和生活。"
+      ]
+    }
+  ]
+}

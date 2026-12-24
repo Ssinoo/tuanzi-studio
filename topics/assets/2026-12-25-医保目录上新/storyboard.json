@@ -1,0 +1,264 @@
+{
+  "theme": {
+    "name": "医保蓝绿",
+    "page": [
+      "#071820",
+      "#0C2733",
+      "#123847"
+    ],
+    "glowA": "#2EC4A655",
+    "glowB": "#1B7F9E44",
+    "grid": "#2EC4A622",
+    "gridSize": 46,
+    "ink": "#06141A",
+    "text": "#F2FBF8",
+    "sub": "#B8D8D2",
+    "gold": "#F2A93B",
+    "mint": "#2EC4A6",
+    "coral": "#1B9AAA",
+    "capBg": "#071820DD",
+    "capText": "#FFFFFF",
+    "board": "#0C2733",
+    "board2": "#123847",
+    "boardEdge": "#2EC4A655",
+    "boardGlow": "#2EC4A612"
+  },
+  "meta": {
+    "title": "129万抗癌针进医保，新增107种药",
+    "douyin": "129万一支的抗癌针，医保谈到28.86万",
+    "short": "医保上新",
+    "cover": "129万抗癌针|进医保了|新增107种药",
+    "voice": "+10%"
+  },
+  "shots": [
+    {
+      "kind": "hero",
+      "image": "hero.png",
+      "kicker": "百度热搜·医保目录上新",
+      "title": [
+        "129万抗癌针",
+        "进医保了"
+      ],
+      "tag": "明年元旦执行",
+      "sub": "新增107种药品",
+      "note": "真实图片·图源央广网",
+      "expression": "surprise",
+      "action": "expression-01-surprise-transparent.png",
+      "lines": [
+        "一支129万元的抗癌针，",
+        "这次真进医保了。",
+        "明年元旦起执行。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "这次上新多少",
+      "value": "107",
+      "unit": "种",
+      "label": "新增药品",
+      "delta": "51种一类创新药",
+      "note": "目录总数3331种",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "这次新增107种药品，",
+        "51种是一类创新药。",
+        "目录总数3331种，",
+        "还调出了34种。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "新增分三类",
+      "title": "补空白·提疗效·降负担",
+      "items": [
+        [
+          "补空白",
+          "没药可报的病"
+        ],
+        [
+          "提疗效",
+          "效果更好副作用小"
+        ],
+        [
+          "降负担",
+          "同类药更便宜"
+        ]
+      ],
+      "note": "不是只凑数量",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "新增药分三类，",
+        "一类补保障空白，",
+        "一类提升疗效，",
+        "一类压低费用。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "image": "1.png",
+      "kicker": "补上了哪些",
+      "title": "偏头痛·血友病·罕见病",
+      "note": "图源：央广网",
+      "expression": "thinking",
+      "action": "expression-03-thinking-transparent.png",
+      "lines": [
+        "偏头痛、血友病，",
+        "儿童罕见病用药，",
+        "这次都补上了。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "最贵的一支",
+      "title": "129万谈到28.86万",
+      "rows": [
+        [
+          "原价",
+          "129万元/支"
+        ],
+        [
+          "支付标准",
+          "28.86万元/支"
+        ],
+        [
+          "少了",
+          "100多万元"
+        ]
+      ],
+      "unit": "",
+      "note": "瑞基奥仑赛",
+      "expression": "shocked",
+      "action": "expression-12-shocked-transparent.png",
+      "lines": [
+        "最贵的是瑞基奥仑赛，",
+        "原价129万元一支，",
+        "医保支付28.86万元，",
+        "少了100多万元。"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "它是什么药",
+      "title": "一人一药",
+      "left": {
+        "head": "抽T细胞",
+        "items": [
+          "自己身上抽",
+          "体外改造"
+        ]
+      },
+      "right": {
+        "head": "再回输",
+        "items": [
+          "精准打肿瘤",
+          "只用一次"
+        ]
+      },
+      "vs": "到",
+      "note": "CAR-T细胞治疗",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "它不是普通针剂，",
+        "是抽自己的T细胞，",
+        "改造后再回输。",
+        "一人一药，只用一次。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "医保为什么敢接",
+      "title": "三本账算清了",
+      "nodes": [
+        [
+          "人群",
+          "多轮治疗失败"
+        ],
+        [
+          "频次",
+          "一次性治疗"
+        ],
+        [
+          "企业",
+          "进医保能放量"
+        ]
+      ],
+      "branch": [
+        "基金压力可控"
+      ],
+      "hit": [
+        "谈成了"
+      ],
+      "note": "不是单方面压价",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "多轮治疗失败才适用，",
+        "又是一次性治疗，",
+        "医保基金扛得住，",
+        "药企放量也能算账。"
+      ]
+    },
+    {
+      "kind": "timeline",
+      "kicker": "落到你手里",
+      "title": "自付有望10万内",
+      "items": [
+        [
+          "自付",
+          "有望10万内"
+        ],
+        [
+          "找药",
+          "医保找药查"
+        ],
+        [
+          "比价",
+          "小程序比三家"
+        ]
+      ],
+      "note": "各地政策有差异·配图2.png图源央广网",
+      "expression": "phone",
+      "action": "expression-16-phone-transparent.png",
+      "lines": [
+        "自付有望10万元内，",
+        "各地政策有差异。",
+        "手机能找药比价，",
+        "先查再跑医院。"
+      ]
+    },
+    {
+      "kind": "credits",
+      "kicker": "资料来源",
+      "title": "来源",
+      "items": [
+        {
+          "tag": "新华社/中国日报网",
+          "title": "医保目录上新 这些药纳入报销",
+          "url": "https://cn.chinadaily.com.cn/a/202612/24/WS6b2d1be2e4b0e14252fd31fc.html"
+        },
+        {
+          "tag": "央广网",
+          "title": "百万元抗癌针诊疗进医保",
+          "url": "https://news.cnr.cn/native/gd/20261223/t20261223_527912985.shtml"
+        },
+        {
+          "tag": "凤凰网/潮新闻",
+          "title": "让新药好药用得上报得了",
+          "url": "https://feng.ifeng.com/c/8z7fYBUvPHo"
+        }
+      ],
+      "foot": "关注团子科技说，每天带你看懂热点背后的钱和生活",
+      "expression": "wink",
+      "action": "expression-09-wink-transparent.png",
+      "lines": [
+        "你家有长期吃药的人吗？",
+        "资料来源在最后一屏。",
+        "关注团子科技说，",
+        "看懂热点背后的钱和生活。"
+      ]
+    }
+  ]
+}

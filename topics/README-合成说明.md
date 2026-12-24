@@ -68,6 +68,8 @@
 - 换衣服时 Muse 重给整套上半身分层（表情预设不变、坐标不变），不要自己切旧合集图、不要把新衣服贴旧 body 硬凑。
 
 ## 团子定死IP分层素材（2026-12-25 必用）
-- 唯一IP形象已定死：`topics/assets/tuanzi-talk/expressions-9grid.webp` 9格表情形象，不要改形象/发夹（扁椭圆白团子+简单小脸），上半身不露腿。
-- 眼睛嘴巴可动用分层：body.png + eyes-open/eyes-closed + mouth-closed/mouth-half/mouth-open，1024x1024透明底同坐标叠(0,0)；眨眼每2.5-4秒切闭眼120-180ms，口型按配音音量三档切。不要切9格图做动画，不要整图淡入淡出。
-- 表情按文案匹配见 tuanzi-talk/expressions.json 与 README.md；换衣服 Muse 重给整套分层，坐标不变。
+- 唯一IP形象已定死：`topics/assets/tuanzi-talk/expressions-9grid.webp` 9格表情动作形象，不要改形象/发夹（扁椭圆白团子+简单小脸），上半身不露腿。
+- 表情动作单张已切好放在同一文件夹 `topics/assets/tuanzi-talk/`，直接用、不要自己切9格图，也不要只按六种分层组合做视频：expression-01-surprise惊讶 / 02-doubt疑惑 / 03-thinking思考 / 04-happy开心 / 05-serious严肃讲解 / 06-thumbs-up大拇指 / 07-wave挥手 / 08-point指向讲解 / 09-wink眨眼比耶（均为.png）。
+- 表情动作按文案选：每镜按storyboard标注的expression选对应单张；没标注按口播情绪选（钩子反转=01、提问质疑=02、分析算账=03、利好开心=04、风险严肃=05、肯定推荐=06、开场结尾打招呼=07、指向数据重点=08、结尾关注轻松收尾=09、普通叙述=分层neutral）。同一镜一个表情、镜间切换，不要整条一个表情到底。详见 tuanzi-talk/README.md 与 expressions.json。
+- 眼睛嘴巴可动用分层：body.png + eyes-open/eyes-closed + mouth-closed/mouth-half/mouth-open，1024x1024透明底同坐标叠(0,0)；眨眼每2.5-4秒切闭眼120-180ms，口型按配音音量三档切。持续说话镜头用分层保证眨眼+口型，单张表情图做该镜表情/动作呈现并轻微浮动，不要长时间静止贴图，不要整图淡入淡出代替眨眼口型。
+- 换衣服 Muse 重给整套分层，坐标不变；默认暖白毛衣，特殊文案才换。

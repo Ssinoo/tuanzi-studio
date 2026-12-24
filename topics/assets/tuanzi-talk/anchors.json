@@ -1,0 +1,29 @@
+{
+  "canvas": [
+    1024,
+    1024
+  ],
+  "eye_left_box": [
+    325,
+    438,
+    445,
+    548
+  ],
+  "eye_right_box": [
+    535,
+    438,
+    655,
+    548
+  ],
+  "mouth_box": [
+    458,
+    558,
+    528,
+    600
+  ],
+  "mouth_center": [
+    493,
+    582
+  ],
+  "note": "all layers same 1024x1024 canvas, stack at (0,0) no offset"
+}

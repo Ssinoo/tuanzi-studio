@@ -1,0 +1,215 @@
+{
+  "version": "v4-normalized-2026-12-25",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "target": {
+    "head_width_median_vs_body": 644,
+    "eye_dist_vs_body": 240,
+    "face_cx": 512,
+    "hair_top_y": 70,
+    "bottom_y": 1000
+  },
+  "method": "uniform scale by geometric mean of head-width and eye-distance vs layered body.png (09 wink head-only, 18 capped for raised hands, 11 turned-face half shift); face center/top/bottom anchors aligned; sweater bottom cropped or strip-extended to y=1000; character itself never non-uniformly stretched",
+  "items": [
+    {
+      "file": "expression-01-surprise-transparent.png",
+      "bbox_after": [
+        143,
+        67,
+        898,
+        1000
+      ],
+      "eye_dist_after": 240.0,
+      "face_cx_after": 511.0
+    },
+    {
+      "file": "expression-02-doubt-transparent.png",
+      "bbox_after": [
+        153,
+        68,
+        906,
+        1000
+      ],
+      "eye_dist_after": 240.0,
+      "face_cx_after": 511.0
+    },
+    {
+      "file": "expression-03-thinking-transparent.png",
+      "bbox_after": [
+        164,
+        70,
+        895,
+        1000
+      ],
+      "eye_dist_after": 240.0,
+      "face_cx_after": 511.0
+    },
+    {
+      "file": "expression-04-happy-transparent.png",
+      "bbox_after": [
+        155,
+        68,
+        907,
+        1000
+      ],
+      "eye_dist_after": 238.0,
+      "face_cx_after": 512.0
+    },
+    {
+      "file": "expression-05-serious-transparent.png",
+      "bbox_after": [
+        129,
+        68,
+        890,
+        1000
+      ],
+      "eye_dist_after": 236.0,
+      "face_cx_after": 511.0
+    },
+    {
+      "file": "expression-06-thumbs-up-transparent.png",
+      "bbox_after": [
+        138,
+        68,
+        892,
+        1000
+      ],
+      "eye_dist_after": 234.0,
+      "face_cx_after": 510.0
+    },
+    {
+      "file": "expression-07-wave-transparent.png",
+      "bbox_after": [
+        31,
+        68,
+        903,
+        1000
+      ],
+      "eye_dist_after": 239.0,
+      "face_cx_after": 514.5
+    },
+    {
+      "file": "expression-08-point-transparent.png",
+      "bbox_after": [
+        165,
+        70,
+        895,
+        1000
+      ],
+      "eye_dist_after": 236.0,
+      "face_cx_after": 511.0
+    },
+    {
+      "file": "expression-09-wink-transparent.png",
+      "bbox_after": [
+        154,
+        68,
+        1009,
+        1000
+      ],
+      "eye_dist_after": 265.0,
+      "face_cx_after": 508.5
+    },
+    {
+      "file": "expression-10-explain-transparent.png",
+      "bbox_after": [
+        93,
+        68,
+        921,
+        1000
+      ],
+      "eye_dist_after": 238.0,
+      "face_cx_after": 512.0
+    },
+    {
+      "file": "expression-11-counting-transparent.png",
+      "bbox_after": [
+        115,
+        67,
+        856,
+        1000
+      ],
+      "eye_dist_after": 236.0,
+      "face_cx_after": 550.0
+    },
+    {
+      "file": "expression-12-shocked-transparent.png",
+      "bbox_after": [
+        158,
+        68,
+        915,
+        1000
+      ],
+      "eye_dist_after": 238.0,
+      "face_cx_after": 510.0
+    },
+    {
+      "file": "expression-13-worried-transparent.png",
+      "bbox_after": [
+        162,
+        69,
+        904,
+        1000
+      ],
+      "eye_dist_after": 237.0,
+      "face_cx_after": 509.5
+    },
+    {
+      "file": "expression-14-annoyed-transparent.png",
+      "bbox_after": [
+        162,
+        69,
+        888,
+        1000
+      ],
+      "eye_dist_after": 243.0,
+      "face_cx_after": 510.5
+    },
+    {
+      "file": "expression-15-pleading-transparent.png",
+      "bbox_after": [
+        170,
+        68,
+        896,
+        1000
+      ],
+      "eye_dist_after": 241.0,
+      "face_cx_after": 510.5
+    },
+    {
+      "file": "expression-16-phone-transparent.png",
+      "bbox_after": [
+        168,
+        67,
+        896,
+        1000
+      ],
+      "eye_dist_after": 242.0,
+      "face_cx_after": 509.0
+    },
+    {
+      "file": "expression-17-notes-transparent.png",
+      "bbox_after": [
+        169,
+        68,
+        897,
+        1000
+      ],
+      "eye_dist_after": 241.0,
+      "face_cx_after": 509.5
+    },
+    {
+      "file": "expression-18-celebrate-transparent.png",
+      "bbox_after": [
+        49,
+        68,
+        1005,
+        1000
+      ],
+      "eye_dist_after": 217.0,
+      "face_cx_after": 506.5
+    }
+  ]
+}

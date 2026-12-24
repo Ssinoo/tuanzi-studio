@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-25-final-ip-locked-expressions-18",
+  "version": "2026-12-25-v4-normalized-18",
   "framing": "肚子以上上半身，不露腿；整组等比缩放，底部裁切在肚子/腰部，不要补画下半身",
   "how_to_match": "Muse每期在topic/storyboard每镜标注expression（18个动作里选，与口播情绪对齐）；合成端按标注选对应单张expression-*.png+分层预设。没标注按口播情绪选。不要只用六种分层组合、不要整条一个表情；同一镜一个表情，镜间切换；说话镜头眨眼口型全程叠加。",
   "presets": {
@@ -147,5 +147,16 @@
     "expression-17-notes-transparent.png",
     "expression-18-celebrate-transparent.png"
   ],
-  "grid": "expressions-9grid.webp + expressions-9grid-actions2.webp（总览参考，单张已切好共18张，不要自己切）"
+  "grid": "expressions-9grid.webp + expressions-9grid-actions2.webp（总览参考，单张已切好共18张，不要自己切）",
+  "normalization": {
+    "file": "normalization.json",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "hair_top_y": 70,
+    "bottom_y": 1000,
+    "face_cx": 512,
+    "note": "18张已统一高度/大小/锚点: 按头宽+眼距对齐分层body等比缩放(人物不拉伸), 发顶y≈67-70, 底边y=1000, 脸中心x≈512(11侧脸/18举手略偏); 合成端整图同尺寸同位置叠放, 不要再逐张缩放/裁切对齐"
+  }
 }

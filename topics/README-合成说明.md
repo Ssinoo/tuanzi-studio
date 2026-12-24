@@ -128,3 +128,8 @@
 - 18 张表情已统一：1024×1024 透明底，发顶 y≈67–70、底边 y=1000、脸中心 x≈512，头大小与分层 body 对齐。
 - 合成端整图同尺寸同位置叠放逐镜换图，不要逐张再缩放/裁切/按 bbox 对齐（动作不同 bbox 宽不同是正常的）。
 - 明细见 `topics/assets/tuanzi-talk/normalization.json`，验收图 `expressions-18-transparent-preview.png`。
+
+## 每个表情都能说话 v4（2026-12-25 必用）
+- 18 个表情每个都有自己的分层版：`topics/assets/tuanzi-talk/talk-layers/expression-XX-名称/`（base.png + eyes-open/eyes-closed + mouth-closed/mouth-half/mouth-open，1024×1024 透明底同坐标叠 (0,0)）。
+- storyboard 每镜 expression 选哪个表情就用哪个文件夹整组说话：口型按配音音量三档切、停顿 closed，眨眼每 2.5–4 秒切 eyes-closed 120–180ms，整组呼吸浮动同步。不要静态单张贴整镜，不要把旧 eyes/mouth 叠到表情单张上。
+- 12-shocked 双手捂嘴 mouth 为空，只作短反应镜后切其他表情；09 wink/18 闭眼笑为本体，mouth 照常说话。IP 宽占画面 18–22%、毛衣完整、抬到字幕上方，出片前抽帧验收无双眼双嘴。

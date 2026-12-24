@@ -78,3 +78,9 @@
 - 动作单张共18张在 `topics/assets/tuanzi-talk/`（expression-01~18），已切好直接用，不要自己切合集图。定死IP、上半身不露腿、扁椭圆团子发夹简单小脸。
 - 新增10-18：摊手讲解/掰手指算账/捂嘴震惊/担忧/抱臂吐槽/合十拜托感谢/看手机/记笔记/举手庆祝，用法见 tuanzi-talk/README.md 与 expressions.json。
 - Muse 每期在 topic/storyboard 每镜标注 expression（18张里选），与口播文案情绪对齐，合成端按标注选，不要乱配、不要整条只用一张；说话镜头分层眨眼口型全程叠加。
+
+## 团子动作图透明底（2026-12-25 修正，必用）
+- 18 张动作图用透明底版：`topics/assets/tuanzi-talk/expression-XX-*-transparent.png`（1024×1024 RGBA）。
+  **旧带深蓝底版（无 -transparent 后缀）禁用**，叠上去是蓝方块，这就是上一条视频全程一张中性图的原因。
+- 按 storyboard 每镜 `expression` 逐镜换动作图、镜间淡入淡出，动作对齐口播文案；不要全程只用 body.png。
+- IP 宽度约画面宽 18–22%，抬到字幕条上方不被切。出片前交每镜抽帧总览验收（表情动作对不对、有无蓝方块）。

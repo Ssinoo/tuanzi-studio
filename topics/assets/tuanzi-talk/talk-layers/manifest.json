@@ -1,0 +1,287 @@
+{
+  "version": "2026-12-25-talk-layers-v1",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "stack": [
+    "base.png",
+    "eyes-open.png|eyes-closed.png",
+    "mouth-closed.png|mouth-half.png|mouth-open.png"
+  ],
+  "blink": "每2.5-4秒切eyes-closed 120-180ms",
+  "mouth": "按配音音量三档 closed/half/open，停顿closed",
+  "note": "18表情每张都有自己的base+eyes+mouth分层，同1024画布同坐标叠(0,0)，整组等比缩放；12-shocked双手捂嘴，mouth层为空(捂嘴本身)，只作短反应镜后切其他表情说话；09右眼wink/18闭眼笑为表情本体，eyes-open保留本体，eyes-closed为眨眼帧",
+  "expressions": {
+    "01-surprise": {
+      "dir": "talk-layers/expression-01-surprise/",
+      "eye_left": [
+        395,
+        475
+      ],
+      "eye_right": [
+        635,
+        475
+      ],
+      "mouth": [
+        512,
+        605
+      ]
+    },
+    "02-doubt": {
+      "dir": "talk-layers/expression-02-doubt/",
+      "eye_left": [
+        385,
+        480
+      ],
+      "eye_right": [
+        625,
+        460
+      ],
+      "mouth": [
+        505,
+        590
+      ]
+    },
+    "03-thinking": {
+      "dir": "talk-layers/expression-03-thinking/",
+      "eye_left": [
+        390,
+        475
+      ],
+      "eye_right": [
+        630,
+        460
+      ],
+      "mouth": [
+        510,
+        590
+      ]
+    },
+    "04-happy": {
+      "dir": "talk-layers/expression-04-happy/",
+      "eye_left": [
+        395,
+        475
+      ],
+      "eye_right": [
+        635,
+        470
+      ],
+      "mouth": [
+        515,
+        595
+      ]
+    },
+    "05-serious": {
+      "dir": "talk-layers/expression-05-serious/",
+      "eye_left": [
+        390,
+        475
+      ],
+      "eye_right": [
+        630,
+        465
+      ],
+      "mouth": [
+        512,
+        590
+      ]
+    },
+    "06-thumbs-up": {
+      "dir": "talk-layers/expression-06-thumbs-up/",
+      "eye_left": [
+        395,
+        470
+      ],
+      "eye_right": [
+        635,
+        465
+      ],
+      "mouth": [
+        515,
+        585
+      ]
+    },
+    "07-wave": {
+      "dir": "talk-layers/expression-07-wave/",
+      "eye_left": [
+        395,
+        480
+      ],
+      "eye_right": [
+        635,
+        470
+      ],
+      "mouth": [
+        515,
+        595
+      ]
+    },
+    "08-point": {
+      "dir": "talk-layers/expression-08-point/",
+      "eye_left": [
+        395,
+        475
+      ],
+      "eye_right": [
+        630,
+        465
+      ],
+      "mouth": [
+        515,
+        590
+      ]
+    },
+    "09-wink": {
+      "dir": "talk-layers/expression-09-wink/",
+      "eye_left": [
+        390,
+        475
+      ],
+      "eye_right": [
+        635,
+        465
+      ],
+      "mouth": [
+        515,
+        590
+      ]
+    },
+    "10-explain": {
+      "dir": "talk-layers/expression-10-explain/",
+      "eye_left": [
+        395,
+        475
+      ],
+      "eye_right": [
+        635,
+        465
+      ],
+      "mouth": [
+        515,
+        590
+      ]
+    },
+    "11-counting": {
+      "dir": "talk-layers/expression-11-counting/",
+      "eye_left": [
+        435,
+        535
+      ],
+      "eye_right": [
+        645,
+        565
+      ],
+      "mouth": [
+        535,
+        635
+      ]
+    },
+    "12-shocked": {
+      "dir": "talk-layers/expression-12-shocked/",
+      "eye_left": [
+        395,
+        480
+      ],
+      "eye_right": [
+        635,
+        475
+      ],
+      "mouth": [
+        512,
+        600
+      ]
+    },
+    "13-worried": {
+      "dir": "talk-layers/expression-13-worried/",
+      "eye_left": [
+        390,
+        485
+      ],
+      "eye_right": [
+        630,
+        475
+      ],
+      "mouth": [
+        512,
+        600
+      ]
+    },
+    "14-annoyed": {
+      "dir": "talk-layers/expression-14-annoyed/",
+      "eye_left": [
+        390,
+        485
+      ],
+      "eye_right": [
+        635,
+        470
+      ],
+      "mouth": [
+        515,
+        595
+      ]
+    },
+    "15-pleading": {
+      "dir": "talk-layers/expression-15-pleading/",
+      "eye_left": [
+        395,
+        480
+      ],
+      "eye_right": [
+        635,
+        470
+      ],
+      "mouth": [
+        515,
+        595
+      ]
+    },
+    "16-phone": {
+      "dir": "talk-layers/expression-16-phone/",
+      "eye_left": [
+        395,
+        485
+      ],
+      "eye_right": [
+        635,
+        475
+      ],
+      "mouth": [
+        515,
+        595
+      ]
+    },
+    "17-notes": {
+      "dir": "talk-layers/expression-17-notes/",
+      "eye_left": [
+        390,
+        490
+      ],
+      "eye_right": [
+        630,
+        480
+      ],
+      "mouth": [
+        515,
+        608
+      ]
+    },
+    "18-celebrate": {
+      "dir": "talk-layers/expression-18-celebrate/",
+      "eye_left": [
+        400,
+        460
+      ],
+      "eye_right": [
+        625,
+        460
+      ],
+      "mouth": [
+        500,
+        545
+      ]
+    }
+  }
+}

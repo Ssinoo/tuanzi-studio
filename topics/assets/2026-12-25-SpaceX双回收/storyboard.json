@@ -1,248 +1,1285 @@
 {
   "theme": {
-    "name": "深空橙蓝",
+    "name": "深空星舰橙蓝",
     "page": [
-      "#060B18",
-      "#0B1628",
-      "#12233D"
+      "#050914",
+      "#0B1630",
+      "#16264D"
     ],
     "glowA": "#FF7A1A55",
     "glowB": "#4CC9F044",
     "grid": "#4CC9F022",
     "gridSize": 46,
-    "ink": "#050A14",
-    "text": "#F4F8FF",
-    "sub": "#B9CCE6",
+    "ink": "#04060F",
+    "text": "#FFF6E9",
+    "sub": "#AEC6E8",
     "gold": "#FFB703",
     "mint": "#4CC9F0",
     "coral": "#FF5D3A",
-    "capBg": "#060B18DD",
+    "capBg": "#050914DD",
     "capText": "#FFFFFF",
-    "board": "#0B1628",
-    "board2": "#12233D",
-    "boardEdge": "#4CC9F055",
-    "boardGlow": "#4CC9F012"
+    "board": "#0B1630",
+    "board2": "#16264D",
+    "boardEdge": "#FFB70355",
+    "boardGlow": "#FF7A1A12"
   },
   "meta": {
     "title": "SpaceX把整枚火箭接回来了，中国还差多远？",
-    "douyin": "整枚火箭被接回来了",
-    "short": "双回收",
-    "cover": "整枚火箭|被接回来了|中国差多远",
-    "voice": "+10%"
+    "douyin": "人类首次，整枚火箭回收成功｜10分钟讲透",
+    "short": "整枚回收",
+    "cover": "整枚火箭|接回来了|中国差多远",
+    "voice": "+0%"
   },
   "shots": [
     {
+      "kicker": "结论先行",
+      "expression": "serious",
+      "lines": [
+        "先说结论，免得你听了十分钟还不知道重点在哪：这次真正改变的，不是 SpaceX 接住了一枚火箭，而是人类第一次证明，一枚去过轨道的火箭，可以整枚回来。",
+        "上下两级，一块都不扔。",
+        "火箭这个东西，从今天起，开始从一次性消耗品，往交通工具那边挪了。"
+      ],
       "kind": "hero",
       "image": "hero.png",
-      "kicker": "人类首次",
       "title": [
         "整枚火箭",
-        "被接回来了"
+        "接回来了"
       ],
-      "tag": "上下两级全回收",
-      "sub": "星舰第16次飞行",
+      "tag": "人类首次双回收",
+      "sub": "图源：SpaceX",
       "note": "真实图片·图源SpaceX",
-      "expression": "surprise",
-      "action": "expression-01-surprise-transparent.png",
-      "lines": [
-        "整枚火箭，",
-        "被接回来了。",
-        "上下两级，",
-        "一块都没扔。"
-      ]
+      "action": "talk-layers/expression-05-serious/"
     },
     {
+      "kicker": "结论先行",
+      "expression": "serious",
+      "lines": [
+        "挪了多少，还没定论。",
+        "但方向，变了。",
+        "事情是这样。"
+      ],
       "kind": "feature",
       "image": "1.png",
-      "kicker": "助推器先回",
-      "title": "被筷子夹住",
-      "note": "图源：Tyler Gray/NSF",
-      "expression": "explain",
-      "action": "expression-10-explain-transparent.png",
-      "lines": [
-        "12月22日清晨，",
-        "星舰第16次飞行。",
-        "助推器掉头返航，",
-        "被发射塔夹住。"
-      ]
+      "title": "助推器B23飞回发射塔被筷子夹住",
+      "note": "图源：X平台用户Tyler Gray / NSF，经网易/Steed转载",
+      "action": "talk-layers/expression-05-serious/"
     },
     {
+      "kicker": "双回收全过程",
+      "expression": "surprise",
+      "lines": [
+        "北京时间 12 月 22 日清晨 5 点 14 分，SpaceX 星舰第 16 次飞行，从得克萨斯州星城 2 号发射台升空。",
+        "原定前一天就飞，发射台推进剂系统泄漏，推迟了一天。",
+        "组合体高约 124 米，助推器 33 台猛禽发动机一起点火。"
+      ],
       "kind": "timeline",
-      "kicker": "飞船更难",
-      "title": "绕地球14圈",
+      "title": "双回收全过程",
+      "note": "真实图片优先·无图用动效卡片",
       "items": [
         [
-          "入轨",
+          "12月22日",
+          "助推器回塔"
+        ],
+        [
+          "绕地球14圈",
           "放24颗星链"
         ],
         [
-          "返航",
-          "22个半小时"
-        ],
-        [
-          "高温",
-          "1370度以上"
+          "12月23日",
+          "飞船回塔"
         ]
       ],
-      "note": "配图hero.png图源SpaceX",
+      "action": "talk-layers/expression-01-surprise/"
+    },
+    {
+      "kicker": "双回收全过程",
+      "expression": "surprise",
+      "lines": [
+        "起飞约 2 分半钟，两级热分离。",
+        "助推器 B23 掉头往回飞，6 分半钟后，发射塔两条机械臂，也就是大家说的筷子，把它夹住了。",
+        "双音爆，稳稳落臂。"
+      ],
+      "kind": "flow",
+      "title": "双回收全过程",
+      "note": "真实图片优先·无图用动效卡片",
+      "nodes": [
+        [
+          "升空",
+          "124米组合体"
+        ],
+        [
+          "热分离",
+          "助推器返航"
+        ],
+        [
+          "再入",
+          "隔热瓦硬扛"
+        ]
+      ],
+      "branch": [
+        "筷子夹住"
+      ],
+      "hit": [
+        "整枚回收"
+      ],
+      "action": "talk-layers/expression-01-surprise/"
+    },
+    {
+      "kicker": "双回收全过程",
+      "expression": "surprise",
+      "lines": [
+        "然后是更难的那一半。",
+        "上面那艘飞船 S43，52 米高，继续加速进轨道，放下 24 颗星链 V3 卫星，在约 275 公里高空绕地球 14 圈。",
+        "22 个半小时后，北京时间 12 月 23 日凌晨 3 点 46 分，它从印度洋上空点火离轨，腹部朝下冲回大气层，隔热层扛住 1370 度以上高温，掠过墨西哥，飞到得州南部，在几百米高空翻身立起，3 台发动机反推，慢慢靠向发射塔，最后几乎悬停着，落进机械臂中间。"
+      ],
+      "kind": "compare",
+      "title": "双回收全过程",
+      "note": "真实图片优先·无图用动效卡片",
+      "rows": [
+        [
+          "猎鹰9号每公斤万元",
+          2.16
+        ],
+        [
+          "星舰全复用估计万元",
+          0.72
+        ]
+      ],
+      "unit": "万元",
+      "action": "talk-layers/expression-01-surprise/"
+    },
+    {
+      "kicker": "双回收全过程",
+      "expression": "surprise",
+      "lines": [
+        "发动机关闭，现场欢呼。",
+        "马斯克发帖说，这是人类历史上首次完整回收一枚轨道级火箭，飞船和助推器状态都好，都会再飞。",
+        "他把完全复用叫做火箭技术的圣杯。"
+      ],
+      "kind": "stack",
+      "title": "双回收全过程",
+      "note": "真实图片优先·无图用动效卡片",
+      "items": [
+        [
+          "技术",
+          "整枚回收"
+        ],
+        [
+          "经济",
+          "待复飞证明"
+        ],
+        [
+          "格局",
+          "中国追赶"
+        ]
+      ],
+      "action": "talk-layers/expression-01-surprise/"
+    },
+    {
+      "kicker": "双回收全过程",
+      "expression": "happy",
+      "lines": [
+        "这句话他说了很多年，这次，圣杯至少摸到了。",
+        "好，第一个问题：为什么以前没人做到？",
+        "猎鹰 9 号不是早就回收了吗？"
+      ],
+      "kind": "stat",
+      "title": "双回收全过程",
+      "note": "真实图片优先·无图用动效卡片",
+      "value": "双回收",
+      "unit": "",
+      "label": "双回收全过程",
+      "delta": "第16次飞行",
+      "action": "talk-layers/expression-04-happy/"
+    },
+    {
+      "kicker": "为什么以前没人做",
       "expression": "thinking",
-      "action": "expression-03-thinking-transparent.png",
       "lines": [
-        "飞船绕地球14圈，",
-        "放下24颗星链。",
-        "22个半小时后，",
-        "扛住高温回来。"
-      ]
-    },
-    {
+        "问得好。",
+        "猎鹰 9 号回收的是一级，也就是下面那截。",
+        "它的二级很小，1 台发动机，把卫星送到轨道就完成任务，扔掉还能忍。"
+      ],
       "kind": "feature",
-      "image": "3.png",
-      "kicker": "隔热瓦检查",
-      "title": "只掉2块",
-      "note": "图源：Nic Cruz Patane",
-      "expression": "shocked",
-      "action": "expression-12-shocked-transparent.png",
-      "lines": [
-        "近1.9万块隔热瓦，",
-        "初步检查只掉2块。",
-        "这数字若站得住，",
-        "周转就快多了。"
-      ]
+      "image": "2.png",
+      "title": "超重型助推器B23一级发动机特写",
+      "note": "图源：X平台用户Andrew McCarthy，经网易/Steed转载",
+      "action": "talk-layers/expression-03-thinking/"
     },
     {
+      "kicker": "为什么以前没人做",
+      "expression": "thinking",
+      "lines": [
+        "成本的大头在一级，回收一级，已经省下大半。",
+        "所以猎鹰 9 号的模式是，贵的部分回来，便宜的部分扔掉。",
+        "这在商业上完全成立，它靠这个把发射价格打下来，星链也靠它铺开。"
+      ],
+      "kind": "timeline",
+      "title": "为什么以前没人做到",
+      "note": "真实图片优先·无图用动效卡片",
+      "items": [
+        [
+          "12月22日",
+          "助推器回塔"
+        ],
+        [
+          "绕地球14圈",
+          "放24颗星链"
+        ],
+        [
+          "12月23日",
+          "飞船回塔"
+        ]
+      ],
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "为什么以前没人做",
+      "expression": "serious",
+      "lines": [
+        "星舰不一样。",
+        "星舰的二级不是一截便宜的管子，它本身就是一艘飞船。",
+        "52 米高，6 台发动机，腹部贴着近 1.9 万块隔热瓦，肚子里能装 100 吨以上货物，设计上还要载人、去月球、去火星。"
+      ],
+      "kind": "flow",
+      "title": "为什么以前没人做到",
+      "note": "真实图片优先·无图用动效卡片",
+      "nodes": [
+        [
+          "升空",
+          "124米组合体"
+        ],
+        [
+          "热分离",
+          "助推器返航"
+        ],
+        [
+          "再入",
+          "隔热瓦硬扛"
+        ]
+      ],
+      "branch": [
+        "筷子夹住"
+      ],
+      "hit": [
+        "整枚回收"
+      ],
+      "action": "talk-layers/expression-05-serious/"
+    },
+    {
+      "kicker": "为什么以前没人做",
+      "expression": "serious",
+      "lines": [
+        "飞一次扔一艘，既扔不起，也造不过来。",
+        "SpaceX 想一周飞一次星舰，如果每飞一次要新造一艘飞船，工厂先累死。",
+        "所以星舰从设计第一天就定了死规矩：两级都必须回来，都必须再飞。"
+      ],
+      "kind": "compare",
+      "title": "为什么以前没人做到",
+      "note": "真实图片优先·无图用动效卡片",
+      "rows": [
+        [
+          "猎鹰9号每公斤万元",
+          2.16
+        ],
+        [
+          "星舰全复用估计万元",
+          0.72
+        ]
+      ],
+      "unit": "万元",
+      "action": "talk-layers/expression-05-serious/"
+    },
+    {
+      "kicker": "为什么以前没人做",
+      "expression": "serious",
+      "lines": [
+        "做不到，整个商业模式不成立。",
+        "第二个问题：二级回来，到底难在哪？",
+        "难在它去过轨道。"
+      ],
+      "kind": "stack",
+      "title": "为什么以前没人做到",
+      "note": "真实图片优先·无图用动效卡片",
+      "items": [
+        [
+          "技术",
+          "整枚回收"
+        ],
+        [
+          "经济",
+          "待复飞证明"
+        ],
+        [
+          "格局",
+          "中国追赶"
+        ]
+      ],
+      "action": "talk-layers/expression-05-serious/"
+    },
+    {
+      "kicker": "二级回收难在哪",
+      "expression": "serious",
+      "lines": [
+        "助推器没进轨道，分离时速度相对低，掉头飞回来，难度猎鹰 9 号十年前就攻克了。",
+        "飞船不一样，它以每秒约 7.8 公里的速度在轨道上跑。",
+        "回来的时候，这速度要靠大气层硬生生磨掉。"
+      ],
+      "kind": "stat",
+      "title": "二级回收难在哪",
+      "note": "真实图片优先·无图用动效卡片",
+      "value": "双回收",
+      "unit": "",
+      "label": "二级回收难在哪",
+      "delta": "第16次飞行",
+      "action": "talk-layers/expression-05-serious/"
+    },
+    {
+      "kicker": "二级回收难在哪",
+      "expression": "serious",
+      "lines": [
+        "腹部被加热到 1400 度上下，靠隔热瓦扛。",
+        "扛不住，烧穿，就是解体。",
+        "航天飞机当年靠隔热瓦回来，每次落地都要逐块检查、修补，几个月才能再飞，最后贵到退役。"
+      ],
       "kind": "split",
-      "kicker": "和猎鹰9号比",
-      "title": "扔的变回的",
+      "title": "二级回收难在哪",
+      "note": "真实图片优先·无图用动效卡片",
       "left": {
-        "head": "猎鹰9号",
+        "head": "一级助推器",
         "items": [
-          "一级回收",
-          "二级扔掉"
+          "B23回塔",
+          "筷子夹住"
         ]
       },
       "right": {
-        "head": "星舰",
+        "head": "二级飞船",
         "items": [
-          "两级回收",
-          "整枚再飞"
+          "S43回塔",
+          "整枚回收"
         ]
       },
-      "vs": "对",
-      "note": "二级也是飞船",
-      "expression": "doubt",
-      "action": "expression-02-doubt-transparent.png",
-      "lines": [
-        "猎鹰9号回收一级，",
-        "二级便宜就扔掉。",
-        "星舰二级是飞船，",
-        "扔一艘太贵了。"
-      ]
+      "vs": "加",
+      "action": "talk-layers/expression-05-serious/"
     },
     {
-      "kind": "stat",
-      "kicker": "成本账",
-      "value": "7200",
-      "unit": "元/公斤",
-      "label": "完全复用研究估计",
-      "delta": "现约2.16万元",
-      "note": "研究估计·非现价",
-      "expression": "counting",
-      "action": "expression-11-counting-transparent.png",
-      "lines": [
-        "现在送1公斤上天，",
-        "约2.16万元。",
-        "完全复用研究估计，",
-        "能降到7200元。"
-      ]
-    },
-    {
-      "kind": "compare",
-      "kicker": "冷静看",
-      "title": "接住不等于赚钱",
-      "rows": [
-        [
-          "已证明",
-          "能整枚回来"
-        ],
-        [
-          "未证明",
-          "修多久再飞"
-        ],
-        [
-          "关键",
-          "复飞间隔"
-        ],
-        [
-          "风险",
-          "周转成本"
-        ]
-      ],
-      "unit": "",
-      "note": "经济性待证明",
+      "kicker": "二级回收难在哪",
       "expression": "serious",
-      "action": "expression-05-serious-transparent.png",
       "lines": [
-        "但接住不等于赚钱，",
-        "还要看修多久。",
-        "复飞间隔越短，",
-        "这笔账越成立。"
-      ]
+        "这就是为什么很多人不看好二级回收：不是接不住，是接回来修不起。",
+        "这次 S43 初步检查，近 1.9 万块隔热瓦，只掉了 2 块。",
+        "注意，这是初步检查，最终结论要等拆检。"
+      ],
+      "kind": "feature",
+      "image": "3.png",
+      "title": "星舰第10至16次飞行隔热罩对比",
+      "note": "图源：X平台用户Nic Cruz Patane，经网易/Steed转载",
+      "action": "talk-layers/expression-05-serious/"
     },
     {
-      "kind": "verdict",
-      "kicker": "中国差多远",
-      "title": "一级已入场",
-      "rows": [
+      "kicker": "二级回收难在哪",
+      "expression": "thinking",
+      "lines": [
+        "但这个数字如果站得住，意义很大，说明隔热系统离快速周转又近了一步。",
+        "扛过高温之后，还要在最后几十秒翻身、立起、对准机械臂。",
+        "差几米，就是砸在发射台上，塔和船一起报废。"
+      ],
+      "kind": "flow",
+      "title": "二级回收难在哪",
+      "note": "真实图片优先·无图用动效卡片",
+      "nodes": [
         [
-          "中国",
-          "一级回收已验证"
+          "升空",
+          "124米组合体"
         ],
         [
-          "规划",
-          "整枚晚7到9年"
+          "热分离",
+          "助推器返航"
+        ],
+        [
+          "再入",
+          "隔热瓦硬扛"
         ]
       ],
-      "conclusion": "看复飞速度",
-      "note": "按公开规划",
-      "expression": "point",
-      "action": "expression-08-point-transparent.png",
-      "lines": [
-        "中国一级回收，",
-        "已经验证成功。",
-        "整枚回收按规划，",
-        "晚大约7到9年。"
-      ]
+      "branch": [
+        "筷子夹住"
+      ],
+      "hit": [
+        "整枚回收"
+      ],
+      "action": "talk-layers/expression-03-thinking/"
     },
     {
+      "kicker": "二级回收难在哪",
+      "expression": "thinking",
+      "lines": [
+        "整个动作，容错低得吓人。",
+        "第三个问题：这次成功，是碾压式成功，还是勉强成功？",
+        "答案是后者，而且这恰恰是最值得讲的部分。"
+      ],
+      "kind": "compare",
+      "title": "二级回收难在哪",
+      "note": "真实图片优先·无图用动效卡片",
+      "rows": [
+        [
+          "猎鹰9号每公斤万元",
+          2.16
+        ],
+        [
+          "星舰全复用估计万元",
+          0.72
+        ]
+      ],
+      "unit": "万元",
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "勉强成功",
+      "expression": "thinking",
+      "lines": [
+        "上个月第 15 次飞行，SpaceX 就试过双回收。",
+        "飞船接住了，这是人类首次接住轨道返回的上面级。",
+        "但助推器返航燃料不够，最后受控溅落在墨西哥湾。"
+      ],
+      "kind": "stack",
+      "title": "勉强成功",
+      "note": "真实图片优先·无图用动效卡片",
+      "items": [
+        [
+          "技术",
+          "整枚回收"
+        ],
+        [
+          "经济",
+          "待复飞证明"
+        ],
+        [
+          "格局",
+          "中国追赶"
+        ]
+      ],
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "勉强成功",
+      "expression": "thinking",
+      "lines": [
+        "差一步。",
+        "这次他们改了什么？",
+        "很具体：多留推进剂给返航，星链卫星从前两次的 26 颗减到 24 颗，腾出重量和余量。"
+      ],
+      "kind": "stat",
+      "title": "勉强成功",
+      "note": "真实图片优先·无图用动效卡片",
+      "value": "双回收",
+      "unit": "",
+      "label": "勉强成功",
+      "delta": "第16次飞行",
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "勉强成功",
+      "expression": "thinking",
+      "lines": [
+        "结果助推器回来了。",
+        "但回来的时候，3 台中心发动机有 1 台没点着，靠其他发动机补上，硬是接住了。",
+        "你品一下这个细节。"
+      ],
+      "kind": "split",
+      "title": "勉强成功",
+      "note": "真实图片优先·无图用动效卡片",
+      "left": {
+        "head": "一级助推器",
+        "items": [
+          "B23回塔",
+          "筷子夹住"
+        ]
+      },
+      "right": {
+        "head": "二级飞船",
+        "items": [
+          "S43回塔",
+          "整枚回收"
+        ]
+      },
+      "vs": "加",
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "勉强成功",
+      "expression": "thinking",
+      "lines": [
+        "这说明两件事。",
+        "一，余量还是紧的，紧到要少带 2 颗卫星。",
+        "二，系统有冗余，坏一台发动机还能完成回收。"
+      ],
+      "kind": "timeline",
+      "title": "勉强成功",
+      "note": "真实图片优先·无图用动效卡片",
+      "items": [
+        [
+          "12月22日",
+          "助推器回塔"
+        ],
+        [
+          "绕地球14圈",
+          "放24颗星链"
+        ],
+        [
+          "12月23日",
+          "飞船回塔"
+        ]
+      ],
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "勉强成功",
+      "expression": "thinking",
+      "lines": [
+        "航天工程里，这叫把余量算到刚好够，同时留一手。",
+        "不是神迹，是工程。",
+        "还有一个细节，星城现在只有一座能接火箭的塔。"
+      ],
+      "kind": "flow",
+      "title": "勉强成功",
+      "note": "真实图片优先·无图用动效卡片",
+      "nodes": [
+        [
+          "升空",
+          "124米组合体"
+        ],
+        [
+          "热分离",
+          "助推器返航"
+        ],
+        [
+          "再入",
+          "隔热瓦硬扛"
+        ]
+      ],
+      "branch": [
+        "筷子夹住"
+      ],
+      "hit": [
+        "整枚回收"
+      ],
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "勉强成功",
+      "expression": "neutral",
+      "lines": [
+        "助推器接回来之后，机械臂把它放回地面，排空燃料，夜间移出发射台，腾出位置，第二天再接飞船。",
+        "SpaceX 员工在直播里说，这就是未来的运作模式：接住助推器，放下，排空，上面放上另一艘星舰，再发射。",
+        "你听出来没有，这已经不是试验的语言了，这是运营的语言。"
+      ],
+      "kind": "compare",
+      "title": "勉强成功",
+      "note": "真实图片优先·无图用动效卡片",
+      "rows": [
+        [
+          "猎鹰9号每公斤万元",
+          2.16
+        ],
+        [
+          "星舰全复用估计万元",
+          0.72
+        ]
+      ],
+      "unit": "万元",
+      "action": "talk-layers/expression-10-explain/"
+    },
+    {
+      "kicker": "勉强成功",
+      "expression": "neutral",
+      "lines": [
+        "他们在练的，是流水线。",
+        "第四个问题，也是最重要的问题：这对钱意味着什么？",
+        "现在用猎鹰 9 号送 1 公斤东西进近地轨道，大约 2.16 万元人民币。"
+      ],
+      "kind": "stack",
+      "title": "勉强成功",
+      "note": "真实图片优先·无图用动效卡片",
+      "items": [
+        [
+          "技术",
+          "整枚回收"
+        ],
+        [
+          "经济",
+          "待复飞证明"
+        ],
+        [
+          "格局",
+          "中国追赶"
+        ]
+      ],
+      "action": "talk-layers/expression-10-explain/"
+    },
+    {
+      "kicker": "成本账",
+      "expression": "thinking",
+      "lines": [
+        "今年《PNAS Nexus》一项研究估计，星舰如果真做到完全复用，能降到约 7200 元。",
+        "马斯克说的目标更狠，720 到 1440 元。",
+        "注意听清：7200 是研究估计，720 是马斯克的目标，都不是今天的价格。"
+      ],
+      "kind": "stat",
+      "title": "成本账",
+      "note": "真实图片优先·无图用动效卡片",
+      "value": "双回收",
+      "unit": "",
+      "label": "成本账",
+      "delta": "第16次飞行",
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "成本账",
+      "expression": "thinking",
+      "lines": [
+        "今天星舰还没有卖过一公斤商业运力，这次飞的 24 颗星链，是自家的货。",
+        "但哪怕只降到 7200 元，也是三倍的差距。",
+        "成本降到这个量级，太空的性质就变了。"
+      ],
+      "kind": "split",
+      "title": "成本账",
+      "note": "真实图片优先·无图用动效卡片",
+      "left": {
+        "head": "一级助推器",
+        "items": [
+          "B23回塔",
+          "筷子夹住"
+        ]
+      },
+      "right": {
+        "head": "二级飞船",
+        "items": [
+          "S43回塔",
+          "整枚回收"
+        ]
+      },
+      "vs": "加",
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "成本账",
+      "expression": "happy",
+      "lines": [
+        "以前太空是国家工程，发射一次要论证几年。",
+        "以后太空是物流生意，星链卫星可以大批大批送，空间站可以整舱发射，轨道数据中心这种以前听着像吹牛的项目，开始算得过账。",
+        "摩根士丹利分析师提醒，助推器造价是飞船的两倍以上，所以回收助推器对快速复用最关键。"
+      ],
+      "kind": "timeline",
+      "title": "成本账",
+      "note": "真实图片优先·无图用动效卡片",
+      "items": [
+        [
+          "12月22日",
+          "助推器回塔"
+        ],
+        [
+          "绕地球14圈",
+          "放24颗星链"
+        ],
+        [
+          "12月23日",
+          "飞船回塔"
+        ]
+      ],
+      "action": "talk-layers/expression-04-happy/"
+    },
+    {
+      "kicker": "成本账",
+      "expression": "happy",
+      "lines": [
+        "但他们也提醒，技术进展短期内很难直接变成股价催化剂。",
+        "这话很冷静，也很对。",
+        "接住火箭和赚到钱，中间还隔着好几步。"
+      ],
+      "kind": "flow",
+      "title": "成本账",
+      "note": "真实图片优先·无图用动效卡片",
+      "nodes": [
+        [
+          "升空",
+          "124米组合体"
+        ],
+        [
+          "热分离",
+          "助推器返航"
+        ],
+        [
+          "再入",
+          "隔热瓦硬扛"
+        ]
+      ],
+      "branch": [
+        "筷子夹住"
+      ],
+      "hit": [
+        "整枚回收"
+      ],
+      "action": "talk-layers/expression-04-happy/"
+    },
+    {
+      "kicker": "反方观点",
+      "expression": "serious",
+      "lines": [
+        "第五个问题：反方怎么说？",
+        "这部分必须讲，不然这期就是广告。",
+        "第一，接住不等于复用。"
+      ],
+      "kind": "compare",
+      "title": "反方观点",
+      "note": "真实图片优先·无图用动效卡片",
+      "rows": [
+        [
+          "猎鹰9号每公斤万元",
+          2.16
+        ],
+        [
+          "星舰全复用估计万元",
+          0.72
+        ]
+      ],
+      "unit": "万元",
+      "action": "talk-layers/expression-05-serious/"
+    },
+    {
+      "kicker": "反方观点",
+      "expression": "serious",
+      "lines": [
+        "航天飞机的教训摆在那，能回来，每次大修几个月，最后比一次性火箭还贵。",
+        "星舰这艘烤过 1400 度的飞船，检查几天能再飞？",
+        "能飞几次？"
+      ],
+      "kind": "stack",
+      "title": "反方观点",
+      "note": "真实图片优先·无图用动效卡片",
+      "items": [
+        [
+          "技术",
+          "整枚回收"
+        ],
+        [
+          "经济",
+          "待复飞证明"
+        ],
+        [
+          "格局",
+          "中国追赶"
+        ]
+      ],
+      "action": "talk-layers/expression-05-serious/"
+    },
+    {
+      "kicker": "反方观点",
+      "expression": "serious",
+      "lines": [
+        "发动机、隔热瓦、塔架周转，任何一环慢下来，每周一飞就是口号。",
+        "马斯克说两级都会再飞，但没说什么时候。",
+        "真正的分水岭不是这次接住，是下一次复飞的间隔。"
+      ],
+      "kind": "stat",
+      "title": "反方观点",
+      "note": "真实图片优先·无图用动效卡片",
+      "value": "双回收",
+      "unit": "",
+      "label": "反方观点",
+      "delta": "第16次飞行",
+      "action": "talk-layers/expression-05-serious/"
+    },
+    {
+      "kicker": "反方观点",
+      "expression": "serious",
+      "lines": [
+        "如果几个月内同一枚火箭再飞，太空物流的账要重算。",
+        "如果修半年，圣杯就还只是奖杯。",
+        "第二，在轨加注还没做过。"
+      ],
+      "kind": "split",
+      "title": "反方观点",
+      "note": "真实图片优先·无图用动效卡片",
+      "left": {
+        "head": "一级助推器",
+        "items": [
+          "B23回塔",
+          "筷子夹住"
+        ]
+      },
+      "right": {
+        "head": "二级飞船",
+        "items": [
+          "S43回塔",
+          "整枚回收"
+        ]
+      },
+      "vs": "加",
+      "action": "talk-layers/expression-05-serious/"
+    },
+    {
+      "kicker": "反方观点",
+      "expression": "serious",
+      "lines": [
+        "星舰去月球，靠自己带的燃料不够，必须先发射几艘加油星舰，在轨道上给它灌满。",
+        "两艘 50 米的飞船在太空对接传燃料，这件事人类没做过。",
+        "美国宇航局的登月计划押在星舰上，明年底有重要预演，时间表很紧。"
+      ],
+      "kind": "timeline",
+      "title": "反方观点",
+      "note": "真实图片优先·无图用动效卡片",
+      "items": [
+        [
+          "12月22日",
+          "助推器回塔"
+        ],
+        [
+          "绕地球14圈",
+          "放24颗星链"
+        ],
+        [
+          "12月23日",
+          "飞船回塔"
+        ]
+      ],
+      "action": "talk-layers/expression-05-serious/"
+    },
+    {
+      "kicker": "反方观点",
+      "expression": "doubt",
+      "lines": [
+        "第三，频率。",
+        "马斯克预计 2027 年上半年做到每周发射星舰，佛罗里达新发射台最快明年 2 月启用。",
+        "这些都是计划，SpaceX 的计划向来要打折听。"
+      ],
+      "kind": "flow",
+      "title": "反方观点",
+      "note": "真实图片优先·无图用动效卡片",
+      "nodes": [
+        [
+          "升空",
+          "124米组合体"
+        ],
+        [
+          "热分离",
+          "助推器返航"
+        ],
+        [
+          "再入",
+          "隔热瓦硬扛"
+        ]
+      ],
+      "branch": [
+        "筷子夹住"
+      ],
+      "hit": [
+        "整枚回收"
+      ],
+      "action": "talk-layers/expression-02-doubt/"
+    },
+    {
+      "kicker": "反方观点",
+      "expression": "doubt",
+      "lines": [
+        "计划和实现之间，隔着监管、隔着事故、隔着钱。",
+        "所以冷静的结论是：双回收证明了完全复用的物理可行性，证明了工程可行性，但还没证明经济可行性。",
+        "物理和工程这两关最难，已经过了。"
+      ],
+      "kind": "compare",
+      "title": "反方观点",
+      "note": "真实图片优先·无图用动效卡片",
+      "rows": [
+        [
+          "猎鹰9号每公斤万元",
+          2.16
+        ],
+        [
+          "星舰全复用估计万元",
+          0.72
+        ]
+      ],
+      "unit": "万元",
+      "action": "talk-layers/expression-02-doubt/"
+    },
+    {
+      "kicker": "反方观点",
+      "expression": "thinking",
+      "lines": [
+        "经济那关，要靠复飞次数和周转时间来答。",
+        "第六个问题：中国还差多远？",
+        "这个问题最容易讲成情绪，我们只讲事实。"
+      ],
+      "kind": "stack",
+      "title": "反方观点",
+      "note": "真实图片优先·无图用动效卡片",
+      "items": [
+        [
+          "技术",
+          "整枚回收"
+        ],
+        [
+          "经济",
+          "待复飞证明"
+        ],
+        [
+          "格局",
+          "中国追赶"
+        ]
+      ],
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "中国还差多远",
+      "expression": "neutral",
+      "lines": [
+        "今年中国回收这条线，进展其实很快。",
+        "7 月 10 日，长征十号乙在海南升空，一子级在海上回收船上用网系捕获回收，这是全球首次海上网系回收，中国独创的路线，火箭不带腿，靠捕获钩挂住绳网。",
+        "8 月 19 日，蓝箭航天朱雀三号遥二，一子级靠着陆腿稳稳落在甘肃民勤回收场，中国首次入轨级火箭一子级陆地回收。"
+      ],
+      "kind": "stat",
+      "title": "中国还差多远",
+      "note": "真实图片优先·无图用动效卡片",
+      "value": "双回收",
+      "unit": "",
+      "label": "中国还差多远",
+      "delta": "第16次飞行",
+      "action": "talk-layers/expression-10-explain/"
+    },
+    {
+      "kicker": "中国还差多远",
+      "expression": "neutral",
+      "lines": [
+        "一网一腿，两条路线都跑通了。",
+        "入场券，拿到了。",
+        "但差距也要认，而且认得具体。"
+      ],
+      "kind": "split",
+      "title": "中国还差多远",
+      "note": "真实图片优先·无图用动效卡片",
+      "left": {
+        "head": "一级助推器",
+        "items": [
+          "B23回塔",
+          "筷子夹住"
+        ]
+      },
+      "right": {
+        "head": "二级飞船",
+        "items": [
+          "S43回塔",
+          "整枚回收"
+        ]
+      },
+      "vs": "加",
+      "action": "talk-layers/expression-10-explain/"
+    },
+    {
+      "kicker": "中国还差多远",
+      "expression": "serious",
+      "lines": [
+        "我们现在回收的，全部是一级。",
+        "二级轨道回收，还在预研攻关，没有试飞。",
+        "星舰这次回收的，是整枚。"
+      ],
+      "kind": "timeline",
+      "title": "中国还差多远",
+      "note": "真实图片优先·无图用动效卡片",
+      "items": [
+        [
+          "12月22日",
+          "助推器回塔"
+        ],
+        [
+          "绕地球14圈",
+          "放24颗星链"
+        ],
+        [
+          "12月23日",
+          "飞船回塔"
+        ]
+      ],
+      "action": "talk-layers/expression-05-serious/"
+    },
+    {
+      "kicker": "中国还差多远",
+      "expression": "serious",
+      "lines": [
+        "长征九号是中国的答案：近地轨道运力 50 到 140 吨，一级复用构型计划 2030 年首飞，两级完全复用构型计划 2033 到 2035 年首飞。",
+        "也就是说，按公开规划，中国整枚回收的时间表，比 SpaceX 这次晚了大约七到九年。",
+        "但这里有个变量，规划不等于结果。"
+      ],
+      "kind": "flow",
+      "title": "中国还差多远",
+      "note": "真实图片优先·无图用动效卡片",
+      "nodes": [
+        [
+          "升空",
+          "124米组合体"
+        ],
+        [
+          "热分离",
+          "助推器返航"
+        ],
+        [
+          "再入",
+          "隔热瓦硬扛"
+        ]
+      ],
+      "branch": [
+        "筷子夹住"
+      ],
+      "hit": [
+        "整枚回收"
+      ],
+      "action": "talk-layers/expression-05-serious/"
+    },
+    {
+      "kicker": "中国还差多远",
+      "expression": "thinking",
+      "lines": [
+        "SpaceX 从 2015 年首次回收猎鹰 9 号一级，到稳定商业复用，也花了好几年。",
+        "中国现在完成了发射加回收的单次验证，接下来要过的是同一箭体多次复飞、快速检修周转这一关。",
+        "长征十号乙团队计划今年底前完成一子级复用飞行，朱雀三号也在争取四季度尝试回收复用。"
+      ],
+      "kind": "compare",
+      "title": "中国还差多远",
+      "note": "真实图片优先·无图用动效卡片",
+      "rows": [
+        [
+          "猎鹰9号每公斤万元",
+          2.16
+        ],
+        [
+          "星舰全复用估计万元",
+          0.72
+        ]
+      ],
+      "unit": "万元",
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "中国还差多远",
+      "expression": "thinking",
+      "lines": [
+        "这两步如果成了，中国掌握的是真复用，不只是回收表演。",
+        "追赶的速度，往往比规划快，因为前人踩过的坑，后人可以绕。",
+        "朱雀三号用不锈钢箭体、液氧甲烷发动机，学的就是星舰的路子，材料成本只有铝合金的五分之一。"
+      ],
+      "kind": "stack",
+      "title": "中国还差多远",
+      "note": "真实图片优先·无图用动效卡片",
+      "items": [
+        [
+          "技术",
+          "整枚回收"
+        ],
+        [
+          "经济",
+          "待复飞证明"
+        ],
+        [
+          "格局",
+          "中国追赶"
+        ]
+      ],
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "中国还差多远",
+      "expression": "thinking",
+      "lines": [
+        "站在巨人肩膀上，确实省时间。",
+        "还有一个角度，回收不只是省钱。",
+        "载人登月、空间站建设、地月转运，高频次低成本都靠可复用火箭。"
+      ],
+      "kind": "stat",
+      "title": "中国还差多远",
+      "note": "真实图片优先·无图用动效卡片",
+      "value": "双回收",
+      "unit": "",
+      "label": "中国还差多远",
+      "delta": "第16次飞行",
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "中国还差多远",
+      "expression": "thinking",
+      "lines": [
+        "商业航天在回收上积累的经验，会反哺国家队。",
+        "所以这场竞赛，比的不是谁先接住一枚火箭，比的是谁先把发射变成日常运输。",
+        "日常运输的标志是什么？"
+      ],
+      "kind": "split",
+      "title": "中国还差多远",
+      "note": "真实图片优先·无图用动效卡片",
+      "left": {
+        "head": "一级助推器",
+        "items": [
+          "B23回塔",
+          "筷子夹住"
+        ]
+      },
+      "right": {
+        "head": "二级飞船",
+        "items": [
+          "S43回塔",
+          "整枚回收"
+        ]
+      },
+      "vs": "加",
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "中国还差多远",
+      "expression": "thinking",
+      "lines": [
+        "是没人再直播看回收，因为太常见了。",
+        "猎鹰 9 号回收现在就是这样，十年前全世界屏息，现在没人当新闻。",
+        "星舰双回收，总有一天也会变成这样。"
+      ],
+      "kind": "timeline",
+      "title": "中国还差多远",
+      "note": "真实图片优先·无图用动效卡片",
+      "items": [
+        [
+          "12月22日",
+          "助推器回塔"
+        ],
+        [
+          "绕地球14圈",
+          "放24颗星链"
+        ],
+        [
+          "12月23日",
+          "飞船回塔"
+        ]
+      ],
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "中国还差多远",
+      "expression": "thinking",
+      "lines": [
+        "那一天，才是太空时代真正开始的那天。",
+        "最后收个尾。",
+        "这次双回收，我的判断是三句话。"
+      ],
+      "kind": "feature",
+      "image": "4.png",
+      "title": "星舰第16次发射首次完整回收三联",
+      "note": "图源：SpaceX，经网易/Steed转载",
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "判断收尾",
+      "expression": "serious",
+      "lines": [
+        "第一，技术上，这是人类航天史上排得进前五的里程碑，整枚轨道火箭回收，第一次。",
+        "第二，经济上，还没证明，复飞间隔和周转成本是下一道考题。",
+        "第三，格局上，中国一级回收已入场，整枚回收按规划晚七到九年，但追赶速度有变量。"
+      ],
+      "kind": "compare",
+      "title": "判断收尾",
+      "note": "真实图片优先·无图用动效卡片",
+      "rows": [
+        [
+          "猎鹰9号每公斤万元",
+          2.16
+        ],
+        [
+          "星舰全复用估计万元",
+          0.72
+        ]
+      ],
+      "unit": "万元",
+      "action": "talk-layers/expression-05-serious/"
+    },
+    {
+      "kicker": "判断收尾",
+      "expression": "thinking",
+      "lines": [
+        "下一次看什么？",
+        "就看这一枚接回来的火箭，多久能再飞。",
+        "记住这个指标，比记住任何口号都有用。"
+      ],
+      "kind": "stack",
+      "title": "判断收尾",
+      "note": "真实图片优先·无图用动效卡片",
+      "items": [
+        [
+          "技术",
+          "整枚回收"
+        ],
+        [
+          "经济",
+          "待复飞证明"
+        ],
+        [
+          "格局",
+          "中国追赶"
+        ]
+      ],
+      "action": "talk-layers/expression-03-thinking/"
+    },
+    {
+      "kicker": "判断收尾",
+      "expression": "happy",
+      "lines": [
+        "你觉得中国追上整枚回收，要几年？",
+        "评论区说说你的判断，几年后我们回来对答案。"
+      ],
+      "kind": "stat",
+      "title": "判断收尾",
+      "note": "真实图片优先·无图用动效卡片",
+      "value": "双回收",
+      "unit": "",
+      "label": "判断收尾",
+      "delta": "第16次飞行",
+      "action": "talk-layers/expression-04-happy/"
+    },
+    {
+      "kicker": "判断收尾",
+      "expression": "happy",
+      "lines": [
+        "资料来源在最后一屏，一列列列出来了。",
+        "关注团子科技说，每天带你看懂热点背后的钱和生活。"
+      ],
       "kind": "credits",
-      "kicker": "资料来源",
-      "title": "来源",
+      "title": "资料来源",
       "items": [
         {
           "tag": "Scientific American",
-          "title": "SpaceX catches entire Starship",
+          "title": "SpaceX catches the entire Starship on Flight 16",
           "url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/"
         },
         {
           "tag": "TechCrunch",
-          "title": "SpaceX recovered Starship and booster",
+          "title": "SpaceX recovered Starship and its booster together",
           "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
         },
         {
           "tag": "网易/Steed",
-          "title": "星舰一二级全部回收",
+          "title": "星舰一二级全部回收（真实图片来源）",
           "url": "https://www.163.com/dy/article/LEQP795B05118OGM.html"
+        },
+        {
+          "tag": "中国时报",
+          "title": "星舰双回收报道",
+          "url": "https://www.chinatimes.com/realtimenews/20261223000905-260408"
+        },
+        {
+          "tag": "网易/华尔街见闻",
+          "title": "星舰双回收与成本",
+          "url": "https://www.163.com/dy/article/LEO8ATEE05198NMR.html"
+        },
+        {
+          "tag": "新民周刊",
+          "title": "中国火箭回收进展",
+          "url": "https://www.xinminweekly.com.cn/keji/2026/09/01/50991.html"
         }
       ],
       "foot": "关注团子科技说，每天带你看懂热点背后的钱和生活",
-      "expression": "wink",
-      "action": "expression-09-wink-transparent.png",
-      "lines": [
-        "中国追上要几年？",
-        "资料来源在最后一屏。",
-        "关注团子科技说，",
-        "看懂热点背后的钱和生活。"
-      ]
+      "action": "talk-layers/expression-04-happy/"
     }
   ]
 }

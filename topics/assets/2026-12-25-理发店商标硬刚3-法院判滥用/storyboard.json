@@ -1,0 +1,278 @@
+{
+  "theme": {
+    "name": "深蓝判决",
+    "page": [
+      "#0A1220",
+      "#101C30",
+      "#182A44"
+    ],
+    "glowA": "#E8B34B55",
+    "glowB": "#5B8DB844",
+    "grid": "#5B8DB822",
+    "gridSize": 46,
+    "ink": "#0A1220",
+    "text": "#FFF8F0",
+    "sub": "#D8C8B8",
+    "gold": "#E8B34B",
+    "mint": "#5B8DB8",
+    "coral": "#D64545",
+    "capBg": "#0A1220DD",
+    "capText": "#FFFFFF",
+    "board": "#101C30",
+    "board2": "#182A44",
+    "boardEdge": "#5B8DB855",
+    "boardGlow": "#5B8DB812"
+  },
+  "meta": {
+    "title": "法院判权利滥用，小学学历老板赢了",
+    "douyin": "自学法律，他赢了英国公司",
+    "short": "法院判滥用",
+    "cover": "自学法律|硬刚一年半|法院判滥用",
+    "voice": "+10%"
+  },
+  "shots": [
+    {
+      "kind": "hero",
+      "image": "hero.png",
+      "kicker": "理发店商标案·第3期",
+      "title": [
+        "自学法律",
+        "他赢了"
+      ],
+      "tag": "二审维持原判",
+      "sub": "英国公司上诉驳回",
+      "note": "真实图片·图源凤凰网",
+      "expression": "celebrate",
+      "action": "expression-18-celebrate-transparent.png",
+      "lines": [
+        "小学学历的理发店老板，",
+        "自学法律硬刚一年半。",
+        "苏州中院二审判决，",
+        "他赢了英国公司。"
+      ]
+    },
+    {
+      "kind": "timeline",
+      "kicker": "案子怎么打",
+      "title": "从撤诉到二审",
+      "items": [
+        [
+          "一审",
+          "原告想撤诉"
+        ],
+        [
+          "法院",
+          "不予准许"
+        ],
+        [
+          "二审",
+          "上诉全部驳回"
+        ]
+      ],
+      "note": "继续判下去",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "一审辩论终结之后，",
+        "原告申请撤回起诉。",
+        "法院综合考虑案情，",
+        "不予准许继续判。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "一审认定",
+      "title": "三句话很直白",
+      "items": [
+        [
+          "违背",
+          "商标法目的"
+        ],
+        [
+          "超出",
+          "正当行权边界"
+        ],
+        [
+          "意图",
+          "获取不正当利益"
+        ]
+      ],
+      "note": "不是正常维权",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "一审认定得很直白，",
+        "违背商标法立法目的。",
+        "超出正当行权边界，",
+        "意图获取不正当利益。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "和解价变了",
+      "title": "5万降到几千",
+      "rows": [
+        [
+          "最初索赔",
+          "5万元"
+        ],
+        [
+          "诉讼中和解",
+          "只要几千元"
+        ],
+        [
+          "他的代价",
+          "远超和解金"
+        ]
+      ],
+      "unit": "",
+      "note": "打印交通加误工",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "对方提过和解，",
+        "赔偿只要几千元。",
+        "从五万降到几千，",
+        "这价格说明什么？"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "法院判断三步",
+      "title": "用没用·怎么诉·图什么",
+      "nodes": [
+        [
+          "第一步",
+          "商标真用没用"
+        ],
+        [
+          "第二步",
+          "是不是批量诉讼"
+        ],
+        [
+          "第三步",
+          "真实目的"
+        ]
+      ],
+      "branch": [
+        "500元挂牌不算真使用"
+      ],
+      "hit": [
+        "越过边界"
+      ],
+      "note": "商誉不存在",
+      "expression": "thinking",
+      "action": "expression-03-thinking-transparent.png",
+      "lines": [
+        "法院先看商标用没用，",
+        "五百元挂牌不算真使用。",
+        "再看批量诉讼模式，",
+        "最后看真实目的。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "民法典132条",
+      "value": "132",
+      "unit": "条",
+      "label": "不得滥用权利",
+      "delta": "损害他人合法权益",
+      "note": "写得明明白白",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "民法典第一百三十二条，",
+        "写得明明白白。",
+        "民事主体不得滥用权利，",
+        "损害他人合法权益。"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "判决边界",
+      "title": "打击假维权",
+      "left": {
+        "head": "真品牌",
+        "items": [
+          "认真经营",
+          "法院保护"
+        ]
+      },
+      "right": {
+        "head": "闲置商标",
+        "items": [
+          "批量起诉",
+          "可能全输"
+        ]
+      },
+      "vs": "分",
+      "note": "不是商标随便用",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "法院不是说商标随便用，",
+        "真品牌被仿冒该赔。",
+        "打击的是闲置商标，",
+        "批量起诉小店牟利。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "他为什么坚持",
+      "title": "不是为钱争口气",
+      "items": [
+        [
+          "代价",
+          "远超和解金"
+        ],
+        [
+          "时间",
+          "整整一年半"
+        ],
+        [
+          "结果",
+          "护住一百多家店"
+        ]
+      ],
+      "note": "第4期小店自保",
+      "expression": "thumbs-up",
+      "action": "expression-06-thumbs-up-transparent.png",
+      "lines": [
+        "他说不是为了钱，",
+        "就是为了争口气。",
+        "这口气争赢了，",
+        "护住一百多家小店。"
+      ]
+    },
+    {
+      "kind": "credits",
+      "kicker": "资料来源",
+      "title": "来源",
+      "items": [
+        {
+          "tag": "红星新闻/新浪",
+          "title": "小学文化店主自学法律赢了英国公司",
+          "url": "https://sina.cn/news/detail/5377943566291062.html"
+        },
+        {
+          "tag": "凤凰网",
+          "title": "乡镇理发店因东尼被英国公司起诉",
+          "url": "https://feng.ifeng.com/c/8z3lru0NjFG"
+        },
+        {
+          "tag": "中国商标网",
+          "title": "连续三年不使用撤销注册商标",
+          "url": "https://sbj.cnipa.gov.cn/shqzn/2026/0830/53545.html"
+        }
+      ],
+      "foot": "关注团子科技说，每天带你看懂热点背后的钱和生活",
+      "expression": "wink",
+      "action": "expression-09-wink-transparent.png",
+      "lines": [
+        "资料来源在最后一屏。",
+        "关注团子科技说，",
+        "看懂热点背后的钱和生活。"
+      ]
+    }
+  ]
+}

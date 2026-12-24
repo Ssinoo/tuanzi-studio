@@ -17,7 +17,7 @@
       "mouth": "重音open，停顿closed",
       "motion": "整组快速上抬6px后回落，头部微仰",
       "use": "钩子、反转、意外数字、突发消息",
-      "file": "expression-01-surprise.png"
+      "file": "expression-01-surprise-transparent.png"
     },
     "doubt": {
       "label": "疑惑",
@@ -25,7 +25,7 @@
       "mouth": "half为主",
       "motion": "整组倾斜-2°，小幅左右晃",
       "use": "提问、质疑、为什么、争议点",
-      "file": "expression-02-doubt.png"
+      "file": "expression-02-doubt-transparent.png"
     },
     "thinking": {
       "label": "思考",
@@ -33,7 +33,7 @@
       "mouth": "closed/half低幅",
       "motion": "倾斜+2°，浮动放慢",
       "use": "原因分析、拆解逻辑、算账",
-      "file": "expression-03-thinking.png"
+      "file": "expression-03-thinking-transparent.png"
     },
     "happy": {
       "label": "开心",
@@ -41,7 +41,7 @@
       "mouth": "half/open交替",
       "motion": "上浮8px，轻快摆动±1.5°",
       "use": "利好、省钱、好消息、关注引导",
-      "file": "expression-04-happy.png"
+      "file": "expression-04-happy-transparent.png"
     },
     "serious": {
       "label": "严肃",
@@ -49,71 +49,71 @@
       "mouth": "half/open克制，停顿closed",
       "motion": "几乎静止，只呼吸浮动±2px",
       "use": "风险、亏损、处罚、严肃时政财经",
-      "file": "expression-05-serious.png"
+      "file": "expression-05-serious-transparent.png"
     },
     "thumbs-up": {
       "label": "点头大拇指",
-      "file": "expression-06-thumbs-up.png",
+      "file": "expression-06-thumbs-up-transparent.png",
       "use": "肯定、推荐、做对了、结论点赞"
     },
     "wave": {
       "label": "挥手",
-      "file": "expression-07-wave.png",
+      "file": "expression-07-wave-transparent.png",
       "use": "开场打招呼、结尾再见"
     },
     "point": {
       "label": "指向讲解",
-      "file": "expression-08-point.png",
+      "file": "expression-08-point-transparent.png",
       "use": "指向数据、重点强调、看这里、关键句"
     },
     "wink": {
       "label": "眨眼比耶",
-      "file": "expression-09-wink.png",
+      "file": "expression-09-wink-transparent.png",
       "use": "结尾关注、轻松收尾、彩蛋"
     },
     "explain": {
       "label": "摊手讲解",
-      "file": "expression-10-explain.png",
+      "file": "expression-10-explain-transparent.png",
       "use": "展开讲、列举说明、介绍背景"
     },
     "counting": {
       "label": "掰手指算账",
-      "file": "expression-11-counting.png",
+      "file": "expression-11-counting-transparent.png",
       "use": "算账、数字拆解、成本对比、数一二三"
     },
     "shocked": {
       "label": "捂嘴震惊",
-      "file": "expression-12-shocked.png",
+      "file": "expression-12-shocked-transparent.png",
       "use": "大反转、突发、离谱数字、没想到"
     },
     "worried": {
       "label": "担忧",
-      "file": "expression-13-worried.png",
+      "file": "expression-13-worried-transparent.png",
       "use": "亏损、风险、压力、坏消息、民生困境"
     },
     "annoyed": {
       "label": "抱臂吐槽",
-      "file": "expression-14-annoyed.png",
+      "file": "expression-14-annoyed-transparent.png",
       "use": "吐槽、质疑商家/平台、不满、辟谣"
     },
     "pleading": {
       "label": "合十拜托感谢",
-      "file": "expression-15-pleading.png",
+      "file": "expression-15-pleading-transparent.png",
       "use": "拜托关注、感谢、求三连、温情收尾"
     },
     "phone": {
       "label": "看手机",
-      "file": "expression-16-phone.png",
+      "file": "expression-16-phone-transparent.png",
       "use": "刷热点、看新闻、手机相关、网友评论"
     },
     "notes": {
       "label": "记笔记",
-      "file": "expression-17-notes.png",
+      "file": "expression-17-notes-transparent.png",
       "use": "划重点、教程步骤、总结要点、资料来源"
     },
     "celebrate": {
       "label": "举手庆祝",
-      "file": "expression-18-celebrate.png",
+      "file": "expression-18-celebrate-transparent.png",
       "use": "成功、突破、好消息、涨粉/赚钱案例高潮"
     }
   },
@@ -128,24 +128,24 @@
     "mouth": "按配音音量三档 closed/half/open"
   },
   "expression_singles": [
-    "expression-01-surprise.png",
-    "expression-02-doubt.png",
-    "expression-03-thinking.png",
-    "expression-04-happy.png",
-    "expression-05-serious.png",
-    "expression-06-thumbs-up.png",
-    "expression-07-wave.png",
-    "expression-08-point.png",
-    "expression-09-wink.png",
-    "expression-10-explain.png",
-    "expression-11-counting.png",
-    "expression-12-shocked.png",
-    "expression-13-worried.png",
-    "expression-14-annoyed.png",
-    "expression-15-pleading.png",
-    "expression-16-phone.png",
-    "expression-17-notes.png",
-    "expression-18-celebrate.png"
+    "expression-01-surprise-transparent.png",
+    "expression-02-doubt-transparent.png",
+    "expression-03-thinking-transparent.png",
+    "expression-04-happy-transparent.png",
+    "expression-05-serious-transparent.png",
+    "expression-06-thumbs-up-transparent.png",
+    "expression-07-wave-transparent.png",
+    "expression-08-point-transparent.png",
+    "expression-09-wink-transparent.png",
+    "expression-10-explain-transparent.png",
+    "expression-11-counting-transparent.png",
+    "expression-12-shocked-transparent.png",
+    "expression-13-worried-transparent.png",
+    "expression-14-annoyed-transparent.png",
+    "expression-15-pleading-transparent.png",
+    "expression-16-phone-transparent.png",
+    "expression-17-notes-transparent.png",
+    "expression-18-celebrate-transparent.png"
   ],
   "grid": "expressions-9grid.webp + expressions-9grid-actions2.webp（总览参考，单张已切好共18张，不要自己切）"
 }

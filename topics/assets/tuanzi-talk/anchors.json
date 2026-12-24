@@ -4,27 +4,34 @@
     1024
   ],
   "framing": "upper body above belly/waist, no legs",
+  "ip": "final locked IP: milky-white bob, amber eyes, flat-oval white dumpling clip with simple face on viewer-right temple",
   "eye_left_box": [
-    362,
-    388,
-    458,
-    472
+    327,
+    361,
+    428,
+    451
   ],
   "eye_right_box": [
-    528,
-    388,
-    624,
-    472
+    517,
+    334,
+    632,
+    423
   ],
   "mouth_box": [
-    472,
-    488,
-    522,
-    518
+    458,
+    482,
+    517,
+    501
   ],
   "mouth_center": [
-    497,
-    503
+    488,
+    494
   ],
-  "note": "all layers same 1024x1024 canvas, stack at (0,0) no offset; crop at belly/waist, never show legs"
+  "clip_box": [
+    596,
+    175,
+    733,
+    314
+  ],
+  "note": "all layers same 1024x1024 canvas, stack at (0,0) no offset; scale whole group only"
 }

@@ -9,9 +9,9 @@
 | outfit-03-tech-hoodie.png | 科技卫衣（雾蓝连帽卫衣） | AI、科技产品、互联网 |
 | outfit-04-daily-apron.png | 民生日常（衬衫+奶黄围裙） | 民生、消费、食物、生活服务 |
 | outfit-05-festival-red.png | 节日红毛衣（正红+奶白边+金梅花） | 节日、喜庆、涨幅/利好、年终总结 |
+| outfit-06-jk-uniform.png | JK制服（白衬衫+藏青针织开衫+红格领结） | 校园、教育、年轻话题 |
 
 ## 怎么换
 - 换衣服 = 换身体层：整图替换 outfit 图即可，头脸不变；与 talk-layers 分层版配合时，衣服图作 base 层，eyes/mouth 层坐标不变照常叠（base→eyes→mouth），不要把 eyes/mouth 叠到静态单张上造成双眼双嘴。
 - 一期视频内衣服固定一套，不要逐镜换衣服；表情动作仍逐镜换。
 - 摆放按 motion-spec v8：贴画面下部、头顶在画面高度下 1/3 内不顶中间视频区、宽 14-16%、完整不超框距边≥40px、不压字幕条。
-- outfit-06-jk-uniform.png JK制服（白衬衫+藏青针织开衫+红格领结），校园/教育/年轻话题

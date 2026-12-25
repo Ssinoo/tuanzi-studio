@@ -1,0 +1,919 @@
+{
+  "theme": {
+    "name": "深海银蓝",
+    "page": [
+      "#081220",
+      "#0D1E33",
+      "#122A45"
+    ],
+    "glowA": "#4DA3FF55",
+    "glowB": "#FFB84D44",
+    "grid": "#4DA3FF22",
+    "gridSize": 46,
+    "ink": "#050D18",
+    "text": "#F4F8FF",
+    "sub": "#C9D8EA",
+    "gold": "#FFB84D",
+    "mint": "#39C2A5",
+    "coral": "#FF6B5E",
+    "capBg": "#081220DD",
+    "capText": "#FFFFFF",
+    "board": "#0D1E33",
+    "board2": "#122A45",
+    "boardEdge": "#4DA3FF55",
+    "boardGlow": "#4DA3FF12"
+  },
+  "meta": {
+    "title": "机器人冲向10万台，普通人存款增加10万亿",
+    "douyin": "机器人冲向10万台，存款增加10万亿",
+    "short": "机器人与存款",
+    "cover": "机器人冲向10万台|存款增加10万亿|2026年度总结",
+    "voice": "+5%"
+  },
+  "shots": [
+    {
+      "kind": "hero",
+      "image": "hero.png",
+      "title": [
+        "机器人冲向10万台",
+        "存款增加10万亿"
+      ],
+      "tag": "2026年度深度",
+      "sub": "未来与安全感",
+      "note": "图源同花顺iNews图表",
+      "kicker": "2026年度深度",
+      "expression": "surprise",
+      "action": "expression-01-surprise-transparent.png",
+      "lines": [
+        "2026年快结束了。",
+        "机器人冲向十万台，",
+        "普通人存款增加十万亿。",
+        "这组对照，很说明问题。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "先说结论",
+      "title": "不是进家门",
+      "note": "团子科技说年度深度",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "今年机器人最大的变化，",
+        "不是走进你家做饭。",
+        "是它开始被工厂计数，",
+        "被订单和标准验收。"
+      ],
+      "value": "10",
+      "unit": "万",
+      "label": "不是进家门",
+      "delta": "年度对照"
+    },
+    {
+      "kind": "timeline",
+      "kicker": "产量",
+      "title": "上半年超4万台",
+      "note": "团子科技说年度深度",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "工信部披露，",
+        "今年上半年国内人形机器人",
+        "整机产量超过四万台。",
+        "全年有望突破十万台。"
+      ],
+      "items": [
+        [
+          "上半年",
+          "产量超4万台"
+        ],
+        [
+          "12月",
+          "标准与工厂落地"
+        ],
+        [
+          "2027",
+          "看复购与收入"
+        ]
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "注意口径",
+      "title": "有望不是已完成",
+      "note": "团子科技说年度深度",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "先把话说准。",
+        "十万台是全年有望，",
+        "不是已经全部交付。",
+        "产量也不等于销量。"
+      ],
+      "nodes": [
+        "样机",
+        "送样",
+        "小批量",
+        "批量供货"
+      ],
+      "branch": "",
+      "hit": 2
+    },
+    {
+      "kind": "compare",
+      "kicker": "过去",
+      "title": "拼演示",
+      "note": "团子科技说年度深度",
+      "expression": "thinking",
+      "action": "expression-03-thinking-transparent.png",
+      "lines": [
+        "过去看机器人，",
+        "大家比谁翻跟头稳，",
+        "谁跳舞不摔倒。",
+        "热闹，但离赚钱很远。"
+      ],
+      "rows": [
+        [
+          "机器人",
+          "冲向10万台"
+        ],
+        [
+          "存款",
+          "增加10.13万亿"
+        ]
+      ],
+      "unit": ""
+    },
+    {
+      "kind": "stack",
+      "kicker": "现在",
+      "title": "拼工位",
+      "note": "团子科技说年度深度",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "到了今年年底，",
+        "问题变成了另一句：",
+        "它能不能站在工位上，",
+        "连续干活不出错？"
+      ],
+      "items": [
+        [
+          "产量",
+          "按万台"
+        ],
+        [
+          "订单",
+          "按千万"
+        ],
+        [
+          "家庭",
+          "守现金"
+        ]
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "工厂案例",
+      "title": "宇树进汽配厂",
+      "note": "团子科技说年度深度",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "十二月二十三日，",
+        "宇树称双臂机器人已部署到",
+        "汽车零部件工厂。",
+        "负责多工件上下料。"
+      ],
+      "left": {
+        "head": "工厂",
+        "items": [
+          "追赶未来",
+          "拼交付"
+        ]
+      },
+      "right": {
+        "head": "家庭",
+        "items": [
+          "守住现在",
+          "存现金"
+        ]
+      },
+      "vs": "对照"
+    },
+    {
+      "kind": "feature",
+      "kicker": "能力边界",
+      "title": "0到2米",
+      "note": "真实图表·图源同花顺iNews",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "双臂各有七个自由度，",
+        "可以换夹爪或灵巧手。",
+        "垂直作业范围，",
+        "从零到两米。"
+      ],
+      "image": "1.png"
+    },
+    {
+      "kind": "stat",
+      "kicker": "冷水",
+      "title": "序幕刚开始",
+      "note": "团子科技说年度深度",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "但宇树自己也承认，",
+        "工业落地序幕刚开始。",
+        "执行效率和长期稳定性，",
+        "仍然需要完善。"
+      ],
+      "value": "10",
+      "unit": "万",
+      "label": "序幕刚开始",
+      "delta": "年度对照"
+    },
+    {
+      "kind": "timeline",
+      "kicker": "订单",
+      "title": "金额还小",
+      "note": "团子科技说年度深度",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "再看真实合同。",
+        "有模组框架协议两年上限",
+        "合计七千四百万元。",
+        "放在上市公司里并不大。"
+      ],
+      "items": [
+        [
+          "上半年",
+          "产量超4万台"
+        ],
+        [
+          "12月",
+          "标准与工厂落地"
+        ],
+        [
+          "2027",
+          "看复购与收入"
+        ]
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "订单",
+      "title": "产线8300万",
+      "note": "团子科技说年度深度",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "另一家自动化产线，",
+        "已签约订单约八千三百万元。",
+        "已经实现批量交付。",
+        "但离万亿叙事还很远。"
+      ],
+      "nodes": [
+        "样机",
+        "送样",
+        "小批量",
+        "批量供货"
+      ],
+      "branch": "",
+      "hit": 2
+    },
+    {
+      "kind": "feature",
+      "kicker": "核心矛盾",
+      "title": "产量大合同小",
+      "note": "真实图表·图源同花顺iNews",
+      "expression": "surprise",
+      "action": "expression-01-surprise-transparent.png",
+      "lines": [
+        "这就是今年的矛盾：",
+        "整机产量按万台算，",
+        "不少合同按千万算。",
+        "中间差着收入确认。"
+      ],
+      "image": "1.png"
+    },
+    {
+      "kind": "stack",
+      "kicker": "四档路",
+      "title": "样机到批量",
+      "note": "团子科技说年度深度",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "机器人赚钱要过四档：",
+        "样机、送样、",
+        "小批量、批量供货。",
+        "每一档都不是一回事。"
+      ],
+      "items": [
+        [
+          "产量",
+          "按万台"
+        ],
+        [
+          "订单",
+          "按千万"
+        ],
+        [
+          "家庭",
+          "守现金"
+        ]
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "标准",
+      "title": "九部门发指南",
+      "note": "团子科技说年度深度",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "十二月十八日，",
+        "工信部等九部门印发",
+        "人形机器人标准体系指南。",
+        "这是今年很关键一步。"
+      ],
+      "left": {
+        "head": "工厂",
+        "items": [
+          "追赶未来",
+          "拼交付"
+        ]
+      },
+      "right": {
+        "head": "家庭",
+        "items": [
+          "守住现在",
+          "存现金"
+        ]
+      },
+      "vs": "对照"
+    },
+    {
+      "kind": "feature",
+      "kicker": "标准目标",
+      "title": "2028年100项",
+      "note": "真实图表·图源同花顺iNews",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "目标是到二零二八年，",
+        "完成至少一百项关键标准。",
+        "宣贯覆盖超过两百家",
+        "企事业单位。"
+      ],
+      "image": "1.png"
+    },
+    {
+      "kind": "stat",
+      "kicker": "为什么重要",
+      "title": "接口统一",
+      "note": "团子科技说年度深度",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "标准听着枯燥，",
+        "作用却很实际。",
+        "接口和测试统一后，",
+        "供应商不用反复适配。"
+      ],
+      "value": "10",
+      "unit": "万",
+      "label": "接口统一",
+      "delta": "年度对照"
+    },
+    {
+      "kind": "timeline",
+      "kicker": "产业链",
+      "title": "零部件先受益",
+      "note": "团子科技说年度深度",
+      "expression": "thinking",
+      "action": "expression-03-thinking-transparent.png",
+      "lines": [
+        "整机还没大规模赚钱时，",
+        "减速器、丝杠、传感器",
+        "这些零部件企业，",
+        "可能先拿到验证订单。"
+      ],
+      "items": [
+        [
+          "上半年",
+          "产量超4万台"
+        ],
+        [
+          "12月",
+          "标准与工厂落地"
+        ],
+        [
+          "2027",
+          "看复购与收入"
+        ]
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "瓶颈",
+      "title": "良率和交期",
+      "note": "团子科技说年度深度",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "但零部件也不好做。",
+        "拼的是良率、交期，",
+        "还有长期可靠性。",
+        "做出来不等于交得出。"
+      ],
+      "nodes": [
+        "样机",
+        "送样",
+        "小批量",
+        "批量供货"
+      ],
+      "branch": "",
+      "hit": 2
+    },
+    {
+      "kind": "compare",
+      "kicker": "价格",
+      "title": "降本压力",
+      "note": "团子科技说年度深度",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "部件价格往下走，",
+        "整机厂能降成本。",
+        "零部件厂的毛利，",
+        "却会被一起压缩。"
+      ],
+      "rows": [
+        [
+          "机器人",
+          "冲向10万台"
+        ],
+        [
+          "存款",
+          "增加10.13万亿"
+        ]
+      ],
+      "unit": ""
+    },
+    {
+      "kind": "stack",
+      "kicker": "转折",
+      "title": "另一边是家庭",
+      "note": "团子科技说年度深度",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "机器人往前冲时，",
+        "普通家庭在做什么？",
+        "答案不是大举消费，",
+        "而是继续存钱。"
+      ],
+      "items": [
+        [
+          "产量",
+          "按万台"
+        ],
+        [
+          "订单",
+          "按千万"
+        ],
+        [
+          "家庭",
+          "守现金"
+        ]
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "存款",
+      "title": "增10.13万亿",
+      "note": "团子科技说年度深度",
+      "expression": "surprise",
+      "action": "expression-01-surprise-transparent.png",
+      "lines": [
+        "央行数据显示，",
+        "今年前十一个月，",
+        "住户存款增加",
+        "十点一三万亿元。"
+      ],
+      "left": {
+        "head": "工厂",
+        "items": [
+          "追赶未来",
+          "拼交付"
+        ]
+      },
+      "right": {
+        "head": "家庭",
+        "items": [
+          "守住现在",
+          "存现金"
+        ]
+      },
+      "vs": "对照"
+    },
+    {
+      "kind": "feature",
+      "kicker": "贷款",
+      "title": "减少1.8万亿",
+      "note": "真实图表·图源同花顺iNews",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "同一时期，",
+        "住户贷款减少",
+        "一点八万亿元。",
+        "一边存钱，一边少借钱。"
+      ],
+      "image": "1.png"
+    },
+    {
+      "kind": "stat",
+      "kicker": "收入消费",
+      "title": "差额变储蓄",
+      "note": "团子科技说年度深度",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "前三季度居民收入增速",
+        "高于消费支出增速。",
+        "中间的差额，",
+        "很大部分变成了储蓄。"
+      ],
+      "value": "10",
+      "unit": "万",
+      "label": "差额变储蓄",
+      "delta": "年度对照"
+    },
+    {
+      "kind": "timeline",
+      "kicker": "防御",
+      "title": "现金为王",
+      "note": "团子科技说年度深度",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "这不是大家突然抠门。",
+        "收入预期不稳时，",
+        "现金就是安全感。",
+        "先守住，再谈机会。"
+      ],
+      "items": [
+        [
+          "上半年",
+          "产量超4万台"
+        ],
+        [
+          "12月",
+          "标准与工厂落地"
+        ],
+        [
+          "2027",
+          "看复购与收入"
+        ]
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "对照",
+      "title": "两种速度",
+      "note": "团子科技说年度深度",
+      "expression": "thinking",
+      "action": "expression-03-thinking-transparent.png",
+      "lines": [
+        "所以二零二六年的中国，",
+        "有两种速度。",
+        "工厂追赶未来，",
+        "家庭守住现在。"
+      ],
+      "nodes": [
+        "样机",
+        "送样",
+        "小批量",
+        "批量供货"
+      ],
+      "branch": "",
+      "hit": 2
+    },
+    {
+      "kind": "compare",
+      "kicker": "误读一",
+      "title": "机器人马上抢饭碗",
+      "note": "团子科技说年度深度",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "别急着说机器人",
+        "马上抢走所有饭碗。",
+        "它现在连稳定上下料，",
+        "都还在验证阶段。"
+      ],
+      "rows": [
+        [
+          "机器人",
+          "冲向10万台"
+        ],
+        [
+          "存款",
+          "增加10.13万亿"
+        ]
+      ],
+      "unit": ""
+    },
+    {
+      "kind": "stack",
+      "kicker": "误读二",
+      "title": "存钱就是没信心",
+      "note": "团子科技说年度深度",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "也别简单说存钱",
+        "就是完全没信心。",
+        "存款增加里，",
+        "也有收入增长的贡献。"
+      ],
+      "items": [
+        [
+          "产量",
+          "按万台"
+        ],
+        [
+          "订单",
+          "按千万"
+        ],
+        [
+          "家庭",
+          "守现金"
+        ]
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "真问题",
+      "title": "谁先拿到钱",
+      "note": "团子科技说年度深度",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "真正要问的是：",
+        "机器人创造的收入，",
+        "先流向谁？",
+        "普通人多久能感受到？"
+      ],
+      "left": {
+        "head": "工厂",
+        "items": [
+          "追赶未来",
+          "拼交付"
+        ]
+      },
+      "right": {
+        "head": "家庭",
+        "items": [
+          "守住现在",
+          "存现金"
+        ]
+      },
+      "vs": "对照"
+    },
+    {
+      "kind": "feature",
+      "kicker": "第一批受益",
+      "title": "工程师与技工",
+      "note": "真实图表·图源同花顺iNews",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "第一批受益的，",
+        "多半是工程师、技工，",
+        "以及精密制造工厂。",
+        "不是买机器人的家庭。"
+      ],
+      "image": "1.png"
+    },
+    {
+      "kind": "stat",
+      "kicker": "第二批受益",
+      "title": "工厂降本",
+      "note": "团子科技说年度深度",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "第二批是工厂。",
+        "危险、重复、缺人的工序，",
+        "如果机器人真能顶上，",
+        "生产成本才会下降。"
+      ],
+      "value": "10",
+      "unit": "万",
+      "label": "工厂降本",
+      "delta": "年度对照"
+    },
+    {
+      "kind": "timeline",
+      "kicker": "第三批受益",
+      "title": "服务变便宜",
+      "note": "团子科技说年度深度",
+      "expression": "happy",
+      "action": "expression-04-happy-transparent.png",
+      "lines": [
+        "最后才轮到消费者。",
+        "仓储、巡检、康养服务，",
+        "如果效率真的提高，",
+        "价格才可能慢慢降。"
+      ],
+      "items": [
+        [
+          "上半年",
+          "产量超4万台"
+        ],
+        [
+          "12月",
+          "标准与工厂落地"
+        ],
+        [
+          "2027",
+          "看复购与收入"
+        ]
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "2027看什么",
+      "title": "看复购",
+      "note": "团子科技说年度深度",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "明年别只看发布会。",
+        "要看客户会不会复购，",
+        "机器能不能连续运行，",
+        "订单能不能变成收入。"
+      ],
+      "nodes": [
+        "样机",
+        "送样",
+        "小批量",
+        "批量供货"
+      ],
+      "branch": "",
+      "hit": 2
+    },
+    {
+      "kind": "compare",
+      "kicker": "2027看什么",
+      "title": "看家庭贷款",
+      "note": "团子科技说年度深度",
+      "expression": "thinking",
+      "action": "expression-03-thinking-transparent.png",
+      "lines": [
+        "也要看家庭这边。",
+        "存款增速会不会放缓，",
+        "贷款会不会重新增加。",
+        "那代表预期在修复。"
+      ],
+      "rows": [
+        [
+          "机器人",
+          "冲向10万台"
+        ],
+        [
+          "存款",
+          "增加10.13万亿"
+        ]
+      ],
+      "unit": ""
+    },
+    {
+      "kind": "stack",
+      "kicker": "展望",
+      "title": "慢一点但扎实",
+      "note": "团子科技说年度深度",
+      "expression": "happy",
+      "action": "expression-04-happy-transparent.png",
+      "lines": [
+        "我对明年的期待，",
+        "不是机器人突然进家。",
+        "是它在工厂里少出故障，",
+        "普通人的收入更稳一点。"
+      ],
+      "items": [
+        [
+          "产量",
+          "按万台"
+        ],
+        [
+          "订单",
+          "按千万"
+        ],
+        [
+          "家庭",
+          "守现金"
+        ]
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "期许",
+      "title": "未来要分到普通人",
+      "note": "团子科技说年度深度",
+      "expression": "pleading",
+      "action": "expression-15-pleading-transparent.png",
+      "lines": [
+        "科技进步最后要回答：",
+        "省下来的成本，",
+        "能不能变成工资、假期，",
+        "和更便宜的服务？"
+      ],
+      "left": {
+        "head": "工厂",
+        "items": [
+          "追赶未来",
+          "拼交付"
+        ]
+      },
+      "right": {
+        "head": "家庭",
+        "items": [
+          "守住现在",
+          "存现金"
+        ]
+      },
+      "vs": "对照"
+    },
+    {
+      "kind": "feature",
+      "kicker": "结尾",
+      "title": "两个10万",
+      "note": "真实图表·图源同花顺iNews",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "机器人冲向十万台，",
+        "存款增加十万亿。",
+        "一个代表未来，",
+        "一个代表安全感。"
+      ],
+      "image": "1.png"
+    },
+    {
+      "kind": "stat",
+      "kicker": "互动",
+      "title": "你更信哪个",
+      "note": "团子科技说年度深度",
+      "expression": "wink",
+      "action": "expression-09-wink-transparent.png",
+      "lines": [
+        "如果只能选一个，",
+        "你更相信机器人改变生活，",
+        "还是先把存款守住？",
+        "评论区聊聊。"
+      ],
+      "value": "10",
+      "unit": "万",
+      "label": "你更信哪个",
+      "delta": "年度对照"
+    },
+    {
+      "kind": "credits",
+      "kicker": "资料来源",
+      "title": "来源",
+      "items": [
+        {
+          "tag": "同花顺iNews",
+          "title": "人形机器人整机产量超4万台 订单兑现卡在哪",
+          "url": "https://news.10jqka.com.cn/20261225/c683255114.shtml"
+        },
+        {
+          "tag": "东方财富/中国经营报",
+          "title": "住户存款前11个月增超10万亿元",
+          "url": "https://finance.eastmoney.com/a/202612173957835547.html"
+        },
+        {
+          "tag": "东方财富/大河财立方",
+          "title": "央行发布11月金融统计数据",
+          "url": "https://finance.eastmoney.com/a/202612143954748085.html"
+        }
+      ],
+      "foot": "关注团子科技说，每天带你看懂热点背后的钱和生活",
+      "expression": "wink",
+      "action": "expression-09-wink-transparent.png",
+      "lines": [
+        "资料来源在最后一屏。",
+        "关注团子科技说，",
+        "看懂热点背后的",
+        "钱和生活。"
+      ]
+    }
+  ]
+}

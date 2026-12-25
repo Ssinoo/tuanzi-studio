@@ -1,0 +1,24 @@
+{
+  "name": "深海银蓝",
+  "page": [
+    "#081220",
+    "#0D1E33",
+    "#122A45"
+  ],
+  "glowA": "#4DA3FF55",
+  "glowB": "#FFB84D44",
+  "grid": "#4DA3FF22",
+  "gridSize": 46,
+  "ink": "#050D18",
+  "text": "#F4F8FF",
+  "sub": "#C9D8EA",
+  "gold": "#FFB84D",
+  "mint": "#39C2A5",
+  "coral": "#FF6B5E",
+  "capBg": "#081220DD",
+  "capText": "#FFFFFF",
+  "board": "#0D1E33",
+  "board2": "#122A45",
+  "boardEdge": "#4DA3FF55",
+  "boardGlow": "#4DA3FF12"
+}

@@ -1,0 +1,242 @@
+{
+  "theme": {
+    "name": "校园餐盘",
+    "page": [
+      "#0B1F1E",
+      "#12302E",
+      "#1A403C"
+    ],
+    "glowA": "#E8833A55",
+    "glowB": "#1B7F7944",
+    "grid": "#E8833A22",
+    "gridSize": 46,
+    "ink": "#081615",
+    "text": "#FFF8EC",
+    "sub": "#D8E8E2",
+    "gold": "#E8833A",
+    "mint": "#1B7F79",
+    "coral": "#D64545",
+    "capBg": "#0B1F1EDD",
+    "capText": "#FFFFFF",
+    "board": "#12302E",
+    "board2": "#1A403C",
+    "boardEdge": "#E8833A55",
+    "boardGlow": "#E8833A12"
+  },
+  "meta": {
+    "title": "饭卡每月750元，不吃也扣？",
+    "douyin": "饭卡750元不吃也扣，学生学校说法不一",
+    "short": "饭卡750不吃也扣",
+    "cover": "饭卡每月750元|不吃也扣？|说法对不上",
+    "voice": "+10%"
+  },
+  "shots": [
+    {
+      "kind": "hero",
+      "image": "hero.png",
+      "kicker": "陕西渭南·华山技师学院",
+      "title": [
+        "饭卡每月750元",
+        "不吃也扣？"
+      ],
+      "tag": "学生学校说法不一",
+      "sub": "先别急着站队",
+      "note": "真实图片·图源华商报大风新闻",
+      "expression": "surprise",
+      "action": "expression-01-surprise-transparent.png",
+      "lines": [
+        "没在食堂吃饭，",
+        "钱照样扣？",
+        "陕西一所学校，",
+        "饭卡每月750元。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "学生反映",
+      "value": "750",
+      "unit": "元/月",
+      "label": "每月餐费",
+      "delta": "月底清零？",
+      "note": "学生说法·待调查",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "学生说，",
+        "学校强制办饭卡，",
+        "月底余额自动清零，",
+        "用不完也不退。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "校方回应",
+      "title": "校方否认强制",
+      "left": {
+        "head": "学生说",
+        "value": "清零不退"
+      },
+      "right": {
+        "head": "学校说",
+        "value": "次月退还"
+      },
+      "note": "两边说法不一致",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "学校说，",
+        "没强制办卡，",
+        "没用完的餐费，",
+        "次月会退还。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "争议核心",
+      "title": "默认扣费",
+      "nodes": [
+        "不吃先报备",
+        "没报备",
+        "默认用餐扣费"
+      ],
+      "branch": "",
+      "hit": 2,
+      "note": "据校方回应",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "但有个前提，",
+        "不吃要先报备，",
+        "没报备就默认用餐，",
+        "钱照常扣。"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "退费门槛",
+      "title": "到底认什么",
+      "left": {
+        "head": "校方",
+        "items": [
+          "向老师报备",
+          "未用次月退"
+        ]
+      },
+      "right": {
+        "head": "学生",
+        "items": [
+          "要请假条",
+          "否则难退"
+        ]
+      },
+      "vs": "认",
+      "note": "多名学生说法",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "学生又说，",
+        "光报备还不够，",
+        "只有拿请假条，",
+        "才能办退费。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "image": "1.png",
+      "kicker": "部门介入",
+      "title": "已到校调查",
+      "sub": "陕西华山技师学院校门 · 图源华商报大风新闻",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "两边说法对不上，",
+        "渭南教育和物价部门，",
+        "还有省人社厅，",
+        "已经到校调查。"
+      ]
+    },
+    {
+      "kind": "window",
+      "kicker": "说句实在的",
+      "title": "记录能说话",
+      "items": [
+        "备餐要估人数",
+        "刷卡有记录",
+        "按实际核算"
+      ],
+      "note": "新京报快评观点",
+      "expression": "thinking",
+      "action": "expression-03-thinking-transparent.png",
+      "lines": [
+        "食堂要提前备餐，",
+        "怕浪费能理解。",
+        "但刷卡记录就在那，",
+        "吃没吃一查便知。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "团子看法",
+      "title": "没吃别扣钱",
+      "items": [
+        "吃多少扣多少",
+        "退费别设高门槛",
+        "账要算清楚"
+      ],
+      "note": "等调查结果",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "伙食费该按",
+        "实际就餐算，",
+        "不能没吃饭，",
+        "还让人买单。"
+      ]
+    },
+    {
+      "kind": "stack",
+      "kicker": "聊聊",
+      "title": "你们怎么收费",
+      "items": [
+        "按次刷卡",
+        "包月不限量",
+        "包月会清零"
+      ],
+      "note": "评论区见",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "你学校食堂，",
+        "是吃多少扣多少，",
+        "还是包月清零？",
+        "评论区说说。"
+      ]
+    },
+    {
+      "kind": "credits",
+      "kicker": "资料来源",
+      "title": "来源",
+      "items": [
+        {
+          "tag": "新京报快评",
+          "title": "“不用餐需报备，否则默认扣费”，哪门子校规",
+          "url": "https://www.sohu.com/a/1119356558_616821"
+        },
+        {
+          "tag": "中华网",
+          "title": "陕西渭南一学校被曝强制办理饭卡，每月750元餐费",
+          "url": "https://news.china.com/socialgd/10000169/20261224/50082863.html"
+        }
+      ],
+      "foot": "关注团子科技说，每天带你看懂热点背后的钱和生活",
+      "expression": "wink",
+      "action": "expression-09-wink-transparent.png",
+      "lines": [
+        "资料来源在最后一屏。",
+        "关注团子科技说，",
+        "看懂热点背后的",
+        "钱和生活。"
+      ]
+    }
+  ]
+}

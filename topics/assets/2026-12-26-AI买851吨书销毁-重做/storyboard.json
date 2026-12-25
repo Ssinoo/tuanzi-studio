@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "title": "AI买了851吨书，扫完就销毁",
+    "short": "AI买851吨书销毁",
+    "insert_time": "08:55",
+    "redo": true,
+    "note": "【重做】按motion-spec v5，旧成片作废",
+    "motion": "动效硬标准（motion-spec v5）：主视觉占宽≥70%高≥55%，大数字≥120px标题≥72px，团子宽18-22%逐镜换表情，分层眨眼口型；转场300-450ms滑动推入+淡入禁硬切，元素错峰120-180ms入场；数字滚动800-1200ms落点ding，图表条形生长；每镜禁止静止超2秒（推镜/浮动/流动箭头持续动）；开头sfx-opening-hit钩子对齐0.8s重击，BGM bgm-energetic约-18dB，转场whoosh同帧，每屏最多1音效，credits ding收尾BGM淡出。出片前抽每镜中帧验收六项，不过重做。",
+    "ending": "结尾新规则：资料来源只贴图在credits屏停3-4秒（credits_text只渲染不配音），口播只提一嘴「资料来源在最后。」+关注话术，credits段不超过8秒，禁止用嘴逐条念来源/链接/日期。"
+  },
+  "shots": [
+    {
+      "kind": "hero",
+      "expression": "surprise",
+      "title": [
+        "851吨书",
+        "扫完就销毁"
+      ],
+      "items": [
+        "851吨"
+      ],
+      "visual": "hero铺满推镜，大数字851滚动砸屏",
+      "lines": [
+        "离谱，AI公司买了851吨书，扫完直接销毁。"
+      ],
+      "image": "hero.png"
+    },
+    {
+      "kind": "feature",
+      "expression": "explain",
+      "title": [
+        "代号：巴拿马计划"
+      ],
+      "items": [
+        "Anthropic"
+      ],
+      "visual": "feature图铺满，代号大字打字机入场",
+      "lines": [
+        "美国AI巨头Anthropic，有个代号巴拿马计划的项目。"
+      ],
+      "image": "feature.png"
+    },
+    {
+      "kind": "data",
+      "expression": "explain",
+      "title": [
+        "东亚买入851吨"
+      ],
+      "items": [
+        "韩国",
+        "日本",
+        "中国台湾",
+        "31批"
+      ],
+      "visual": "大数字851/31滚动，三地卡片错峰滑入",
+      "lines": [
+        "航运记录显示，它从韩国、日本和中国台湾地区，买入纸质书合计约851吨，整整31批。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "expression": "explain",
+      "title": [
+        "切脊→扫描→销毁"
+      ],
+      "items": [
+        "运到美国",
+        "逐页扫描",
+        "喂给AI",
+        "原件销毁"
+      ],
+      "visual": "流程四节点逐个点亮连线流动，feature图作底推镜",
+      "lines": [
+        "流程是这样的：书运到美国，切掉书脊，逐页扫描，内容喂给AI，纸质原件销毁。"
+      ],
+      "image": "feature.png"
+    },
+    {
+      "kind": "explain",
+      "expression": "doubt",
+      "title": [
+        "为什么买纸质书？"
+      ],
+      "items": [
+        "背后是版权账"
+      ],
+      "visual": "大问号缩放砸屏，账本卡片滑入",
+      "lines": [
+        "为什么非要买纸质书？背后是一笔版权账。"
+      ]
+    },
+    {
+      "kind": "data",
+      "expression": "serious",
+      "title": [
+        "盗版被诉"
+      ],
+      "items": [
+        "和解15亿美元"
+      ],
+      "visual": "大数字15亿滚动落点impact，红色警示条生长",
+      "lines": [
+        "之前它下载盗版电子书训练，被作家集体起诉，最后同意支付15亿美元和解。"
+      ]
+    },
+    {
+      "kind": "explain",
+      "expression": "explain",
+      "title": [
+        "法院裁定：合理使用"
+      ],
+      "items": [
+        "合法买书",
+        "扫完销毁",
+        "只留一份副本"
+      ],
+      "visual": "三卡错峰入场，天平图形摆动",
+      "lines": [
+        "法院裁定，合法买来的纸质书，扫完销毁、只留一份数字副本，属于合理使用。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "expression": "explain",
+      "title": [
+        "盗版不行，花钱拆可以"
+      ],
+      "items": [
+        "盗版下载 ✗",
+        "买书拆掉 ✓"
+      ],
+      "visual": "左右VS卡两侧滑入，VS徽章最后弹入",
+      "lines": [
+        "说白了，盗版下载不行，花钱买书再拆掉，可以。"
+      ]
+    },
+    {
+      "kind": "data",
+      "expression": "surprise",
+      "title": [
+        "Meta也在干"
+      ],
+      "items": [
+        "239万册图书"
+      ],
+      "visual": "大数字239万滚动，书堆条形生长",
+      "lines": [
+        "Meta也在干类似的事，据报道已买入或订购239万册图书。"
+      ]
+    },
+    {
+      "kind": "credits",
+      "expression": "wave",
+      "title": [
+        "资料来源"
+      ],
+      "items": [
+        "见画面贴图"
+      ],
+      "visual": "credits屏来源逐列贴图停3-4秒，关注话术大字，ding收尾",
+      "lines": [
+        "你觉得买书扫完就毁，算不算浪费？评论区聊聊。",
+        "资料来源在最后。",
+        "关注团子科技说，每天带你看懂热点背后的钱和生活。"
+      ],
+      "credits_text": [
+        "财联社/凤凰网《Anthropic全球搜罗纸质书，采购伙伴从东亚购入超850吨》2026-12-24 https://tech.ifeng.com/c/8z7bTUk7IPq",
+        "网易订阅《AI巨头全球扫书：超850吨纸质书运往美国，扫完即销毁》 https://www.163.com/dy/article/LF0QCMMR0514R9P4.html",
+        "知乎热榜「Anthropic被曝焚书训练AI」 https://www.zhihu.com/question/2119802131851101542"
+      ]
+    }
+  ]
+}

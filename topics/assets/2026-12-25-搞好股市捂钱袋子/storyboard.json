@@ -1,0 +1,249 @@
+{
+  "theme": {
+    "name": "钱袋红金",
+    "page": [
+      "#1E1216",
+      "#2C1A20",
+      "#3D242C"
+    ],
+    "glowA": "#E3B34155",
+    "glowB": "#3FA7A044",
+    "grid": "#E3B34122",
+    "gridSize": 46,
+    "ink": "#180D10",
+    "text": "#FFF6E8",
+    "sub": "#EAD9C2",
+    "gold": "#E3B341",
+    "mint": "#3FA7A0",
+    "coral": "#D64545",
+    "capBg": "#1E1216DD",
+    "capText": "#FFFFFF",
+    "board": "#2C1A20",
+    "board2": "#3D242C",
+    "boardEdge": "#E3B34155",
+    "boardGlow": "#E3B34112"
+  },
+  "meta": {
+    "title": "搞好股市，也是捂好千家万户的钱袋子",
+    "douyin": "2.5亿投资者，搞好股市就是捂好钱袋子",
+    "short": "捂好钱袋子",
+    "cover": "搞好股市|捂好钱袋子|2.5亿投资者",
+    "voice": "+10%"
+  },
+  "shots": [
+    {
+      "kind": "hero",
+      "image": "hero.png",
+      "kicker": "浙江宣传·今日刷屏",
+      "title": [
+        "搞好股市",
+        "捂好钱袋子"
+      ],
+      "tag": "2.5亿投资者",
+      "sub": "这话为什么刷屏",
+      "note": "真实图片·图源视觉中国",
+      "expression": "surprise",
+      "action": "expression-01-surprise-transparent.png",
+      "lines": [
+        "搞好股市，",
+        "也是捂好",
+        "千家万户的钱袋子。",
+        "这话今天刷屏了。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "先看人数",
+      "value": "2.5",
+      "unit": "亿",
+      "label": "2025年末A股投资者",
+      "delta": "大多是中小投资者",
+      "note": "据浙江宣传引报道",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "2025年末，",
+        "A股投资者",
+        "突破2.5亿，",
+        "大多是中小投资者。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "image": "1.png",
+      "kicker": "和普通家庭有关",
+      "title": "股票基金",
+      "sub": "攒财产性收入的渠道 · 图源视觉中国",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "股票和基金，",
+        "是很多家庭",
+        "攒财产性收入的渠道。"
+      ]
+    },
+    {
+      "kind": "donut",
+      "kicker": "占比还不高",
+      "title": "财产性收入",
+      "value": "8%",
+      "label": "占可支配收入比重",
+      "items": [
+        [
+          "财产性收入",
+          8
+        ],
+        [
+          "其他收入",
+          92
+        ]
+      ],
+      "note": "大约8%上下",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "可现在财产性收入，",
+        "只占可支配收入",
+        "大约8%，",
+        "提升空间还不小。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "低迷会传导",
+      "title": "资产缩水链条",
+      "nodes": [
+        "持仓缩水",
+        "消费后推",
+        "预期变弱"
+      ],
+      "branch": "",
+      "hit": 2,
+      "note": "负反馈链条",
+      "expression": "thinking",
+      "action": "expression-03-thinking-transparent.png",
+      "lines": [
+        "市场一低迷，",
+        "持仓缩水，",
+        "消费就往后推，",
+        "预期也跟着变弱。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "真金白银",
+      "value": "2.55",
+      "unit": "万亿元",
+      "label": "2025年现金分红",
+      "delta": "约5000万人拿到分红",
+      "note": "创历史新高",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "2025年现金分红",
+        "达到2.55万亿元，",
+        "约5000万人",
+        "拿到了分红。"
+      ]
+    },
+    {
+      "kind": "verdict",
+      "kicker": "政策信号",
+      "title": "稳市不是兜底",
+      "rows": [
+        [
+          "ok",
+          "稳市机制首次写入"
+        ],
+        [
+          "ok",
+          "中央经济工作会议"
+        ],
+        [
+          "no",
+          "不等于保收益"
+        ]
+      ],
+      "conclusion": "防踩踏\n不保涨跌",
+      "note": "边界要分清",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "稳市机制",
+        "首次写进",
+        "中央经济工作会议，",
+        "但稳市不是兜底。"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "普通人提醒",
+      "title": "别拿必需钱赌",
+      "left": {
+        "head": "可以参与",
+        "items": [
+          "闲钱长期",
+          "理性投资"
+        ]
+      },
+      "right": {
+        "head": "不要动",
+        "items": [
+          "生活费",
+          "养老钱"
+        ]
+      },
+      "vs": "分",
+      "note": "更别加杠杆赌一把",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "波动不会消失，",
+        "板块还会轮动，",
+        "生活费养老钱，",
+        "别拿去赌一把。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "image": "2.png",
+      "kicker": "另一面",
+      "title": "造假不能轻轻带过",
+      "sub": "违规减持也要管 · 图源央视网微信公众号",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "造假违规减持，",
+        "也不能一句",
+        "投资有风险，",
+        "就轻轻带过。"
+      ]
+    },
+    {
+      "kind": "credits",
+      "kicker": "资料来源",
+      "title": "来源",
+      "items": [
+        {
+          "tag": "浙江宣传",
+          "title": "搞好股市也是捂好千家万户的钱袋子",
+          "url": "https://news.ifeng.com/c/8z8TsF5zMGG"
+        },
+        {
+          "tag": "新浪财经",
+          "title": "浙江宣传：搞好股市也是捂好千家万户的钱袋子",
+          "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfhyfa0939811.shtml"
+        }
+      ],
+      "foot": "关注团子科技说，每天带你看懂热点背后的钱和生活",
+      "expression": "wink",
+      "action": "expression-09-wink-transparent.png",
+      "lines": [
+        "资料来源在最后一屏。",
+        "关注团子科技说，",
+        "看懂热点背后的",
+        "钱和生活。"
+      ]
+    }
+  ]
+}

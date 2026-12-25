@@ -1,0 +1,865 @@
+{
+ "theme": {
+  "name": "暖金账本",
+  "page": [
+   "#1A1206",
+   "#2A1E0A",
+   "#3A2A10"
+  ],
+  "glowA": "#E8A33D55",
+  "glowB": "#C0392B44",
+  "grid": "#E8A33D22",
+  "gridSize": 46,
+  "ink": "#120C04",
+  "text": "#FFF6E5",
+  "sub": "#E8D9BE",
+  "gold": "#E8A33D",
+  "mint": "#3FA66A",
+  "coral": "#D64545",
+  "capBg": "#1A1206DD",
+  "capText": "#FFFFFF",
+  "board": "#2A1E0A",
+  "board2": "#3A2A10",
+  "boardEdge": "#E8A33D55",
+  "boardGlow": "#E8A33D12"
+ },
+ "meta": {
+  "title": "明年国家的钱这样花：养老金育儿都提了",
+  "douyin": "明年国家的钱这样花，养老金要涨",
+  "short": "明年钱这样花",
+  "cover": "明年国家的钱|这样花|养老金要涨",
+  "voice": "+5%"
+ },
+ "shots": [
+  {
+   "kind": "hero",
+   "kicker": "全国财政工作会议",
+   "title": [
+    "明年国家的钱",
+    "这样花"
+   ],
+   "image": "hero.png",
+   "tag": "2027财政定调",
+   "sub": "多出来的两个字，才是重点",
+   "note": "真实图片·图源凤凰网第一财经配图",
+   "expression": "surprise",
+   "action": "expression-01-surprise-transparent.png",
+   "lines": [
+    "明年国家的钱怎么花，",
+    "今天基本定调了。",
+    "养老金要适当提高，",
+    "育儿补贴继续发。"
+   ]
+  },
+  {
+   "kind": "stat",
+   "kicker": "先说结论",
+   "title": "积极后面加了有效",
+   "value": "有效",
+   "unit": "新增",
+   "label": "2027财政定调",
+   "delta": "不是只看花多少",
+   "note": "据新华社12月25日报道",
+   "expression": "point",
+   "action": "expression-08-point-transparent.png",
+   "lines": [
+    "但最值得注意的，",
+    "是积极后面，",
+    "多了有效两个字。",
+    "这决定钱往哪流。"
+   ]
+  },
+  {
+   "kind": "timeline",
+   "kicker": "会议时间",
+   "title": "两天会议定明年",
+   "items": [
+    [
+     "12月24日",
+     "会议召开"
+    ],
+    [
+     "12月25日",
+     "部署2027"
+    ],
+    [
+     "明年两会",
+     "赤字再定"
+    ]
+   ],
+   "note": "据新华社、第一财经",
+   "expression": "explain",
+   "action": "expression-10-explain-transparent.png",
+   "lines": [
+    "十二月二十四到二十五日，",
+    "全国财政工作会议，",
+    "在北京召开。",
+    "财政部长蓝佛安作报告。"
+   ]
+  },
+  {
+   "kind": "stack",
+   "kicker": "2027定调",
+   "title": "更加积极有效",
+   "items": [
+    "保持支出强度",
+    "精准发力",
+    "资金效益更高"
+   ],
+   "note": "蓝佛安会议表述",
+   "expression": "serious",
+   "action": "expression-05-serious-transparent.png",
+   "lines": [
+    "明年财政政策的说法，",
+    "叫更加积极有效。",
+    "既要保持支出强度，",
+    "更要突出提效。"
+   ]
+  },
+  {
+   "kind": "compare",
+   "kicker": "和今年比",
+   "title": "多两个字不一样",
+   "left": {
+    "head": "今年",
+    "value": "更加积极"
+   },
+   "right": {
+    "head": "明年",
+    "value": "积极有效"
+   },
+   "note": "据新华社报道",
+   "expression": "thinking",
+   "action": "expression-03-thinking-transparent.png",
+   "lines": [
+    "今年的说法，",
+    "是更加积极。",
+    "明年多加有效，",
+    "意思完全不一样。"
+   ]
+  },
+  {
+   "kind": "window",
+   "kicker": "为什么强调有效",
+   "title": "财政紧平衡",
+   "items": [
+    "钱不宽裕",
+    "不能撒胡椒面",
+    "先保重点"
+   ],
+   "note": "粤开证券罗志恒观点",
+   "expression": "worried",
+   "action": "expression-13-worried-transparent.png",
+   "lines": [
+    "专家说得很直白。",
+    "现在是财政紧平衡，",
+    "钱不算宽裕。",
+    "更要花在刀刃上。"
+   ]
+  },
+  {
+   "kind": "stat",
+   "kicker": "家底多大",
+   "title": "去年支出28.74万亿",
+   "value": "28.74",
+   "unit": "万亿",
+   "label": "2025年支出",
+   "delta": "同比增长1%",
+   "note": "财政部数据·第一财经引",
+   "expression": "counting",
+   "action": "expression-11-counting-transparent.png",
+   "lines": [
+    "先看家底有多大。",
+    "二零二五年全国一般，",
+    "公共预算支出约，",
+    "二十八点七四万亿元。"
+   ]
+  },
+  {
+   "kind": "stat",
+   "kicker": "今年前11月",
+   "title": "支出25.03万亿",
+   "value": "25.03",
+   "unit": "万亿",
+   "label": "2026年前11月支出",
+   "delta": "同比增长0.7%",
+   "note": "财政部数据·第一财经引",
+   "expression": "counting",
+   "action": "expression-11-counting-transparent.png",
+   "lines": [
+    "今年前十一个月，",
+    "支出约二十五点零三，",
+    "万亿元。",
+    "同比增长百分之零点七。"
+   ]
+  },
+  {
+   "kind": "window",
+   "kicker": "先说清楚",
+   "title": "细则还没公布",
+   "items": [
+    "方向已定",
+    "细则待公布",
+    "别信小道消息"
+   ],
+   "note": "据公开报道",
+   "expression": "doubt",
+   "action": "expression-02-doubt-transparent.png",
+   "lines": [
+    "支出还在涨，",
+    "但涨得很慢。",
+    "这就是紧平衡，",
+    "三个字的分量。"
+   ]
+  },
+  {
+   "kind": "stack",
+   "kicker": "五方面发力",
+   "title": "明年怎么积极",
+   "items": [
+    "扩大支出规模",
+    "债券更聚焦",
+    "财政金融协同"
+   ],
+   "note": "据会议部署",
+   "expression": "explain",
+   "action": "expression-10-explain-transparent.png",
+   "lines": [
+    "明年怎么个积极法，",
+    "会议列了五方面。",
+    "扩大支出规模，",
+    "只是其中一条。"
+   ]
+  },
+  {
+   "kind": "stack",
+   "kicker": "五方面发力",
+   "title": "结构和地方",
+   "items": [
+    "优化支出结构",
+    "加大转移支付",
+    "增强自主财力"
+   ],
+   "note": "据会议部署",
+   "expression": "explain",
+   "action": "expression-10-explain-transparent.png",
+   "lines": [
+    "还要优化支出结构，",
+    "倾斜惠民生保安全。",
+    "加大地方转移支付，",
+    "增强地方自主财力。"
+   ]
+  },
+  {
+   "kind": "flow",
+   "kicker": "钱从哪来",
+   "title": "适度举债",
+   "nodes": [
+    "扩大支出",
+    "适度举债",
+    "债务限额分配"
+   ],
+   "branch": "",
+   "hit": 1,
+   "note": "据第一财经解读",
+   "expression": "thinking",
+   "action": "expression-03-thinking-transparent.png",
+   "lines": [
+    "支出要扩大，",
+    "钱从哪来？",
+    "离不开政府适度举债，",
+    "和新增债务限额。"
+   ]
+  },
+  {
+   "kind": "window",
+   "kicker": "债券怎么管",
+   "title": "向好项目倾斜",
+   "items": [
+    "效益好优先",
+    "成熟项目优先",
+    "穿透式监管"
+   ],
+   "note": "专项债清单管理",
+   "expression": "point",
+   "action": "expression-08-point-transparent.png",
+   "lines": [
+    "但借来的钱，",
+    "不能乱投。",
+    "向效益好项目多的，",
+    "地区倾斜。"
+   ]
+  },
+  {
+   "kind": "feature",
+   "kicker": "政府投资",
+   "title": "六张网和两重",
+   "image": "1.png",
+   "sub": "新能源项目现场 · 图源央视新闻（中国日报转载）",
+   "note": "真实图片·图源央视新闻",
+   "expression": "serious",
+   "action": "expression-05-serious-transparent.png",
+   "lines": [
+    "政府投资更多聚焦，",
+    "六张网和两重。",
+    "战略意义强，",
+    "能提升生产率的领域。"
+   ]
+  },
+  {
+   "kind": "compare",
+   "kicker": "投资逻辑变了",
+   "title": "不比谁摊子大",
+   "left": {
+    "head": "过去怕",
+    "value": "钱花不出去"
+   },
+   "right": {
+    "head": "明年看",
+    "value": "实物工作量"
+   },
+   "note": "团子解读",
+   "expression": "annoyed",
+   "action": "expression-14-annoyed-transparent.png",
+   "lines": [
+    "说白了，",
+    "不再比谁摊子大。",
+    "比谁的项目，",
+    "真能形成实物工作量。"
+   ]
+  },
+  {
+   "kind": "stack",
+   "kicker": "扩内需排第一",
+   "title": "十方面重点之首",
+   "items": [
+    "扩内需第一",
+    "提振消费",
+    "民间投资"
+   ],
+   "note": "据会议部署",
+   "expression": "happy",
+   "action": "expression-04-happy-transparent.png",
+   "lines": [
+    "明年十方面重点工作，",
+    "扩内需排在第一。",
+    "提振居民消费，",
+    "和民间投资。"
+   ]
+  },
+  {
+   "kind": "window",
+   "kicker": "以旧换新",
+   "title": "优化范围和标准",
+   "items": [
+    "以旧换新继续",
+    "范围再优化",
+    "标准再优化"
+   ],
+   "note": "具体标准待公布",
+   "expression": "explain",
+   "action": "expression-10-explain-transparent.png",
+   "lines": [
+    "大家熟悉的以旧换新，",
+    "明年还要更好实施。",
+    "优化支持范围，",
+    "和补贴标准。"
+   ]
+  },
+  {
+   "kind": "window",
+   "kicker": "先说清楚",
+   "title": "细则还没公布",
+   "items": [
+    "方向已定",
+    "细则待公布",
+    "别信小道消息"
+   ],
+   "note": "据公开报道",
+   "expression": "doubt",
+   "action": "expression-02-doubt-transparent.png",
+   "lines": [
+    "先提醒一句。",
+    "补多少补什么，",
+    "会议没公布细则。",
+    "别听小道消息下单。"
+   ]
+  },
+  {
+   "kind": "flow",
+   "kicker": "财政金融协同",
+   "title": "四两拨千斤",
+   "nodes": [
+    "财政贴息",
+    "银行放贷",
+    "消费投资"
+   ],
+   "branch": "",
+   "hit": 0,
+   "note": "2026年创设",
+   "expression": "thinking",
+   "action": "expression-03-thinking-transparent.png",
+   "lines": [
+    "今年有个新工具，",
+    "财政金融协同促内需。",
+    "用财政贴息，",
+    "撬动银行贷款。"
+   ]
+  },
+  {
+   "kind": "stack",
+   "kicker": "六项政策",
+   "title": "两项消费四项投资",
+   "items": [
+    "消费贷贴息",
+    "服务业贴息",
+    "中小微贴息"
+   ],
+   "note": "据第一财经梳理",
+   "expression": "counting",
+   "action": "expression-11-counting-transparent.png",
+   "lines": [
+    "一揽子共六项。",
+    "两项支持居民消费，",
+    "四项支持民间投资。",
+    "九月底又加购房贴息。"
+   ]
+  },
+  {
+   "kind": "stat",
+   "kicker": "上海效果",
+   "title": "惠及800万人次",
+   "value": "800万",
+   "unit": "人次",
+   "label": "上海惠及消费者",
+   "delta": "经营主体近7万户次",
+   "note": "上海市财政局会上介绍",
+   "expression": "point",
+   "action": "expression-08-point-transparent.png",
+   "lines": [
+    "上海前十一个月，",
+    "惠及居民消费者，",
+    "约八百万人次。",
+    "经营主体近七万户次。"
+   ]
+  },
+  {
+   "kind": "window",
+   "kicker": "贴息的门槛",
+   "title": "要先敢借敢花",
+   "items": [
+    "先贷款",
+    "再贴息",
+    "信心是关键"
+   ],
+   "note": "团子解读",
+   "expression": "worried",
+   "action": "expression-13-worried-transparent.png",
+   "lines": [
+    "但贴息有个前提。",
+    "你要先敢借，",
+    "敢消费敢投资。",
+    "不敢借，补贴够不着。"
+   ]
+  },
+  {
+   "kind": "stack",
+   "kicker": "投资于人",
+   "title": "钱更多花在人身上",
+   "items": [
+    "就业",
+    "教育",
+    "一老一小"
+   ],
+   "note": "据会议部署",
+   "expression": "happy",
+   "action": "expression-04-happy-transparent.png",
+   "lines": [
+    "明年另一个关键词，",
+    "叫投资于人。",
+    "钱更多花在，",
+    "就业教育养老上。"
+   ]
+  },
+  {
+   "kind": "window",
+   "kicker": "就业优先",
+   "title": "盯住重点人群",
+   "items": [
+    "高校毕业生",
+    "农民工",
+    "就业困难人员"
+   ],
+   "note": "据央视新闻报道",
+   "expression": "serious",
+   "action": "expression-05-serious-transparent.png",
+   "lines": [
+    "就业盯住三类人。",
+    "高校毕业生，",
+    "农民工，",
+    "就业困难人员。"
+   ]
+  },
+  {
+   "kind": "stat",
+   "kicker": "技能培训",
+   "title": "今年超1000万人次",
+   "value": "1000万",
+   "unit": "人次+",
+   "label": "今年补贴培训计划",
+   "delta": "明年再加强",
+   "note": "据央视新闻报道",
+   "expression": "counting",
+   "action": "expression-11-counting-transparent.png",
+   "lines": [
+    "今年计划开展的，",
+    "补贴性职业技能培训，",
+    "达到一千万人次以上。",
+    "明年力度还会加强。"
+   ]
+  },
+  {
+   "kind": "feature",
+   "kicker": "一老一小",
+   "title": "学前免费育儿补贴",
+   "image": "2.png",
+   "sub": "校园放学场景 · 图源央视新闻（中国日报转载）",
+   "note": "真实图片·图源央视新闻",
+   "expression": "happy",
+   "action": "expression-04-happy-transparent.png",
+   "lines": [
+    "一老一小这边，",
+    "学前一年免保育教育费。",
+    "育儿补贴政策，",
+    "明年继续落实。"
+   ]
+  },
+  {
+   "kind": "stat",
+   "kicker": "今年已下达",
+   "title": "育儿补贴近千亿",
+   "value": "近1000",
+   "unit": "亿元",
+   "label": "今年育儿补贴下达",
+   "delta": "明年继续落实",
+   "note": "据新华社报道",
+   "expression": "point",
+   "action": "expression-08-point-transparent.png",
+   "lines": [
+    "今年已经下达，",
+    "近千亿元育儿补贴。",
+    "这笔钱，",
+    "是真金白银到家庭。"
+   ]
+  },
+  {
+   "kind": "window",
+   "kicker": "养老金",
+   "title": "两类都适当提高",
+   "items": [
+    "城乡居民基础养老金",
+    "退休人员基本养老金",
+    "适当提高"
+   ],
+   "note": "涨幅待公布",
+   "expression": "happy",
+   "action": "expression-04-happy-transparent.png",
+   "lines": [
+    "养老金也有消息。",
+    "城乡居民基础养老金，",
+    "退休人员基本养老金，",
+    "都将适当提高。"
+   ]
+  },
+  {
+   "kind": "window",
+   "kicker": "先说清楚",
+   "title": "细则还没公布",
+   "items": [
+    "方向已定",
+    "细则待公布",
+    "别信小道消息"
+   ],
+   "note": "据公开报道",
+   "expression": "doubt",
+   "action": "expression-02-doubt-transparent.png",
+   "lines": [
+    "还是那句话。",
+    "涨多少，",
+    "会议没说。",
+    "等明年具体文件。"
+   ]
+  },
+  {
+   "kind": "stack",
+   "kicker": "长护险",
+   "title": "失能老人照护",
+   "items": [
+    "长期护理保险",
+    "失能照护",
+    "加快建立"
+   ],
+   "note": "据会议部署",
+   "expression": "thinking",
+   "action": "expression-03-thinking-transparent.png",
+   "lines": [
+    "还支持加快建立，",
+    "长期护理保险制度。",
+    "失能老人的照护，",
+    "有望多一层保障。"
+   ]
+  },
+  {
+   "kind": "stack",
+   "kicker": "教育投入",
+   "title": "高中学位本科扩容",
+   "items": [
+    "高中学位增加",
+    "优质本科扩容",
+    "结构优化"
+   ],
+   "note": "据央视新闻报道",
+   "expression": "explain",
+   "action": "expression-10-explain-transparent.png",
+   "lines": [
+    "教育这边，",
+    "增加普通高中学位。",
+    "支持优质本科扩容，",
+    "优化支出结构。"
+   ]
+  },
+  {
+   "kind": "flow",
+   "kicker": "地方财政",
+   "title": "转移支付超10万亿",
+   "nodes": [
+    "中央转移支付",
+    "超10万亿",
+    "明年再加大"
+   ],
+   "branch": "",
+   "hit": 1,
+   "note": "据第一财经报道",
+   "expression": "serious",
+   "action": "expression-05-serious-transparent.png",
+   "lines": [
+    "再看地方。",
+    "中央对地方转移支付，",
+    "近年规模均超，",
+    "十万亿元。"
+   ]
+  },
+  {
+   "kind": "window",
+   "kicker": "三保底线",
+   "title": "保民生保工资保运转",
+   "items": [
+    "保基本民生",
+    "保工资",
+    "保运转"
+   ],
+   "note": "据会议部署",
+   "expression": "worried",
+   "action": "expression-13-worried-transparent.png",
+   "lines": [
+    "地方最要紧的，",
+    "是兜牢三保底线。",
+    "保基本民生，",
+    "保工资保运转。"
+   ]
+  },
+  {
+   "kind": "stat",
+   "kicker": "化债进展",
+   "title": "6万亿置换债发完",
+   "value": "6",
+   "unit": "万亿",
+   "label": "置换债券额度",
+   "delta": "已基本发行完毕",
+   "note": "据新华社报道",
+   "expression": "counting",
+   "action": "expression-11-counting-transparent.png",
+   "lines": [
+    "化债这边，",
+    "六万亿元置换债券额度，",
+    "已基本发行完毕。",
+    "明年坚决完成化债任务。"
+   ]
+  },
+  {
+   "kind": "compare",
+   "kicker": "化债不是赖账",
+   "title": "换便宜的债",
+   "left": {
+    "head": "隐性债务",
+    "value": "贵且不透明"
+   },
+   "right": {
+    "head": "置换债券",
+    "value": "透明成本低"
+   },
+   "note": "团子解读",
+   "expression": "thinking",
+   "action": "expression-03-thinking-transparent.png",
+   "lines": [
+    "置换不是赖账。",
+    "是把贵而隐蔽的债，",
+    "换成透明便宜的债。",
+    "给地方喘口气。"
+   ]
+  },
+  {
+   "kind": "window",
+   "kicker": "量力而行",
+   "title": "民生要可持续",
+   "items": [
+    "尽力而为",
+    "量力而行",
+    "财力可持续"
+   ],
+   "note": "蓝佛安会议表述",
+   "expression": "serious",
+   "action": "expression-05-serious-transparent.png",
+   "lines": [
+    "会议也留了句实话。",
+    "尽力而为量力而行。",
+    "民生福祉要建立在，",
+    "财力可持续基础上。"
+   ]
+  },
+  {
+   "kind": "timeline",
+   "kicker": "还没定的事",
+   "title": "赤字等两会",
+   "items": [
+    [
+     "今天",
+     "方向定调"
+    ],
+    [
+     "明年两会",
+     "赤字确定"
+    ],
+    [
+     "之后",
+     "细则落地"
+    ]
+   ],
+   "note": "据央视新闻报道",
+   "expression": "notes",
+   "action": "expression-17-notes-transparent.png",
+   "lines": [
+    "明年赤字规模多大，",
+    "具体支出怎么安排。",
+    "还要等全国两会，",
+    "才能最终确定。"
+   ]
+  },
+  {
+   "kind": "stack",
+   "kicker": "怎么验收",
+   "title": "看四件事",
+   "items": [
+    "养老金涨幅",
+    "补贴标准",
+    "就业数据"
+   ],
+   "note": "团子验收清单",
+   "expression": "point",
+   "action": "expression-08-point-transparent.png",
+   "lines": [
+    "明年怎么验收效果？",
+    "看养老金涨多少。",
+    "看补贴标准，",
+    "看就业稳不稳。"
+   ]
+  },
+  {
+   "kind": "stack",
+   "kicker": "怎么验收",
+   "title": "看地方和项目",
+   "items": [
+    "三保是否兜牢",
+    "项目实物工作量",
+    "资金效益"
+   ],
+   "note": "团子验收清单",
+   "expression": "point",
+   "action": "expression-08-point-transparent.png",
+   "lines": [
+    "再看地方三保，",
+    "工资发得顺不顺。",
+    "看借来的钱，",
+    "有没有变成实物。"
+   ]
+  },
+  {
+   "kind": "verdict",
+   "kicker": "团子看法",
+   "title": "花钱更要会花",
+   "items": [
+    "积极定方向",
+    "有效定去向",
+    "普通人看落地"
+   ],
+   "note": "团子科技说观点",
+   "expression": "thumbs-up",
+   "action": "expression-06-thumbs-up-transparent.png",
+   "lines": [
+    "我的看法是，",
+    "积极解决花不花。",
+    "有效解决，",
+    "花得值不值。"
+   ]
+  },
+  {
+   "kind": "stack",
+   "kicker": "聊聊",
+   "title": "你最盼哪一项",
+   "items": [
+    "养老金",
+    "育儿补贴",
+    "以旧换新"
+   ],
+   "note": "评论区见",
+   "expression": "explain",
+   "action": "expression-10-explain-transparent.png",
+   "lines": [
+    "养老金育儿补贴，",
+    "以旧换新稳就业。",
+    "你最盼哪一项，",
+    "先落到你家？"
+   ]
+  },
+  {
+   "kind": "credits",
+   "kicker": "资料来源",
+   "title": "来源",
+   "items": [
+    {
+     "tag": "新华社",
+     "title": "明年国家“钱袋子”怎么花？解读2027年财政工作新看点",
+     "url": "https://finance.sina.com.cn/tech/roll/2026-12-25/doc-inkfivmi7114954.shtml"
+    },
+    {
+     "tag": "第一财经",
+     "title": "财政部详解明年财政政策",
+     "url": "https://finance.ifeng.com/c/8z8pi0tMdsi"
+    },
+    {
+     "tag": "央视新闻",
+     "title": "财经老王丨明年，国家的钱要怎么花？",
+     "url": "https://china.chinadaily.com.cn/a/202612/25/WS6b2e6f3be4b0e14252fd367a.html"
+    }
+   ],
+   "note": "关注团子科技说，每天带你看懂热点背后的钱和生活",
+   "expression": "wink",
+   "action": "expression-09-wink-transparent.png",
+   "lines": [
+    "资料来源在最后一屏。",
+    "关注团子科技说，",
+    "看懂热点背后的钱和生活。"
+   ]
+  }
+ ]
+}

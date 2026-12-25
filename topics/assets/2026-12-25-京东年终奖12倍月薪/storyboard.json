@@ -1,0 +1,257 @@
+{
+  "theme": {
+    "name": "年终红包",
+    "page": [
+      "#1C0B0B",
+      "#2A1214",
+      "#3A1A1C"
+    ],
+    "glowA": "#F0A20255",
+    "glowB": "#1F7A6D44",
+    "grid": "#F0A20222",
+    "gridSize": 46,
+    "ink": "#180808",
+    "text": "#FFF6E8",
+    "sub": "#EAD9C2",
+    "gold": "#F0A202",
+    "mint": "#1F7A6D",
+    "coral": "#C1272D",
+    "capBg": "#1C0B0BDD",
+    "capText": "#FFFFFF",
+    "board": "#2A1214",
+    "board2": "#3A1A1C",
+    "boardEdge": "#F0A20255",
+    "boardGlow": "#F0A20212"
+  },
+  "meta": {
+    "title": "京东年终奖最高12倍月薪，不是人人都有",
+    "douyin": "京东年终奖12倍月薪，先看清条件",
+    "short": "京东12倍月薪",
+    "cover": "京东年终奖|最高12倍月薪|不是人人都有",
+    "voice": "+10%"
+  },
+  "shots": [
+    {
+      "kind": "hero",
+      "image": "hero.png",
+      "kicker": "京东·12月25日公告",
+      "title": [
+        "京东年终奖",
+        "最高12倍月薪"
+      ],
+      "tag": "不是人人都有",
+      "sub": "先看清条件再羡慕",
+      "note": "真实图片·图源界面图库",
+      "expression": "surprise",
+      "action": "expression-01-surprise-transparent.png",
+      "lines": [
+        "京东年终奖",
+        "方案出来了，",
+        "最高12倍月薪。",
+        "先说清，不是人人都有。"
+      ]
+    },
+    {
+      "kind": "rank",
+      "kicker": "20薪部门三档",
+      "title": "绩效定档位",
+      "items": [
+        [
+          "A+",
+          "12倍"
+        ],
+        [
+          "A",
+          "10倍"
+        ],
+        [
+          "B+",
+          "8倍"
+        ]
+      ],
+      "note": "据京东公告",
+      "expression": "counting",
+      "action": "expression-11-counting-transparent.png",
+      "lines": [
+        "今年升级到",
+        "20薪的部门，",
+        "绩效A+拿12倍月薪，",
+        "A拿10倍，B+拿8倍。"
+      ]
+    },
+    {
+      "kind": "stat",
+      "kicker": "采销群体",
+      "value": "26",
+      "unit": "薪",
+      "label": "全年平均薪酬",
+      "delta": "上不封顶",
+      "note": "据京东公告",
+      "expression": "surprise",
+      "action": "expression-01-surprise-transparent.png",
+      "lines": [
+        "采销更夸张，",
+        "全年平均26薪，",
+        "还上不封顶。"
+      ]
+    },
+    {
+      "kind": "donut",
+      "kicker": "覆盖范围",
+      "title": "拿全薪及以上",
+      "value": "90%",
+      "label": "约九成员工",
+      "items": [
+        [
+          "全薪及以上",
+          90
+        ],
+        [
+          "其余",
+          10
+        ]
+      ],
+      "note": "约90%",
+      "expression": "explain",
+      "action": "expression-10-explain-transparent.png",
+      "lines": [
+        "全集团约九成员工，",
+        "能拿到",
+        "全薪及以上。"
+      ]
+    },
+    {
+      "kind": "compare",
+      "kicker": "另一面",
+      "title": "比例在回落",
+      "left": {
+        "head": "2025年",
+        "value": "92%"
+      },
+      "right": {
+        "head": "2026年",
+        "value": "90%"
+      },
+      "note": "界面新闻核对",
+      "expression": "doubt",
+      "action": "expression-02-doubt-transparent.png",
+      "lines": [
+        "但这个比例，",
+        "去年是92%，",
+        "今年降到90%。"
+      ]
+    },
+    {
+      "kind": "feature",
+      "image": "2.png",
+      "kicker": "公告原文",
+      "title": "部分业务未达预期",
+      "sub": "少数团队绩效受影响 · 图源京东公告",
+      "expression": "serious",
+      "action": "expression-05-serious-transparent.png",
+      "lines": [
+        "京东自己也承认，",
+        "部分业务",
+        "没达到预期。"
+      ]
+    },
+    {
+      "kind": "timeline",
+      "kicker": "到账时间",
+      "title": "一线先拿",
+      "items": [
+        [
+          "2月3日",
+          "O序列腊月二十七"
+        ],
+        [
+          "2月25日",
+          "P序列专业岗"
+        ]
+      ],
+      "note": "2027年春节提前",
+      "expression": "point",
+      "action": "expression-08-point-transparent.png",
+      "lines": [
+        "时间上，一线员工先拿，",
+        "腊月二十七到账，",
+        "带着钱回家过年。",
+        "其他专业序列，要等到2月25日。"
+      ]
+    },
+    {
+      "kind": "flow",
+      "kicker": "承诺兑现",
+      "title": "20薪落地",
+      "nodes": [
+        "2024年官宣",
+        "两年推进",
+        "今年兑现"
+      ],
+      "branch": "",
+      "hit": 2,
+      "note": "零售与职能体系先行",
+      "expression": "thinking",
+      "action": "expression-03-thinking-transparent.png",
+      "lines": [
+        "两年前承诺的20薪，",
+        "今年算是兑现了。"
+      ]
+    },
+    {
+      "kind": "split",
+      "kicker": "说句实在的",
+      "title": "奖金看业绩",
+      "left": {
+        "head": "表面看",
+        "items": [
+          "老板大方",
+          "档位很高"
+        ]
+      },
+      "right": {
+        "head": "实际看",
+        "items": [
+          "业务达标",
+          "公司赚钱"
+        ]
+      },
+      "vs": "看",
+      "note": "你今年年终奖几薪",
+      "expression": "worried",
+      "action": "expression-13-worried-transparent.png",
+      "lines": [
+        "年终奖发多少，",
+        "看的不只是老板大方，",
+        "还看公司今年",
+        "赚没赚到钱。"
+      ]
+    },
+    {
+      "kind": "credits",
+      "kicker": "资料来源",
+      "title": "来源",
+      "items": [
+        {
+          "tag": "界面新闻",
+          "title": "京东提前发放2026年终奖：绩效A+获12倍月薪，采销年均26薪",
+          "url": "https://www.jiemian.com/article/15488634.html"
+        },
+        {
+          "tag": "新京报/新浪财经",
+          "title": "京东发布年终奖计划：绩效A+员工将获12倍月薪",
+          "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfikvp7192899.shtml"
+        }
+      ],
+      "foot": "关注团子科技说，每天带你看懂热点背后的钱和生活",
+      "expression": "wink",
+      "action": "expression-09-wink-transparent.png",
+      "lines": [
+        "资料来源在最后一屏。",
+        "关注团子科技说，",
+        "看懂热点背后的",
+        "钱和生活。"
+      ]
+    }
+  ]
+}
